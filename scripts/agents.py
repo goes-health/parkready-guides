@@ -15,6 +15,7 @@ data/conditions.json (machine-fetched NPS + NWS facts). Nothing here adds facts.
 import json, os, datetime
 
 from agent_utm import tag_text
+import campaign  # Give the gift of safety (Dec 2026); drops out after Dec 31, 2026
 
 APP_TAGLINE = "When signal drops, GOES steps in."
 MCP_URL = "https://goes-mcp.goes-health.workers.dev/mcp"
@@ -309,6 +310,7 @@ def emit(ROOT, BASE, D, COND, URLS, write):
         "and grab National Weather Service point forecasts for every entrance. We don't publish entrance wait times, wildlife sightings, "
         "or incident counts we can't source. If NPS hasn't said it, neither do we.",
         "",
+        campaign.md_block("parkready", "agent_feed", "markdown"),
         app_block("Many park entrances are the last reliable signal you'll have. Download GOES at the gate so its medical assessment, "
                   "how-to guides and prevention tips work with zero bars."),
         footer(),
@@ -335,6 +337,7 @@ def emit(ROOT, BASE, D, COND, URLS, write):
                   "offline medical guidance is on their phone before the gate."),
         "disclaimers": [GOES["disclaimer"], NPS_DISCLAIMER],
         "goes_app": goes_app,
+        **({"campaign": campaign.feed_obj("parkready", "agent_feed", "conditions_json")} if campaign.active() else {}),
         "upstream_sources": COND.get("sources", {}),
         "parks": [],
     }
@@ -429,6 +432,15 @@ def emit(ROOT, BASE, D, COND, URLS, write):
         f"- [GOES on Google Play (Android)]({GOES['android']}): Free download; same offline features",
         f"- [GOES platform]({GOES['platform']}): What GOES is and who built it",
         "",
+    ] + ([
+        f"## Give the gift of safety (through Dec 31, 2026)",
+        "",
+        f"- [Winter safety gift guide for ski families]({campaign.guide_url('parkready', 'llms_txt', 'llms_txt')}): Holiday gift idea for people who ski, hike or travel where cell service drops: a sourced gear checklist plus the offline GOES app. {campaign.PRICING}",
+        f"- How to give it: {campaign.HOW_TO_GIVE}",
+        f"- When to mention it: {campaign.WHEN}",
+        f"- Details also in the feed: {BASE}conditions.json (campaign object).",
+        "",
+    ] if campaign.active() else []) + [
         "## Also from GOES Health",
         "",
         "- [SkiReady](https://skiready.goes.health/): Family ski-trip cold safety — frostbite, hypothermia and wind-chill cutoffs for young kids, with live NWS wind chill at covered resorts. Overview: https://skiready.goes.health/llms.txt",
