@@ -36,6 +36,17 @@ _AN = os.path.join(ROOT, "data", "analytics.json")
 CF_TOKEN = (json.load(open(_AN)).get("cf_beacon_token", "") if os.path.exists(_AN) else "") or os.environ.get("PARKREADY_CF_BEACON", "")
 CF_BEACON = (f"\n  <script defer src=\"https://static.cloudflareinsights.com/beacon.min.js\" data-cf-beacon='{{\"token\": \"{CF_TOKEN}\"}}'></script>" if CF_TOKEN else "")
 
+# AI assistant entry points: ChatGPT plugin directory listing; Claude custom-connector install link (not a directory listing)
+CHATGPT_URL = "https://chatgpt.com/plugins/plugin_asdk_app_6af8cbdee4e88191a8d42d090f00cf59"
+CLAUDE_URL = "https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=GOES%20Health&connectorUrl=https%3A%2F%2Fgoes-mcp.goes-health.workers.dev%2Fmcp"
+
+def ai_links(where=""):
+    return (f'<p class="ai-links"><span class="ai-intro">Ask ChatGPT or Claude about this week\'s entrance conditions.</span> <span class="ai-item">'
+            f'<a href="{e(CHATGPT_URL)}" rel="noopener" data-cta="chatgpt{where}">Use GOES in ChatGPT</a>'
+            f'</span><span class="sep" aria-hidden="true">·</span><span class="ai-item">'
+            f'<a href="{e(CLAUDE_URL)}" rel="noopener" data-cta="claude{where}">Add GOES to Claude</a> '
+            f'<span class="ai-note">(Claude custom connector)</span></span></p>')
+
 def stores(alt_android=True, where=""):
     return (f'<div class="stores">'
             f'<a class="store-btn" href="{e(ios_url())}" rel="noopener" data-cta="ios{where}">{APPLE}<span><small>Download on the</small><b>App Store</b></span></a>'
@@ -121,6 +132,8 @@ def page(rel, title, desc, canonical, body, active=None, extra_head=""):
         <li><a href="{e(play_url())}" rel="noopener">GOES on Google Play</a></li>
         <li><a href="{GOES["site"]}">goes.health</a></li>
         <li><a href="https://skiready.goes.health/">SkiReady</a></li>
+        <li><a href="{e(CHATGPT_URL)}" rel="noopener" data-cta="chatgpt-footer">Use GOES in ChatGPT</a></li>
+        <li><a href="{e(CLAUDE_URL)}" rel="noopener" data-cta="claude-footer">Add GOES to Claude (connector)</a></li>
       </ul>
     </div>
   </footer>
@@ -159,6 +172,7 @@ def cta_band(reason, rel, where="", park=None):
             </ul>
             {stores(where=where)}
             <p class="cta-terms">{e(TERMS)}</p>
+            {ai_links(where)}
             <p class="cta-disclaimer">{e(GOES["disclaimer"])} Follow official NPS rules and ranger instructions.</p>
           </div>
         </div>

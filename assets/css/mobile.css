@@ -252,3 +252,9 @@ body { overflow-wrap: break-word; }
 .faq details { padding-top: 0; padding-bottom: 0; }
 .faq summary { padding: 0.7rem 0; min-height: 44px; box-sizing: border-box; line-height: 1.4; }
 .faq details p { margin: 0 0 0.9rem; }
+/* AI assistant links (CTA band) */
+.cta-band .ai-links { font-size: 1rem; line-height: 1.5; margin: 0.9rem 0 0; }
+.cta-band .ai-links .ai-intro { display: block; margin-bottom: 0.15rem; }
+.cta-band .ai-links a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: underline; text-underline-offset: 3px; }
+.cta-band .ai-links .sep { margin: 0 0.5rem; opacity: 0.7; }
+@media (max-width: 520px) { .cta-band .ai-links .sep { display: none; } .cta-band .ai-links .ai-item { display: block; } .cta-band .ai-links .ai-note { display: block; margin-top: -0.4rem; } }

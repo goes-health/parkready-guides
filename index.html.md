@@ -65,6 +65,11 @@ MT · Going-to-the-Sun Road is closed for the season at Avalanche Creek and, on 
 
 Each week we pull official alerts and operating hours from the NPS Data API, read each park's conditions, roads and news pages, and grab National Weather Service point forecasts for every entrance. We don't publish entrance wait times, wildlife sightings, or incident counts we can't source. If NPS hasn't said it, neither do we.
 
+## Use GOES in an AI assistant
+
+- ChatGPT: [GOES Health plugin](https://chatgpt.com/plugins/plugin_asdk_app_6af8cbdee4e88191a8d42d090f00cf59)
+- Claude: [add GOES Health as a custom connector](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=GOES%20Health&connectorUrl=https%3A%2F%2Fgoes-mcp.goes-health.workers.dev%2Fmcp) (read-only, no account)
+
 ## Get the GOES app before the gate
 
 **When signal drops, GOES steps in.** Many park entrances are the last reliable signal you'll have. Download GOES at the gate so its medical assessment, how-to guides and prevention tips work with zero bars.

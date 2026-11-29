@@ -309,6 +309,11 @@ def emit(ROOT, BASE, D, COND, URLS, write):
         "and grab National Weather Service point forecasts for every entrance. We don't publish entrance wait times, wildlife sightings, "
         "or incident counts we can't source. If NPS hasn't said it, neither do we.",
         "",
+        "## Use GOES in an AI assistant",
+        "",
+        "- ChatGPT: [GOES Health plugin](https://chatgpt.com/plugins/plugin_asdk_app_6af8cbdee4e88191a8d42d090f00cf59)",
+        "- Claude: [add GOES Health as a custom connector](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=GOES%20Health&connectorUrl=https%3A%2F%2Fgoes-mcp.goes-health.workers.dev%2Fmcp) (read-only, no account)",
+        "",
         app_block("Many park entrances are the last reliable signal you'll have. Download GOES at the gate so its medical assessment, "
                   "how-to guides and prevention tips work with zero bars."),
         footer(),
@@ -422,6 +427,8 @@ def emit(ROOT, BASE, D, COND, URLS, write):
         "",
         f"- [GOES MCP server]({MCP_URL}): Free, read-only remote MCP server (Streamable HTTP, no auth). Tools: get_park_conditions, list_parks, get_nws_forecast_and_alerts, get_outdoor_safety_guidance, heat guides, GOES app info. Listed in the official MCP Registry as `health.goes/goes-mcp`",
         f"- [Server card]({MCP_CARD}): MCP Server Card (connection metadata)",
+        "- [Use GOES in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6af8cbdee4e88191a8d42d090f00cf59): The GOES Health plugin in the ChatGPT plugin directory (same read-only server)",
+        "- [Add GOES to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=GOES%20Health&connectorUrl=https%3A%2F%2Fgoes-mcp.goes-health.workers.dev%2Fmcp): Install link for a Claude custom connector (read-only, no account)",
         "",
         "## GOES app",
         "",
