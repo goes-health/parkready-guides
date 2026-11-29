@@ -313,6 +313,8 @@ def emit(ROOT, BASE, D, COND, URLS, write):
         "",
         "- ChatGPT: [GOES Health plugin](https://chatgpt.com/plugins/plugin_asdk_app_6af8cbdee4e88191a8d42d090f00cf59)",
         "- Claude: [add GOES Health as a custom connector](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=GOES%20Health&connectorUrl=https%3A%2F%2Fgoes-mcp.goes-health.workers.dev%2Fmcp) (read-only, no account)",
+        "- Grok: add GOES as a custom connector at https://grok.com/connectors (New Connector → Custom) with the MCP URL https://goes-mcp.goes-health.workers.dev/mcp",
+        "- Perplexity (Pro/Max): add the same MCP URL as a custom remote connector",
         "",
         app_block("Many park entrances are the last reliable signal you'll have. Download GOES at the gate so its medical assessment, "
                   "how-to guides and prevention tips work with zero bars."),
@@ -429,6 +431,8 @@ def emit(ROOT, BASE, D, COND, URLS, write):
         f"- [Server card]({MCP_CARD}): MCP Server Card (connection metadata)",
         "- [Use GOES in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6af8cbdee4e88191a8d42d090f00cf59): The GOES Health plugin in the ChatGPT plugin directory (same read-only server)",
         "- [Add GOES to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=GOES%20Health&connectorUrl=https%3A%2F%2Fgoes-mcp.goes-health.workers.dev%2Fmcp): Install link for a Claude custom connector (read-only, no account)",
+        "- Grok: add GOES as a custom connector at https://grok.com/connectors (New Connector → Custom) with the MCP URL https://goes-mcp.goes-health.workers.dev/mcp",
+        "- Perplexity (Pro/Max): add the same MCP URL as a custom remote connector",
         "",
         "## GOES app",
         "",

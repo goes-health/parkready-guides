@@ -75,6 +75,8 @@ Each week we pull official alerts and operating hours from the NPS Data API, rea
 
 - ChatGPT: [GOES Health plugin](https://chatgpt.com/plugins/plugin_asdk_app_6af8cbdee4e88191a8d42d090f00cf59)
 - Claude: [add GOES Health as a custom connector](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=GOES%20Health&connectorUrl=https%3A%2F%2Fgoes-mcp.goes-health.workers.dev%2Fmcp) (read-only, no account)
+- Grok: add GOES as a custom connector at https://grok.com/connectors (New Connector → Custom) with the MCP URL https://goes-mcp.goes-health.workers.dev/mcp
+- Perplexity (Pro/Max): add the same MCP URL as a custom remote connector
 
 ## Get the GOES app before the gate
 
