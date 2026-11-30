@@ -23,6 +23,9 @@ _TRAIL = ".,;:!?"
 
 
 def tag_url(url, source, campaign, content=None):
+    if "#" in url:  # keep fragments last: /page?utm=...#anchor
+        base, frag = url.split("#", 1)
+        return tag_url(base, source, campaign, content) + "#" + frag
     if re.search(r"[?&](utm_|ct=|referrer=)", url):
         return url
     if re.fullmatch(r"https://(www\.)?goes\.health", url):

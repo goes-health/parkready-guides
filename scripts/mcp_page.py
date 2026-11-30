@@ -11,8 +11,13 @@ MCP_URL = "https://goes-mcp.goes-health.workers.dev/mcp"
 SERVER_CARD = "https://goes-mcp.goes-health.workers.dev/mcp/server-card"
 PRIVACY_URL = "https://goes.health/privacy-policy"
 VERSION = "0.3.0"
-PRIVACY_LINE = ("It's read-only and needs no account. Requests, including any coordinates or place you ask about, are logged "
-                "only to run and secure the service; see our privacy policy.")
+PRIVACY_ANCHOR = PRIVACY_URL + "#mcp"   # section 11, "GOES MCP Server and AI Assistants" (Privacy Notice, Nov 29, 2026)
+# Every claim below is taken from section 11 of the GOES Privacy Notice (Last Updated November 29, 2026). Don't add claims it doesn't make.
+PRIVACY_PARAS = [
+    "It's read-only and needs no account. It doesn't ask for your name, email address or any login.",
+    "When your assistant calls a tool, GOES receives only the inputs that tool needs, such as a park, ski resort, safety topic, city, trade, or a latitude and longitude, plus standard request information such as IP address, time of request and the type of client. GOES doesn't receive your conversation or information from your assistant account, and the server doesn't ask for health information about you or your family.",
+    "We use this only to answer the request, to operate, secure and debug the server, and to measure aggregate usage. Request logs are kept for 30 days and then deleted. We don't use it to build profiles or for advertising, and we don't sell it. For weather requests, the latitude and longitude are sent to the National Weather Service (api.weather.gov).",
+]
 
 # (group, name, title, plain description, inputs)
 TOOLS = [
@@ -181,11 +186,11 @@ def build(G):
         <div class="wrap-narrow">
           <p class="eyebrow">Privacy and safety</p>
           <h2>Read-only, no account</h2>
-          <p>{e(PRIVACY_LINE.rsplit("; see", 1)[0])}; see our <a href="{PRIVACY_URL}" rel="noopener">privacy policy</a>.</p>
-          <p>GOES doesn't receive your conversation, only the inputs a tool needs, such as a park name, a resort, a topic or a latitude and longitude. The server can't book, buy, post or change anything.</p>
+          {"".join(f"<p>{e(x)}</p>" for x in PRIVACY_PARAS)}
+          <p>Details: section 11 of our <a href="{PRIVACY_ANCHOR}" rel="noopener">privacy policy</a>, “GOES MCP Server and AI Assistants.” You can stop at any time by disconnecting GOES Health in your assistant's settings. The server can't book, buy, post or change anything.</p>
           <div class="safety-box"><p><strong>In an emergency, call 911.</strong> GOES provides general guidance and official-source pointers, not emergency response, diagnosis or medical care. It never gives medication or dosing advice.</p></div>
           <p class="rules-note">Follow official park rules, posted closures and ranger or ski patrol instructions. GOES, ParkReady, SkiReady and HeatReady are not affiliated with or endorsed by the National Park Service, the National Weather Service or any ski resort. HeatReady guides are general guidance, not legal advice.</p>
-          <p>Support: <a href="mailto:api@goes.health">api@goes.health</a></p>
+          <p>Questions about the MCP server or its data: <a href="mailto:api@goes.health">api@goes.health</a></p>
         </div>
       </section>
 
@@ -251,11 +256,11 @@ def build(G):
     md += ["## Example prompts", ""]
     md += [f"{k}. \"{q}\" → {', '.join(f'`{t}`' for t in ts)}" for k, (q, ts) in enumerate(PROMPTS, 1)]
     md += ["", "## Privacy and safety", "",
-           PRIVACY_LINE.replace("privacy policy.", f"privacy policy ({PRIVACY_URL})."), "",
-           "GOES doesn't receive your conversation, only the inputs a tool needs. The server can't book, buy, post or change anything.", "",
+           *[x + "\n" for x in PRIVACY_PARAS],
+           f"Details: section 11 of our privacy policy, \"GOES MCP Server and AI Assistants\": {PRIVACY_ANCHOR}. You can stop at any time by disconnecting GOES Health in your assistant's settings. The server can't book, buy, post or change anything.", "",
            "**In an emergency, call 911.** GOES provides general guidance and official-source pointers, not emergency response, diagnosis or medical care. It never gives medication or dosing advice.", "",
            "GOES, ParkReady, SkiReady and HeatReady are not affiliated with or endorsed by the National Park Service, the National Weather Service or any ski resort. Founded by wilderness medicine doctors.", "",
-           "Support: api@goes.health", ""]
+           "Questions about the MCP server or its data: api@goes.health", ""]
     text = "\n".join(md)
     write("mcp/index.md", text)
     write("mcp/index.html.md", text)

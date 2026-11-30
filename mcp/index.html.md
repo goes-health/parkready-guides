@@ -59,12 +59,16 @@ Claude Code: `claude mcp add --transport http goes-health https://goes-mcp.goes-
 
 ## Privacy and safety
 
-It's read-only and needs no account. Requests, including any coordinates or place you ask about, are logged only to run and secure the service; see our privacy policy (https://goes.health/privacy-policy).
+It's read-only and needs no account. It doesn't ask for your name, email address or any login.
 
-GOES doesn't receive your conversation, only the inputs a tool needs. The server can't book, buy, post or change anything.
+When your assistant calls a tool, GOES receives only the inputs that tool needs, such as a park, ski resort, safety topic, city, trade, or a latitude and longitude, plus standard request information such as IP address, time of request and the type of client. GOES doesn't receive your conversation or information from your assistant account, and the server doesn't ask for health information about you or your family.
+
+We use this only to answer the request, to operate, secure and debug the server, and to measure aggregate usage. Request logs are kept for 30 days and then deleted. We don't use it to build profiles or for advertising, and we don't sell it. For weather requests, the latitude and longitude are sent to the National Weather Service (api.weather.gov).
+
+Details: section 11 of our privacy policy, "GOES MCP Server and AI Assistants": https://goes.health/privacy-policy#mcp. You can stop at any time by disconnecting GOES Health in your assistant's settings. The server can't book, buy, post or change anything.
 
 **In an emergency, call 911.** GOES provides general guidance and official-source pointers, not emergency response, diagnosis or medical care. It never gives medication or dosing advice.
 
 GOES, ParkReady, SkiReady and HeatReady are not affiliated with or endorsed by the National Park Service, the National Weather Service or any ski resort. Founded by wilderness medicine doctors.
 
-Support: api@goes.health
+Questions about the MCP server or its data: api@goes.health
