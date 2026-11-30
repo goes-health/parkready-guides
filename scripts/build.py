@@ -72,7 +72,10 @@ def short_label(k):
 
 STATUS_TXT = {"open": "Open", "caution": "Heads-up", "closed": "Closed", None: "Info"}
 
-def page(rel, title, desc, canonical, body, active=None, extra_head=""):
+def weekbar_html():
+    return f'''  <div class="week-bar"><div class="inner"><span class="wk">{e(WEEK["label"])}</span><span class="wb-text"><span class="wb-long">Conditions pulled from official NPS and National Weather Service sources on {fmt_date(WEEK["fetched"])}.</span><span class="wb-short">NPS + NWS data, {fmt_date(WEEK["fetched"]).rsplit(",", 1)[0]}</span> <a href="#sources">See sources</a></span></div></div>\n'''
+
+def page(rel, title, desc, canonical, body, active=None, extra_head="", weekbar=True):
     nav = [("index.html", "All parks", "home")] + [(f"parks/{p['slug']}/index.html", p["short"].replace("Great Smoky Mountains", "Smokies"), p["slug"]) for p in PARKS]
     navhtml = "".join(f'<a href="{rel}{h}"{" aria-current=\"page\"" if a == active else ""}>{e(t)}</a>' for h, t, a in nav)
     return f'''<!DOCTYPE html>
@@ -114,8 +117,7 @@ def page(rel, title, desc, canonical, body, active=None, extra_head=""):
       </div>
     </div>
   </header>
-  <div class="week-bar"><div class="inner"><span class="wk">{e(WEEK["label"])}</span><span class="wb-text"><span class="wb-long">Conditions pulled from official NPS and National Weather Service sources on {fmt_date(WEEK["fetched"])}.</span><span class="wb-short">NPS + NWS data, {fmt_date(WEEK["fetched"]).rsplit(",", 1)[0]}</span> <a href="#sources">See sources</a></span></div></div>
-  <main id="main">
+{weekbar_html() if weekbar else ""}  <main id="main">
 {body}
   </main>
   <footer class="site-footer">
@@ -134,6 +136,7 @@ def page(rel, title, desc, canonical, body, active=None, extra_head=""):
         <li><a href="https://skiready.goes.health/">SkiReady</a></li>
         <li><a href="{e(CHATGPT_URL)}" rel="noopener" data-cta="chatgpt-footer">Use GOES in ChatGPT</a></li>
         <li><a href="{e(CLAUDE_URL)}" rel="noopener" data-cta="claude-footer">Add GOES to Claude (connector)</a></li>
+        <li><a href="{rel}mcp/">GOES MCP server docs</a></li>
       </ul>
     </div>
   </footer>
@@ -579,6 +582,10 @@ URLS.insert(0, "")
 write("index.html", page(rel, "ParkReady Guides — National Park Entrance Conditions & Safety, This Week | GOES Health",
       "Weekly national park entrance briefings: open entrances, official NPS closures, NWS forecasts, and what to prepare for this week — plus the GOES app, your outdoor safety companion that works offline.",
       "", body, active="home", extra_head=jsonld()))
+
+# ---------------- MCP docs page (parks.goes.health/mcp/) for the Claude directory + ChatGPT listing
+import mcp_page
+mcp_page.build(globals())
 
 # ---------------- sitemap / robots
 lastmod = WEEK["fetched"]

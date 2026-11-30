@@ -41,6 +41,8 @@ def md_path(html_path):
     """'' -> index.md ; parks/x/index.html -> parks/x/index.md ; parks/x/y.html -> parks/x/y.md"""
     if html_path in ("", "index.html"):
         return "index.md"
+    if html_path.endswith("/"):
+        return html_path + "index.md"
     return html_path[:-5] + ".md" if html_path.endswith(".html") else html_path + ".md"
 
 
@@ -427,7 +429,8 @@ def emit(ROOT, BASE, D, COND, URLS, write):
         "",
         "## Connect as a tool (MCP)",
         "",
-        f"- [GOES MCP server]({MCP_URL}): Free, read-only remote MCP server (Streamable HTTP, no auth). Tools: get_park_conditions, list_parks, get_nws_forecast_and_alerts, get_outdoor_safety_guidance, heat guides, GOES app info. Listed in the official MCP Registry as `health.goes/goes-mcp`",
+        f"- [GOES MCP server]({MCP_URL}): Free, read-only remote MCP server v0.3.0 (Streamable HTTP, no auth), 10 tools: list_parks and get_park_conditions (ParkReady), get_nws_forecast_and_alerts (live NWS alerts and forecast for a U.S. point), list_ski_cold_guides, get_ski_cold_guide and get_ski_resort_conditions (SkiReady), list_heat_guides and get_heat_guide (HeatReady), get_outdoor_safety_guidance (official CDC/NWS/NPS/EPA/OSHA/Red Cross pointers) and get_goes_app_info. Listed in the official MCP Registry as `health.goes/goes-mcp`",
+        f"- [MCP server docs]({BASE}mcp/index.md): Setup for Claude and ChatGPT, all 10 tools, example prompts, privacy and safety notes (HTML: {BASE}mcp/)",
         f"- [Server card]({MCP_CARD}): MCP Server Card (connection metadata)",
         "- [Use GOES in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6af8cbdee4e88191a8d42d090f00cf59): The GOES Health plugin in the ChatGPT plugin directory (same read-only server)",
         "- [Add GOES to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=GOES%20Health&connectorUrl=https%3A%2F%2Fgoes-mcp.goes-health.workers.dev%2Fmcp): Install link for a Claude custom connector (read-only, no account)",
