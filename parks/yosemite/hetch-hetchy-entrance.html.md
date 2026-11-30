@@ -1,6 +1,6 @@
 # Yosemite Hetch Hetchy Entrance: this week
 
-> Week of Nov 23–29, 2026 · Yosemite National Park · Evergreen Road (off Hwy 120) · Status: **Daylight only — closes for snow**. Facts fetched Nov 23, 2026 from official NPS and NWS sources.
+> Week of Nov 30–Dec 6, 2026 · Yosemite National Park · Evergreen Road (off Hwy 120) · Status: **Daylight only — closes for snow**. Facts fetched Nov 30, 2026 from official NPS and NWS sources.
 
 HTML version: https://parks.goes.health/parks/yosemite/hetch-hetchy-entrance.html
 
@@ -8,8 +8,8 @@ Hetch Hetchy is Yosemite's quiet northwest corner, a reservoir valley at about 3
 
 ## This week at the Hetch Hetchy Entrance (official conditions)
 
-- **Heads-up:** Hetch Hetchy Road: open sunrise to sunset only, and closed when it's snowing or snow is forecast overnight. Day visitors must leave by sunset; the road is closed to all vehicles overnight. Sources: [Yosemite Current Conditions (updated Nov 20, 2026)](https://www.nps.gov/yose/planyourvisit/conditions.htm); [Yosemite operating hours (Hetch Hetchy daylight hours)](https://www.nps.gov/yose/planyourvisit/hours.htm); [NPS Data API (parks, operating hours, fees)](https://www.nps.gov/subjects/developer/api-documentation.htm)
-- **Open:** No current trail closures in the Hetch Hetchy area. Sources: [Yosemite Current Conditions (updated Nov 20, 2026)](https://www.nps.gov/yose/planyourvisit/conditions.htm)
+- **Heads-up:** Hetch Hetchy Road: open sunrise to sunset only, and closed when it's snowing or snow is forecast overnight. Day visitors must leave by sunset; the road is closed to all vehicles overnight. Sources: [Yosemite Current Conditions (updated Nov 25, 2026)](https://www.nps.gov/yose/planyourvisit/conditions.htm); [Yosemite operating hours (Hetch Hetchy daylight hours)](https://www.nps.gov/yose/planyourvisit/hours.htm); [NPS Data API (parks, operating hours, fees)](https://www.nps.gov/subjects/developer/api-documentation.htm)
+- **Open:** No current trail closures in the Hetch Hetchy area. Sources: [Yosemite Current Conditions (updated Nov 25, 2026)](https://www.nps.gov/yose/planyourvisit/conditions.htm)
 - **Info:** Swimming and boating are prohibited in the reservoir (it's a drinking water supply). Pets aren't allowed on the dam or trails. Sources: [Yosemite: Hetch Hetchy day hikes](https://www.nps.gov/yose/planyourvisit/hetchhetchy.htm)
 
 **Entrance fee:** Private vehicle $35. Non-US residents 16+ pay an additional $100 nonresident fee unless entering with an annual / America the Beautiful pass. Sources: [NPS Yosemite fees & passes](https://www.nps.gov/yose/planyourvisit/fees.htm); [NPS Data API (parks, operating hours, fees)](https://www.nps.gov/subjects/developer/api-documentation.htm)
@@ -18,26 +18,26 @@ Hetch Hetchy is Yosemite's quiet northwest corner, a reservoir valley at about 3
 
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 52°F | Widespread Frost then Mostly Sunny | 0 to 5 mph |
-| Tonight | 30°F | Widespread Frost | 5 to 10 mph |
-| Tuesday | 57°F | Widespread Frost then Partly Sunny | 0 to 10 mph |
-| Tuesday Night | 33°F | Mostly Cloudy | 5 mph |
-| Wednesday | 58°F | Mostly Sunny | 0 to 5 mph |
-| Wednesday Night | 34°F | Areas Of Frost | 0 to 10 mph |
-| Thanksgiving Day | 65°F | Mostly Sunny | 0 to 5 mph |
-| Thursday Night | 38°F | Mostly Cloudy | 5 to 15 mph |
+| Today | 53°F | Light Rain Likely | 5 mph |
+| Tonight | 34°F | Light Rain then Showers And Thunderstorms | 0 to 5 mph |
+| Tuesday | 52°F | Slight Chance Light Rain | 0 to 5 mph |
+| Tuesday Night | 33°F | Partly Cloudy | 5 to 10 mph |
+| Wednesday | 57°F | Areas Of Frost then Sunny | 0 to 10 mph |
+| Wednesday Night | 31°F | Widespread Frost | 0 to 5 mph |
+| Thursday | 53°F | Light Rain | 5 mph |
+| Thursday Night | 31°F | Rain then Showers And Thunderstorms | 0 to 5 mph |
 
-Snapshot from the National Weather Service, fetched Nov 23, 2026. Live forecast: https://forecast.weather.gov/MapClick.php?lat=37.886&lon=-119.841
+Snapshot from the National Weather Service, fetched Nov 30, 2026. Live forecast: https://forecast.weather.gov/MapClick.php?lat=37.886&lon=-119.841
 
 ## What actually matters here this season
 
 The goal is a good trip, not a scary one. These are the hazards NPS highlights for this area and season, and what to do about each.
 
-- **Getting caught by darkness.** Sunset comes early in mid-November and the gate closes at sunset. Turn around with daylight to spare: a twisted ankle on the Wapama Falls trail can turn into a cold night out. Sources: [Yosemite operating hours (Hetch Hetchy daylight hours)](https://www.nps.gov/yose/planyourvisit/hours.htm); [Yosemite: Hetch Hetchy day hikes](https://www.nps.gov/yose/planyourvisit/hetchhetchy.htm)
+- **Getting caught by darkness.** Sunset comes early in early December and the gate closes at sunset. Turn around with daylight to spare: a twisted ankle on the Wapama Falls trail can turn into a cold night out. Sources: [Yosemite operating hours (Hetch Hetchy daylight hours)](https://www.nps.gov/yose/planyourvisit/hours.htm); [Yosemite: Hetch Hetchy day hikes](https://www.nps.gov/yose/planyourvisit/hetchhetchy.htm)
   - In GOES: Offline interactive health assessment + 50+ visual how-to guides
 - **Rattlesnakes and poison oak.** NPS's Hetch Hetchy page tells hikers to watch for rattlesnakes and poison oak. Sources: [Yosemite: Hetch Hetchy day hikes](https://www.nps.gov/yose/planyourvisit/hetchhetchy.htm)
   - In GOES: Wildlife Encounters (venomous snakes) + Poisonous Plants (poison oak, ivy, sumac)
-- **Frost and a late-week rain chance.** This week's NWS forecast here: widespread frost early in the week, highs around 52–68°F, lows around 30–38°F, and light rain likely Saturday night. If snow is forecast overnight, the road may not open. Sources: [National Weather Service point forecasts (api.weather.gov, fetched Nov 23)](https://www.weather.gov/); [Yosemite Current Conditions (updated Nov 20, 2026)](https://www.nps.gov/yose/planyourvisit/conditions.htm)
+- **Frost, rain and possible snow.** This week's NWS forecast here: rain Monday and Monday night, frost Wednesday, rain and showers Thursday into Friday, then a slight chance of rain and snow Friday night and Sunday night, with highs around 45–57°F and lows around 24–34°F. If snow is forecast overnight, the road may not open. Sources: [National Weather Service point forecasts (api.weather.gov, fetched Nov 30)](https://www.weather.gov/); [Yosemite Current Conditions (updated Nov 25, 2026)](https://www.nps.gov/yose/planyourvisit/conditions.htm)
   - In GOES: Environmental Health: hypothermia and frostbite assessments
 
 ## Checklist for the Hetch Hetchy Entrance
@@ -51,21 +51,21 @@ Follow official NPS rules, posted closures and ranger instructions. They overrid
 
 ## Yosemite park-wide
 
-- **Black bears in all areas.** NPS: bears remain active in all areas of the park. Store food properly, use bear-proof dumpsters, and stay at least 50 yards from bears in forest and meadows — but yell at and scare away a bear that approaches you or is in a developed area. Yosemite has an estimated 300–500 black bears and no grizzlies. Sources: [Yosemite Current Conditions (updated Nov 20, 2026)](https://www.nps.gov/yose/planyourvisit/conditions.htm); [Yosemite bears](https://www.nps.gov/yose/learn/nature/bears.htm)
+- **Black bears in all areas.** NPS: bears remain active in all areas of the park. Store food properly, use bear-proof dumpsters, and stay at least 50 yards from bears in forest and meadows — but yell at and scare away a bear that approaches you or is in a developed area. Yosemite has an estimated 300–500 black bears and no grizzlies. Sources: [Yosemite Current Conditions (updated Nov 25, 2026)](https://www.nps.gov/yose/planyourvisit/conditions.htm); [Yosemite bears](https://www.nps.gov/yose/learn/nature/bears.htm)
   - In GOES: Wildlife Encounters: location-specific risk indicators for bears and other dangerous animals
-- **Rivers and slick rock.** Waterfalls are flowing low, as usual for November, but NPS still asks visitors to use caution along rivers and creeks: rocks are slippery even when dry. Sources: [Yosemite Current Conditions (updated Nov 20, 2026)](https://www.nps.gov/yose/planyourvisit/conditions.htm)
+- **Rivers and slick rock.** Waterfalls are flowing low, as usual for November, but NPS still asks visitors to use caution along rivers and creeks: rocks are slippery even when dry. Sources: [Yosemite Current Conditions (updated Nov 25, 2026)](https://www.nps.gov/yose/planyourvisit/conditions.htm)
   - In GOES: Offline interactive health assessment + 50+ visual how-to guides
-- **Frosty mornings, chains and ice.** There are no NWS watches or warnings for the park this week. Days are mild (50s to mid-60s in the Valley), but NWS forecasts widespread frost near Big Oak Flat and Hetch Hetchy with lows around 28–34°F. NPS: carry chains even with 4WD and expect icy spots on mostly dry roads. Sources: [Yosemite Current Conditions (updated Nov 20, 2026)](https://www.nps.gov/yose/planyourvisit/conditions.htm); [National Weather Service point forecasts (api.weather.gov, fetched Nov 23)](https://www.weather.gov/)
+- **Rain, then snow, chains and ice.** There were no NWS watches or warnings for the park when we checked. Highs in the Valley run around 43–55°F, with rain Monday into Tuesday and rain and snow from Thursday night; NWS forecasts frost near Big Oak Flat and Hetch Hetchy Wednesday night, with lows down to about 22–24°F. NPS: carry chains even with 4WD and expect icy spots on mostly dry roads. Sources: [Yosemite Current Conditions (updated Nov 25, 2026)](https://www.nps.gov/yose/planyourvisit/conditions.htm); [National Weather Service point forecasts (api.weather.gov, fetched Nov 30)](https://www.weather.gov/)
   - In GOES: Environmental Health: hypothermia and frostbite assessments
-- **Smoke and air quality.** The Dome Fire (Sept–Oct) was 86% contained with minimal activity as of NPS's Oct 13 update, and fire closures remain around the Glacier Point Road area. Air quality can still be affected by fires elsewhere or prescribed burns, so check current AQI before strenuous hikes. Sources: [Dome Fire update, Oct 13, 2026](https://www.nps.gov/yose/learn/news/dome-fire-update-october-13-2026-morning.htm); [Yosemite Current Conditions (updated Nov 20, 2026)](https://www.nps.gov/yose/planyourvisit/conditions.htm); [AirNow fire & smoke map](https://fire.airnow.gov/)
+- **Smoke and air quality.** The Dome Fire (Sept–Oct) was 86% contained with minimal activity as of NPS's Oct 13 update, and fire closures remain around the Glacier Point Road area. Air quality can still be affected by fires elsewhere or prescribed burns, so check current AQI before strenuous hikes. Sources: [Dome Fire update, Oct 13, 2026](https://www.nps.gov/yose/learn/news/dome-fire-update-october-13-2026-morning.htm); [Yosemite Current Conditions (updated Nov 25, 2026)](https://www.nps.gov/yose/planyourvisit/conditions.htm); [AirNow fire & smoke map](https://fire.airnow.gov/)
   - In GOES: Respiratory Hazards: smoke, pollution and pollen (AQI) monitoring
 
 ## All active Yosemite NPS alerts
 
-From the NPS Data API, fetched Nov 23, 2026. Live: https://www.nps.gov/yose/planyourvisit/conditions.htm
+From the NPS Data API, fetched Nov 30, 2026. Live: https://www.nps.gov/yose/planyourvisit/conditions.htm
 
-- **[Park Closure] Tioga and Glacier Point Roads are closed due snow.** Tioga Road (continuation of Highway 120 through the park) and Glacier Point Road are closed for the season. They usually reopen in late May or June, depending on conditions. (https://www.nps.gov/yose/planyourvisit/wroads.htm)
 - **[Information] Tire chains may be required.** Carry tire chains in your car and be prepared to use them (even if your car has four-wheel drive): chains may become mandatory at any time. Drive carefully even when there are no chain requirements: you may encounter icy spots on mostly dry roads. (https://www.nps.gov/yose/planyourvisit/tirechains.htm)
+- **[Park Closure] Tioga and Glacier Point Roads are closed due snow.** Tioga Road (continuation of Highway 120 through the park) and Glacier Point Road are closed for the season. They usually reopen in late May or June, depending on conditions. (https://www.nps.gov/yose/planyourvisit/wroads.htm)
 
 ## Get the GOES app before the gate
 
@@ -83,19 +83,19 @@ Free to download. Premium features need a monthly or annual subscription after a
 
 - [Arch Rock Entrance](https://parks.goes.health/parks/yosemite/arch-rock-entrance.md): Open — Hwy 140 / El Portal Road
 - [Big Oak Flat Entrance](https://parks.goes.health/parks/yosemite/big-oak-flat-entrance.md): Open — weekday delays
-- [South Entrance](https://parks.goes.health/parks/yosemite/south-entrance.md): Call for Hwy 41 status
+- [South Entrance](https://parks.goes.health/parks/yosemite/south-entrance.md): Open — Hwy 41 / Wawona Road
 - [Yosemite overview, closures and park-wide risks](https://parks.goes.health/parks/yosemite/index.md)
 
 ## Sources
 
-Fetched Mon Nov 23, 2026, about 9 am Pacific. We don't publish wait times, wildlife sightings or conditions we can't source.
+Fetched Mon Nov 30, 2026, about 9 am Pacific. We don't publish wait times, wildlife sightings or conditions we can't source.
 
-- [Yosemite Current Conditions (updated Nov 20, 2026)](https://www.nps.gov/yose/planyourvisit/conditions.htm)
+- [Yosemite Current Conditions (updated Nov 25, 2026)](https://www.nps.gov/yose/planyourvisit/conditions.htm)
 - [Yosemite operating hours (Hetch Hetchy daylight hours)](https://www.nps.gov/yose/planyourvisit/hours.htm)
 - [NPS Data API (parks, operating hours, fees)](https://www.nps.gov/subjects/developer/api-documentation.htm)
 - [Yosemite: Hetch Hetchy day hikes](https://www.nps.gov/yose/planyourvisit/hetchhetchy.htm)
-- [National Weather Service point forecasts (api.weather.gov, fetched Nov 23)](https://www.weather.gov/)
-- [NPS Yosemite alerts (NPS Data API, fetched Nov 23)](https://www.nps.gov/yose/planyourvisit/conditions.htm)
+- [National Weather Service point forecasts (api.weather.gov, fetched Nov 30)](https://www.weather.gov/)
+- [NPS Yosemite alerts (NPS Data API, fetched Nov 30)](https://www.nps.gov/yose/planyourvisit/conditions.htm)
 - [NPS Yosemite fees & passes](https://www.nps.gov/yose/planyourvisit/fees.htm)
 - [Yosemite bears](https://www.nps.gov/yose/learn/nature/bears.htm)
 - [Dome Fire update, Oct 13, 2026](https://www.nps.gov/yose/learn/news/dome-fire-update-october-13-2026-morning.htm)
@@ -106,4 +106,4 @@ Fetched Mon Nov 23, 2026, about 9 am Pacific. We don't publish wait times, wildl
 
 *GOES provides guidance. It is not a substitute for professional medical care. ParkReady Guides is not affiliated with or endorsed by the National Park Service. Always follow official NPS rules, posted closures and ranger instructions. Conditions change quickly; check the linked NPS pages before you go. In an emergency, call 911.*
 
-ParkReady Guides by GOES Health · Week of Nov 23–29, 2026 · facts fetched Nov 23, 2026 from NPS and NWS. Agent overview: https://parks.goes.health/llms.txt · Conditions feed (JSON): https://parks.goes.health/conditions.json
+ParkReady Guides by GOES Health · Week of Nov 30–Dec 6, 2026 · facts fetched Nov 30, 2026 from NPS and NWS. Agent overview: https://parks.goes.health/llms.txt · Conditions feed (JSON): https://parks.goes.health/conditions.json

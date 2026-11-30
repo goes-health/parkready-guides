@@ -1,6 +1,6 @@
 # Grand Canyon South Entrance: this week
 
-> Week of Nov 23–29, 2026 · Grand Canyon National Park · Tusayan, AZ (Hwy 64 / 180) · Status: **Open 24/7 — lodging reopened Nov 20**. Facts fetched Nov 23, 2026 from official NPS and NWS sources.
+> Week of Nov 30–Dec 6, 2026 · Grand Canyon National Park · Tusayan, AZ (Hwy 64 / 180) · Status: **Open 24/7 — lodging reopened Nov 20**. Facts fetched Nov 30, 2026 from official NPS and NWS sources.
 
 HTML version: https://parks.goes.health/parks/grand-canyon/south-entrance.html
 
@@ -12,7 +12,7 @@ The South Entrance just north of Tusayan is the main gate into Grand Canyon's So
 - **Heads-up:** NPS notes this station has the longest lines, with waits of up to 2 hours between 9:30 am and 4 pm. That's NPS's general guidance, not a live wait time. Desert View (East) usually has shorter waits. Sources: [NPS Data API (parks, operating hours, fees)](https://www.nps.gov/subjects/developer/api-documentation.htm)
 - **Open:** South Rim lodging reopened to overnight guests Fri Nov 20: El Tovar, Thunderbird, Kachina, Bright Angel, Maswik and Yavapai lodges. Food and beverage services are resuming gradually; check NPS for current dining hours. Sources: [News release: Stage 3 water conservation and South Rim lodging reopens Nov 20 (Nov 18, 2026)](https://www.nps.gov/grca/learn/news/transitions-to-stage-3-water-conservation-measures-and-south-rim-lodging-reopens-nov-20.htm)
 - **Info:** Stage 2 fire restrictions were lifted on the South Rim Nov 4; Stage 1 remains. Campfires at Mather Campground are allowed only in established rings. Sources: [News release: Stage 2 fire restrictions rescinded on South Rim (Nov 4, 2026)](https://www.nps.gov/grca/learn/news/stage-2-fire-restrictions-rescinded-on-south-rim.htm)
-- **Open:** Open trails: Bright Angel to River Resthouse, Plateau Point, River Trail, South Kaibab to the Black Bridge, and Tonto Trail (Tip-Off to Havasupai Gardens). Expect intermittent closures for Bright Angel Trail repairs, and, since Nov 18, intermittent delays just above 3-Mile Resthouse for rockfall mitigation work. Sources: [Grand Canyon Key Hiking Messages (updated Oct 27, 2026)](https://www.nps.gov/grca/planyourvisit/key-messages.htm); [News release: Select inner canyon trails reopen (Oct 26, 2026)](https://www.nps.gov/grca/learn/news/select-inner-canyon-trails-reopen-in-grand-canyon-national-park.htm); [NPS Grand Canyon alerts (NPS Data API, fetched Nov 23)](https://www.nps.gov/grca/planyourvisit/conditions.htm)
+- **Open:** Open trails: Bright Angel to River Resthouse, Plateau Point, River Trail, South Kaibab to the Black Bridge, and Tonto Trail (Tip-Off to Havasupai Gardens). Expect intermittent closures for Bright Angel Trail repairs, and, since Nov 18, intermittent delays just above 3-Mile Resthouse for rockfall mitigation work. Sources: [Grand Canyon Key Hiking Messages (updated Oct 27, 2026)](https://www.nps.gov/grca/planyourvisit/key-messages.htm); [News release: Select inner canyon trails reopen (Oct 26, 2026)](https://www.nps.gov/grca/learn/news/select-inner-canyon-trails-reopen-in-grand-canyon-national-park.htm); [NPS Grand Canyon alerts (NPS Data API, fetched Nov 30)](https://www.nps.gov/grca/planyourvisit/conditions.htm)
 
 **Entrance fee:** Private vehicle $35 (cash is not accepted at the entrances). Non-US residents 16+ pay an additional $100 nonresident fee unless entering with an annual / America the Beautiful pass. Sources: [NPS Grand Canyon fees & passes](https://www.nps.gov/grca/planyourvisit/fees.htm); [NPS Data API (parks, operating hours, fees)](https://www.nps.gov/subjects/developer/api-documentation.htm)
 
@@ -20,16 +20,16 @@ The South Entrance just north of Tusayan is the main gate into Grand Canyon's So
 
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 46°F | Sunny | 2 to 6 mph |
-| Tonight | 16°F | Mostly Clear | 5 mph |
-| Tuesday | 49°F | Sunny | 5 to 10 mph |
-| Tuesday Night | 22°F | Mostly Clear | 2 to 6 mph |
-| Wednesday | 51°F | Mostly Sunny | 5 mph |
-| Wednesday Night | 21°F | Partly Cloudy | 5 mph |
-| Thanksgiving Day | 54°F | Sunny | 1 to 5 mph |
-| Thursday Night | 26°F | Mostly Clear | 1 mph |
+| Today | 55°F | Mostly Sunny | 5 mph |
+| Tonight | 31°F | Mostly Cloudy | 2 mph |
+| Tuesday | 54°F | Mostly Sunny then Slight Chance Rain Showers | 5 mph |
+| Tuesday Night | 35°F | Rain Showers | 3 mph |
+| Wednesday | 44°F | Rain And Snow Showers Likely | 3 mph |
+| Wednesday Night | 27°F | Slight Chance Rain And Snow Showers then Mostly Cloudy | 1 mph |
+| Thursday | 48°F | Mostly Sunny | 2 mph |
+| Thursday Night | 29°F | Mostly Cloudy then Slight Chance Snow Showers | 2 mph |
 
-Snapshot from the National Weather Service, fetched Nov 23, 2026. Live forecast: https://forecast.weather.gov/MapClick.php?lat=35.993&lon=-112.121
+Snapshot from the National Weather Service, fetched Nov 30, 2026. Live forecast: https://forecast.weather.gov/MapClick.php?lat=35.993&lon=-112.121
 
 ## What actually matters here this season
 
@@ -37,7 +37,7 @@ The goal is a good trip, not a scary one. These are the hazards NPS highlights f
 
 - **Dehydration in high, dry air.** At 7,000 feet in desert air you lose water fast. The South Rim is on Stage 3 water conservation and inner-canyon water stations are off, so fill up at the rim and carry what you need. Sources: [Grand Canyon safety: elevation, rim edges, winter](https://www.nps.gov/grca/planyourvisit/safety.htm); [Grand Canyon Key Hiking Messages (updated Oct 27, 2026)](https://www.nps.gov/grca/planyourvisit/key-messages.htm)
   - In GOES: High Altitude Illness: personalized altitude risk
-- **Cold mornings and icy rim paths.** NWS forecast for the South Rim this week: sunny and dry, highs around 46–59°F, but lows as cold as 16°F. Shady stretches of trail can stay icy, and freeze/thaw increases rockfall. Sources: [National Weather Service point forecasts (api.weather.gov, fetched Nov 23)](https://www.weather.gov/); [Grand Canyon Key Hiking Messages (updated Oct 27, 2026)](https://www.nps.gov/grca/planyourvisit/key-messages.htm)
+- **Cold mornings and icy rim paths.** NWS forecast for the South Rim this week: mostly sunny Monday and Tuesday, rain and snow showers Tuesday night into Wednesday, and rain and snow showers likely Friday night and Saturday, with highs around 43–55°F and lows down to about 22°F. Shady stretches of trail can stay icy, and freeze/thaw increases rockfall. Sources: [National Weather Service point forecasts (api.weather.gov, fetched Nov 30)](https://www.weather.gov/); [Grand Canyon Key Hiking Messages (updated Oct 27, 2026)](https://www.nps.gov/grca/planyourvisit/key-messages.htm)
   - In GOES: Environmental Health: hypothermia and frostbite assessments
 - **Hiking down is the easy half.** NPS: rescue is not guaranteed and response can be delayed. If you feel nauseated, dizzy or exhausted, stop, rest, and slowly eat and drink. Don't force fluids; drinking too much can cause hyponatremia. Sources: [Grand Canyon Key Hiking Messages (updated Oct 27, 2026)](https://www.nps.gov/grca/planyourvisit/key-messages.htm); [News release: Select inner canyon trails reopen (Oct 26, 2026)](https://www.nps.gov/grca/learn/news/select-inner-canyon-trails-reopen-in-grand-canyon-national-park.htm)
   - In GOES: Offline interactive health assessment + 50+ visual how-to guides
@@ -54,7 +54,7 @@ Follow official NPS rules, posted closures and ranger instructions. They overrid
 
 ## Grand Canyon park-wide
 
-- **Water: carry your own on the trail.** The South Rim moved to Stage 3 water conservation on Nov 20, and NPS asks visitors to keep conserving. Inner-canyon water is off everywhere (1.5 Mile and 3 Mile resthouses, Havasupai Gardens) for the rest of the winter. Potable water tanks are at the Bright Angel and South Kaibab trailheads. Carry all your water or a reliable treatment method. Sources: [News release: Stage 3 water conservation and South Rim lodging reopens Nov 20 (Nov 18, 2026)](https://www.nps.gov/grca/learn/news/transitions-to-stage-3-water-conservation-measures-and-south-rim-lodging-reopens-nov-20.htm); [Grand Canyon Key Hiking Messages (updated Oct 27, 2026)](https://www.nps.gov/grca/planyourvisit/key-messages.htm); [News release: Select inner canyon trails reopen (Oct 26, 2026)](https://www.nps.gov/grca/learn/news/select-inner-canyon-trails-reopen-in-grand-canyon-national-park.htm); [NPS Grand Canyon alerts (NPS Data API, fetched Nov 23)](https://www.nps.gov/grca/planyourvisit/conditions.htm)
+- **Water: carry your own on the trail.** The South Rim moved to Stage 3 water conservation on Nov 20, and NPS asks visitors to keep conserving. Inner-canyon water is off everywhere (1.5 Mile and 3 Mile resthouses, Havasupai Gardens) for the rest of the winter. Potable water tanks are at the Bright Angel and South Kaibab trailheads. Carry all your water or a reliable treatment method. Sources: [News release: Stage 3 water conservation and South Rim lodging reopens Nov 20 (Nov 18, 2026)](https://www.nps.gov/grca/learn/news/transitions-to-stage-3-water-conservation-measures-and-south-rim-lodging-reopens-nov-20.htm); [Grand Canyon Key Hiking Messages (updated Oct 27, 2026)](https://www.nps.gov/grca/planyourvisit/key-messages.htm); [News release: Select inner canyon trails reopen (Oct 26, 2026)](https://www.nps.gov/grca/learn/news/select-inner-canyon-trails-reopen-in-grand-canyon-national-park.htm); [NPS Grand Canyon alerts (NPS Data API, fetched Nov 30)](https://www.nps.gov/grca/planyourvisit/conditions.htm)
   - In GOES: Offline interactive health assessment + 50+ visual how-to guides
 - **Elevation.** The South Rim is about 7,000 ft and the North Rim about 8,000 ft. NPS warns the altitude and dry air can cause dehydration, nausea, shortness of breath and exhaustion, so take your time at overlooks. Sources: [Grand Canyon safety: elevation, rim edges, winter](https://www.nps.gov/grca/planyourvisit/safety.htm)
   - In GOES: High Altitude Illness: personalized altitude risk
@@ -65,7 +65,7 @@ Follow official NPS rules, posted closures and ranger instructions. They overrid
 
 ## All active Grand Canyon NPS alerts
 
-From the NPS Data API, fetched Nov 23, 2026. Live: https://www.nps.gov/grca/planyourvisit/conditions.htm
+From the NPS Data API, fetched Nov 30, 2026. Live: https://www.nps.gov/grca/planyourvisit/conditions.htm
 
 - **[Park Closure] INNER CANYON TRAIL CLOSURES.** Current trail closures: the entire North Kaibab Trail (including Cottonwood Campground), Phantom Ranch, Bright Angel Campground, Silver Bridge, and the Black Bridge. Please do not attempt to access the closed areas. Beginning Nov. 18, intermittent trail delays will occur just above 3-Mile Resthouse on the Bright Angel Trail as trail crew continues rockfall mitigation work.
 - **[Danger] INNER CANYON WATER SHUTOFFS.** Beginning Sep. 6, no potable water will be available in the inner canyon, including along the Bright Angel Trail (1.5 Mile Resthouse, 3-Mile Resthouse, Havasupai Gardens day use and campground). All backpackers and hikers should carry water filtration and treatment OR carry all water with them. (https://www.nps.gov/grca/planyourvisit/key-messages.htm)
@@ -86,12 +86,12 @@ Free to download. Premium features need a monthly or annual subscription after a
 ## Other Grand Canyon entrances
 
 - [Desert View (East) Entrance](https://parks.goes.health/parks/grand-canyon/desert-view-east-entrance.md): Open 24/7
-- [North Rim Entrance](https://parks.goes.health/parks/grand-canyon/north-rim-entrance.md): Limited day use — closes Nov 30
+- [North Rim Entrance](https://parks.goes.health/parks/grand-canyon/north-rim-entrance.md): Closed for winter from sunset Nov 30
 - [Grand Canyon overview, closures and park-wide risks](https://parks.goes.health/parks/grand-canyon/index.md)
 
 ## Sources
 
-Fetched Mon Nov 23, 2026, about 9 am Pacific. We don't publish wait times, wildlife sightings or conditions we can't source.
+Fetched Mon Nov 30, 2026, about 9 am Pacific. We don't publish wait times, wildlife sightings or conditions we can't source.
 
 - [Grand Canyon operating hours](https://www.nps.gov/grca/planyourvisit/hours.htm)
 - [NPS Data API (parks, operating hours, fees)](https://www.nps.gov/subjects/developer/api-documentation.htm)
@@ -99,14 +99,15 @@ Fetched Mon Nov 23, 2026, about 9 am Pacific. We don't publish wait times, wildl
 - [News release: Stage 2 fire restrictions rescinded on South Rim (Nov 4, 2026)](https://www.nps.gov/grca/learn/news/stage-2-fire-restrictions-rescinded-on-south-rim.htm)
 - [Grand Canyon Key Hiking Messages (updated Oct 27, 2026)](https://www.nps.gov/grca/planyourvisit/key-messages.htm)
 - [News release: Select inner canyon trails reopen (Oct 26, 2026)](https://www.nps.gov/grca/learn/news/select-inner-canyon-trails-reopen-in-grand-canyon-national-park.htm)
-- [NPS Grand Canyon alerts (NPS Data API, fetched Nov 23)](https://www.nps.gov/grca/planyourvisit/conditions.htm)
+- [NPS Grand Canyon alerts (NPS Data API, fetched Nov 30)](https://www.nps.gov/grca/planyourvisit/conditions.htm)
 - [Grand Canyon safety: elevation, rim edges, winter](https://www.nps.gov/grca/planyourvisit/safety.htm)
-- [National Weather Service point forecasts (api.weather.gov, fetched Nov 23)](https://www.weather.gov/)
+- [National Weather Service point forecasts (api.weather.gov, fetched Nov 30)](https://www.weather.gov/)
 - [NPS Grand Canyon fees & passes](https://www.nps.gov/grca/planyourvisit/fees.htm)
+- [News release: Modified fall operations at the North Rim (Sep 30, 2026)](https://www.nps.gov/grca/learn/news/modified-fall-operations-north-rim-2026.htm)
 - [NPS Grand Canyon National Park](https://www.nps.gov/grca/index.htm)
 
 ---
 
 *GOES provides guidance. It is not a substitute for professional medical care. ParkReady Guides is not affiliated with or endorsed by the National Park Service. Always follow official NPS rules, posted closures and ranger instructions. Conditions change quickly; check the linked NPS pages before you go. In an emergency, call 911.*
 
-ParkReady Guides by GOES Health · Week of Nov 23–29, 2026 · facts fetched Nov 23, 2026 from NPS and NWS. Agent overview: https://parks.goes.health/llms.txt · Conditions feed (JSON): https://parks.goes.health/conditions.json
+ParkReady Guides by GOES Health · Week of Nov 30–Dec 6, 2026 · facts fetched Nov 30, 2026 from NPS and NWS. Agent overview: https://parks.goes.health/llms.txt · Conditions feed (JSON): https://parks.goes.health/conditions.json

@@ -11,13 +11,14 @@ src("grca-hours", "Grand Canyon operating hours", "https://www.nps.gov/grca/plan
 PARKS.append({
  "slug": "grand-canyon", "code": "grca", "name": "Grand Canyon National Park", "short": "Grand Canyon",
  "state": "AZ",
- "tagline": "South Rim hotels reopened Nov 20 and water rules eased to Stage 3. Still pack water for the trail.",
- "summary": "Good news at Grand Canyon: on Friday, Nov. 20 the park moved from Stage 4 to Stage 3 water conservation, and South Rim hotels reopened to overnight guests (El Tovar, Thunderbird, Kachina, Bright Angel, Maswik and Yavapai lodges). NPS says food and beverage services are resuming gradually and asks everyone to keep conserving water. The Aug. 29 flash flood that damaged the Transcanyon Waterline still has inner-canyon water off and Phantom Ranch and the North Kaibab Trail closed. Both South Rim entrances are open 24/7, and NWS forecasts a sunny, dry week.",
+ "tagline": "The South Rim is open 24/7 with lodging back; the North Rim gate closes for winter at sunset Nov 30.",
+ "summary": "Good news at Grand Canyon: on Friday, Nov. 20 the park moved from Stage 4 to Stage 3 water conservation, and South Rim hotels reopened to overnight guests (El Tovar, Thunderbird, Kachina, Bright Angel, Maswik and Yavapai lodges). NPS says food and beverage services are resuming gradually and asks everyone to keep conserving water. The Aug. 29 flash flood that damaged the Transcanyon Waterline still has inner-canyon water off and Phantom Ranch and the North Kaibab Trail closed. Both South Rim entrances are open 24/7. The North Rim entrance gate on SR 67 closes for winter at sunset today, Nov 30, per NPS. NWS forecasts rain and snow showers Tuesday night into Wednesday and again Friday into the weekend.",
  "summary_sources": ["grca-lodging", "grca-alerts", "grca-key", "nws"],
  "cta_reason": "7,000-foot rims, icy overlook paths, a rim edge with no second chances, and no water in the inner canyon. GOES carries altitude, cold and dehydration guidance offline.",
  "fees": "Private vehicle $35 (cash is not accepted at the entrances). Non-US residents 16+ pay an additional $100 nonresident fee unless entering with an annual / America the Beautiful pass.",
  "fees_sources": ["grca-fees", "nps-api"],
  "closed": [
+   {"name": "North Rim Entrance (SR 67)", "note": "NPS says the North Rim entrance gate on State Route 67 closes for the winter at sunset Nov 30, 2026 (or after the first major snowstorm, if that came first). Nearest services are at Jacob Lake, about 45 miles north.", "sources": ["grca-nr"]},
    {"name": "Phantom Ranch, Bright Angel Campground, Black & Silver bridges, entire North Kaibab Trail", "note": "Closed after flash flooding, with no estimated reopening. Boat Beach is closed except for emergencies and brief scouting.", "sources": ["grca-key", "grca-trails", "grca-alerts"]},
  ],
  "park_risks": [
@@ -40,7 +41,7 @@ PARKS.append({
    ],
    "risks": [
      R("Dehydration in high, dry air", "At 7,000 feet in desert air you lose water fast. The South Rim is on Stage 3 water conservation and inner-canyon water stations are off, so fill up at the rim and carry what you need.", ["grca-safety", "grca-key"], "altitude"),
-     R("Cold mornings and icy rim paths", "NWS forecast for the South Rim this week: sunny and dry, highs around 46–59°F, but lows as cold as 16°F. Shady stretches of trail can stay icy, and freeze/thaw increases rockfall.", ["nws", "grca-key"], "cold"),
+     R("Cold mornings and icy rim paths", "NWS forecast for the South Rim this week: mostly sunny Monday and Tuesday, rain and snow showers Tuesday night into Wednesday, and rain and snow showers likely Friday night and Saturday, with highs around 43–55°F and lows down to about 22°F. Shady stretches of trail can stay icy, and freeze/thaw increases rockfall.", ["nws", "grca-key"], "cold"),
      R("Hiking down is the easy half", "NPS: rescue is not guaranteed and response can be delayed. If you feel nauseated, dizzy or exhausted, stop, rest, and slowly eat and drink. Don't force fluids; drinking too much can cause hyponatremia.", ["grca-key", "grca-trails"], "injury"),
    ],
    "prep": [
@@ -62,40 +63,40 @@ PARKS.append({
      C("Park-wide: Stage 3 water conservation since Nov 20, when South Rim lodging also reopened. NPS asks everyone to keep conserving water.", ["grca-lodging"], "caution"),
    ],
    "risks": [
-     R("Cold at the Watchtower", "NWS forecast for Desert View: sunny all week, highs around 40–53°F and lows around 28–37°F. The rim is exposed, so it feels colder in any wind.", ["nws"], "cold"),
+     R("Cold at the Watchtower", "NWS forecast for Desert View: mostly sunny Monday and Tuesday, snow showers likely Wednesday, then rain and snow showers Friday night into Saturday, with highs around 39–51°F and lows around 29–39°F. The rim is exposed, so it feels colder in any wind.", ["nws"], "cold"),
      R("Long, remote approach", "US 89 and SR 64 cross long empty stretches. NPS advises keeping your gas tank full and carrying water in the car.", ["grca-safety"], "weather"),
      R("Edges and overlooks", "Stay 6 feet back from the edge and behind railings, and watch children closely.", ["grca-safety"], "injury"),
    ],
    "prep": [
      ("Fuel and water before Cameron", "NPS: distances are deceiving out here."),
-     ("Layers and a windproof shell", "Sunny, but cold mornings on an exposed rim."),
+     ("Layers and a windproof shell", "Snow showers are in this week's forecast on an exposed rim."),
      ("Download GOES before the drive in", "Plan for gaps in coverage."),
    ],
    "cta_reason": "A cold, windy rim and long remote drives. Download GOES before Cameron so its offline guidance is on your phone when coverage drops.",
   },
   {
-   "slug": "north-rim-entrance", "name": "North Rim Entrance", "gateway": "Jacob Lake, AZ (SR 67)", "nws": "grca-north-rim", "status": "limited",
-   "status_label": "Limited day use — closes Nov 30",
-   "intro": "The North Rim entrance station is on State Route 67, 30 miles south of Jacob Lake. In fall 2026 the North Rim is in modified operations: day use only, with no services. The gate closes for winter at sunset Nov 30 or after the first major snowstorm, whichever comes first.",
+   "slug": "north-rim-entrance", "name": "North Rim Entrance", "gateway": "Jacob Lake, AZ (SR 67)", "nws": "grca-north-rim", "status": "closed",
+   "status_label": "Closed for winter from sunset Nov 30",
+   "intro": "The North Rim entrance station is on State Route 67, 30 miles south of Jacob Lake. NPS says the gate closes for winter at sunset Nov 30, 2026, or after the first major snowstorm, whichever comes first, so the North Rim is closed to vehicles for the rest of this week. Plan your Grand Canyon visit from the South Rim instead.",
    "conditions": [
-     C("North Rim: limited fall day use only. NO SERVICES — the campground, store and gas station are closed, and there's no fuel inside the park.", ["grca-cond", "grca-nr"], "caution"),
-     C("The SR 67 entrance gate closes at sunset Nov 30, 2026, or after the first major snowstorm, whichever comes first. NWS forecasts a sunny, dry week here, but conditions can change quickly at 8,000 feet, so check before you drive.", ["grca-nr", "nws"], "caution"),
+     C("North Rim: NPS listed it as limited fall day use with no services until the gate closed. The campground, store and gas station are closed, and there's no fuel inside the park.", ["grca-cond", "grca-nr"], "closed"),
+     C("The SR 67 entrance gate closes at sunset Nov 30, 2026, or after the first major snowstorm, whichever comes first. NWS forecasts snow showers here Tuesday night into Wednesday and again Friday into the weekend, with several inches possible.", ["grca-nr", "nws"], "closed"),
      C("All North Rim water is off. The North Kaibab Trail is closed in its entirety.", ["grca-key"], "closed"),
      C("Stage 2 fire restrictions remain in effect on the North Rim for the rest of 2026.", ["grca-fire"], None),
      C("Road conditions: Arizona Highway Information, 1-888-411-ROAD (7623). Nearest lodging, food and fuel: Jacob Lake, about 45 miles north.", ["grca-nr"], None),
    ],
    "risks": [
-     R("Snow at 8,000 feet", "NPS: snow, ice and rain are common here this time of year. NWS forecast this week: sunny and dry, highs around 34–50°F, and lows around 19–29°F.", ["grca-nr", "nws"], "cold"),
+     R("Snow at 8,000 feet", "NPS: snow, ice and rain are common here this time of year. NWS forecast this week: snow showers Tuesday night and Wednesday (2–4 inches possible Tuesday night), then snow showers Friday into the weekend (3–5 inches possible Friday night), with highs around 35–44°F and lows around 19–31°F.", ["grca-nr", "nws"], "cold"),
      R("Very limited emergency response", "NPS says emergency response on the North Rim will be extremely limited and response times may be significantly delayed. Travel self-sufficient.", ["grca-nr"], "injury"),
      R("Altitude", "The North Rim is about 8,000 ft. Take it slow if you've come up from lower elevations.", ["grca-safety"], "altitude"),
    ],
    "prep": [
      ("Full tank at Jacob Lake or before", "No fuel in the park."),
      ("All the food, water and warm gear you need", "No services at all on the North Rim."),
-     ("Check that the gate is still open", "1-888-411-ROAD. The first big snowstorm can close it before Nov 30."),
+     ("The gate is closed for winter", "NPS: it closes at sunset Nov 30. Call 1-888-411-ROAD for SR 67 conditions."),
      ("Download GOES before Jacob Lake", "You'll be far from help and likely out of signal."),
    ],
-   "cta_reason": "Freezing nights at 8,000 feet, no services and slow rescue. If you go, get GOES first so its offline assessment and cold-weather guidance travel with you.",
+   "cta_reason": "Snow at 8,000 feet, no services and slow rescue. Wherever you explore this winter, GOES carries offline assessment and cold-weather guidance with you.",
   },
  ],
 })

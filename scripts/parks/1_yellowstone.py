@@ -1,4 +1,4 @@
-src("yell-roads", "Yellowstone Park Roads (updated Nov 12, 2026)", "https://www.nps.gov/yell/planyourvisit/parkroads.htm")
+src("yell-roads", "Yellowstone Park Roads (updated Nov 23, 2026)", "https://www.nps.gov/yell/planyourvisit/parkroads.htm")
 src("yell-close-nov1", "News release: Most Yellowstone roads and entrances close Nov. 1, 2026 (Oct 21)", "https://www.nps.gov/yell/learn/news/26026.htm")
 src("yell-hours", "Yellowstone operating dates (updated Nov 9, 2026)", "https://www.nps.gov/yell/planyourvisit/hours.htm")
 src("yell-safety", "Yellowstone safety: thermal areas, wildlife, bears", "https://www.nps.gov/yell/planyourvisit/safety.htm")
@@ -30,16 +30,15 @@ PARKS.append({
    "intro": "The North Entrance at Gardiner, Montana is the only Yellowstone entrance open to wheeled vehicles all year, and right now it's one of only two ways to drive in. From here the road climbs to Mammoth Hot Springs and continues east through Tower Junction and Lamar Valley to the Northeast Entrance.",
    "conditions": [
      C("Open year-round to regular vehicles: North Entrance → Mammoth → Tower Junction → Lamar Valley → Northeast Entrance. Every other park road is closed to cars (oversnow travel only from Dec 15).", ["yell-roads", "yell-close-nov1"], "open"),
-     C("Gardner River High Bridge (0.5 mi southeast of Mammoth, toward Tower): single-lane traffic with up to 15-minute delays, 24/7, through Nov 24, 2026. Vehicles 8'6\"+ wide, 75'+ long or 80,000+ lbs can't cross.", ["yell-roads", "yell-alerts"], "caution"),
      C("Mammoth to Norris is closed to cars; it opens to oversnow vehicles Dec 15, 2026.", ["yell-roads"], "closed"),
-     C("Open at Mammoth per NPS operating dates: Albright Visitor Center, Mammoth Campground (first-come, first-served after Oct 15), Mammoth General Store, Mammoth Medical Clinic (closed on Thanksgiving), Mammoth Hot Springs Hotel & Cabins, Post Office. The Mammoth gas station is listed as closed — fill up in Gardiner.", ["yell-hours"], "open"),
+     C("Open at Mammoth per NPS operating dates: Albright Visitor Center, Mammoth Campground (first-come, first-served after Oct 15), Mammoth General Store, Mammoth Medical Clinic, Mammoth Hot Springs Hotel & Cabins, Post Office. The Mammoth gas station is listed as closed — fill up in Gardiner.", ["yell-hours"], "open"),
      C("Road status: call (307) 344-2117 or text 82190 to 888-777 for Yellowstone road alerts.", ["yell-roads"], None),
    ],
    "risks": [
      R("Thermal terraces at Mammoth", "Mammoth Hot Springs is the main thermal area you can reach by car right now. Stay on boardwalks and designated trails; thermal runoff can burn. Pets aren't allowed on boardwalks or in thermal areas. If you feel sick in a thermal area, leave immediately — gases can build up.", ["yell-safety"], "injury"),
      R("Elk and bison around Mammoth and the road", "The rule: at least 25 yards from elk and bison, 100 yards from bears and wolves. If an animal moves toward you, back away. It's illegal to stay near any animal at a distance that disturbs it.", ["yell-safety"], "wildlife"),
      R("Bears may still be active", "NPS treats all of Yellowstone as bear country. Carry bear spray on any walk away from the car, hike in a group, and never leave packs or coolers unattended.", ["yell-safety"], "bears"),
-     R("Cold, ice and short days", "This week's NWS forecast for Gardiner: mostly sunny through Wednesday, then chances of rain and snow showers from Thanksgiving Day into the weekend, highs around 39–46°F and lows near 26–33°F. NPS asks drivers to carry blankets and keep a full tank.", ["nws", "yell-close-nov1"], "cold"),
+     R("Cold, ice and short days", "This week's NWS forecast for Gardiner: scattered rain and snow showers Monday, mostly dry Tuesday through Thursday, then chances of rain and snow showers Friday and Saturday, with highs around 41–46°F and lows near 26–35°F. NPS asks drivers to carry blankets and keep a full tank.", ["nws", "yell-close-nov1"], "cold"),
    ],
    "prep": [
      ("Fill the tank in Gardiner", "NPS lists the Mammoth gas station as closed for winter."),
@@ -63,7 +62,7 @@ PARKS.append({
    "risks": [
      R("Lamar Valley wildlife: bison, wolves, bears", "Use pullouts, stay in or near your vehicle, keep 100 yards from wolves and bears and 25 yards from bison. Don't stop in the travel lane.", ["yell-safety"], "wildlife"),
      R("Bear country right up to town", "Hike in a group of 3+, make noise, carry bear spray, and if you find a carcass, leave by the way you came and report it.", ["yell-safety"], "bears"),
-     R("Remote, cold and far from help", "This week's NWS forecast near Silver Gate: mostly sunny Tuesday and Wednesday, then snow showers from Thanksgiving Day through the weekend, highs around 34–42°F and lows down to about 13°F. Services in the northeast corner are closed for the winter; the nearest year-round park facilities are back at Mammoth.", ["nws", "yell-hours"], "cold"),
+     R("Remote, cold and far from help", "This week's NWS forecast near Silver Gate: snow showers Monday and Monday night (under an inch), drier Wednesday and Thursday, then chances of snow showers Friday through Saturday night, with highs around 37–41°F and lows down to about 15°F. Services in the northeast corner are closed for the winter; the nearest year-round park facilities are back at Mammoth.", ["nws", "yell-hours"], "cold"),
    ],
    "prep": [
      ("Plan an out-and-back trip", "With Beartooth closed, Cooke City is reached through the park from Gardiner."),
