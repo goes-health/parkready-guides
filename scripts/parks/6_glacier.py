@@ -40,7 +40,7 @@ PARKS.append({
    "risks": [
      R("Bears on the lower road and trails", "Bears may still be active and foraging before denning. Carry bear spray, call out and clap (NPS says bells aren't enough), and don't stop near roadside bears: drive at least 100 yards past before pulling over.", ["glac-bears", "glac-hours"], "bears"),
      R("Lake McDonald's cold water", "Water is the park's top cause of death. Slick shoreline rocks and near-freezing water make a fall dangerous within minutes.", ["glac-cond"], "cold"),
-     R("Fog and short days", "NWS forecast for West Glacier this week: areas of fog Monday, rain and snow likely Tuesday, then mostly cloudy with a slight chance of light snow, highs around 33–39°F and lows around 24–34°F.", ["nws"], "weather"),
+     R("Fog and short days", "NWS forecast for West Glacier this week: patchy fog Monday, rain and snow Tuesday through Thursday night, then light snow on and off Friday into Sunday, with highs around 29–43°F and lows around 22–34°F.", ["nws"], "weather"),
    ],
    "prep": [
      ("Fuel and food in West Glacier or Columbia Falls", "No gas in the park; Apgar's camp store may or may not be open."),
@@ -57,12 +57,12 @@ PARKS.append({
    "conditions": [
      C("Going-to-the-Sun Road is closed for the season at Rising Sun on the east side. Open sections can change at any time due to winter weather.", ["glac-alerts"], "caution"),
      C("St. Mary Visitor Center is closed for the winter. Primitive camping is available year-round at St. Mary Campground.", ["glac-winter", "glac-hours"], "closed"),
-     C("NWS forecasts strong wind at St. Mary Monday night through Wednesday night, with gusts as high as 58 mph, and snow likely Monday night and Tuesday.", ["nws"], "caution"),
+     C("NWS has a High Wind Warning for the St. Mary area until noon Wednesday, Dec 9 (Mountain time). The forecast calls for gusts as high as 54–55 mph Monday night and Tuesday and up to 66 mph Wednesday night, with snow, sleet and rain Tuesday.", ["nws"], "caution"),
      C("Tularemia was confirmed in a dead snowshoe hare in the St. Mary Lake area (Sept 17 release).", ["glac-tula-sm"], "caution"),
      C("No fuel inside the park. The St. Mary grocery store sometimes stays open in fall; full-service groceries are in Browning.", ["glac-roads", "glac-hours"], None),
    ],
    "risks": [
-     R("East-side wind and cold", "Glacier sits where Pacific air from the west meets arctic air from the northeast. NWS forecast for St. Mary this week: rain and snow Monday, snow likely Monday night and Tuesday with gusts up to 58 mph through midweek, then mostly sunny by the weekend, with highs around 32–39°F and lows near 18–33°F. Expect colder, harsher conditions higher up.", ["nws", "glac-cond", "nps-api"], "cold"),
+     R("East-side wind and cold", "Glacier sits where Pacific air from the west meets arctic air from the northeast. NWS forecast for St. Mary this week: a High Wind Warning through noon Wednesday, gusts up to 66 mph into Wednesday night, rain and snow most days through Friday (1–2 inches possible Thursday night and again Friday), then chances of light snow over the weekend, with highs around 24–43°F and lows near 17–36°F. Expect colder, harsher conditions higher up.", ["nws", "glac-cond", "nps-api"], "cold"),
      R("Bears", "Grizzlies and black bears live on both sides of the Divide. Make noise, hike in a group, and carry bear spray where you can reach it.", ["glac-bears"], "bears"),
      R("Tularemia and ticks", "Don't touch dead animals, use repellent, check for ticks, and drink only treated or boiled water.", ["glac-tula-sm"], "ticks"),
    ],

@@ -1,6 +1,6 @@
 # Glacier St. Mary Entrance: this week
 
-> Week of Nov 30–Dec 6, 2026 · Glacier National Park · St. Mary, MT (US-89) · Status: **Open — road to Rising Sun**. Facts fetched Nov 30, 2026 from official NPS and NWS sources.
+> Week of Dec 7–13, 2026 · Glacier National Park · St. Mary, MT (US-89) · Status: **Open — road to Rising Sun**. Facts fetched Dec 7, 2026 from official NPS and NWS sources.
 
 HTML version: https://parks.goes.health/parks/glacier/st-mary-entrance.html
 
@@ -8,9 +8,9 @@ St. Mary is the east-side entrance to Going-to-the-Sun Road, along St. Mary Lake
 
 ## This week at the St. Mary Entrance (official conditions)
 
-- **Heads-up:** Going-to-the-Sun Road is closed for the season at Rising Sun on the east side. Open sections can change at any time due to winter weather. Sources: [NPS Glacier alerts (NPS Data API, fetched Nov 30)](https://www.nps.gov/glac/planyourvisit/conditions.htm)
+- **Heads-up:** Going-to-the-Sun Road is closed for the season at Rising Sun on the east side. Open sections can change at any time due to winter weather. Sources: [NPS Glacier alerts (NPS Data API, fetched Dec 7)](https://www.nps.gov/glac/planyourvisit/conditions.htm)
 - **Closed:** St. Mary Visitor Center is closed for the winter. Primitive camping is available year-round at St. Mary Campground. Sources: [Glacier: visiting in winter](https://www.nps.gov/glac/planyourvisit/winter.htm); [Glacier operating hours & seasons](https://www.nps.gov/glac/planyourvisit/hours.htm)
-- **Heads-up:** NWS forecasts strong wind at St. Mary Monday night through Wednesday night, with gusts as high as 58 mph, and snow likely Monday night and Tuesday. Sources: [National Weather Service point forecasts (api.weather.gov, fetched Nov 30)](https://www.weather.gov/)
+- **Heads-up:** NWS has a High Wind Warning for the St. Mary area until noon Wednesday, Dec 9 (Mountain time). The forecast calls for gusts as high as 54–55 mph Monday night and Tuesday and up to 66 mph Wednesday night, with snow, sleet and rain Tuesday. Sources: [National Weather Service point forecasts (api.weather.gov, fetched Dec 7)](https://www.weather.gov/)
 - **Heads-up:** Tularemia was confirmed in a dead snowshoe hare in the St. Mary Lake area (Sept 17 release). Sources: [News release: Tularemia detected in St. Mary Lake area (Sep 17, 2026)](https://www.nps.gov/glac/learn/news/tularemia-detected-in-st-mary-lake-area-of-glacier-national-park.htm)
 - **Info:** No fuel inside the park. The St. Mary grocery store sometimes stays open in fall; full-service groceries are in Browning. Sources: [Glacier directions, transportation & road status](https://www.nps.gov/glac/planyourvisit/directions.htm); [Glacier operating hours & seasons](https://www.nps.gov/glac/planyourvisit/hours.htm)
 
@@ -18,24 +18,26 @@ St. Mary is the east-side entrance to Going-to-the-Sun Road, along St. Mary Lake
 
 ## Forecast near the St. Mary Entrance
 
+- **NWS High Wind Warning:** High Wind Warning issued December 7 at 12:19AM MST until December 9 at 12:00PM MST by NWS Great Falls MT
+
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 39°F | Chance Light Snow | 3 mph |
-| Tonight | 33°F | Light Snow Likely | 2 to 36 mph |
-| Tuesday | 39°F | Light Snow Likely | 32 to 36 mph |
-| Tuesday Night | 30°F | Chance Light Snow | 33 mph |
-| Wednesday | 34°F | Mostly Sunny | 25 to 32 mph |
-| Wednesday Night | 26°F | Mostly Cloudy | 10 to 31 mph |
-| Thursday | 36°F | Partly Sunny then Slight Chance Light Snow | 6 to 10 mph |
-| Thursday Night | 24°F | Slight Chance Light Snow | 1 to 6 mph |
+| Today | 30°F | Mostly Sunny | 15 mph |
+| Tonight | 26°F | Mostly Cloudy | 16 to 22 mph |
+| Tuesday | 38°F | Chance Sleet | 13 to 22 mph |
+| Tuesday Night | 31°F | Light Snow | 13 to 16 mph |
+| Wednesday | 39°F | Chance Light Snow | 13 to 17 mph |
+| Wednesday Night | 36°F | Rain And Snow Likely | 17 to 25 mph |
+| Thursday | 43°F | Chance Light Rain then Rain And Snow | 18 to 29 mph |
+| Thursday Night | 27°F | Rain And Snow | 18 mph |
 
-Snapshot from the National Weather Service, fetched Nov 30, 2026. Live forecast: https://forecast.weather.gov/MapClick.php?lat=48.746&lon=-113.437
+Snapshot from the National Weather Service, fetched Dec 7, 2026. Live forecast: https://forecast.weather.gov/MapClick.php?lat=48.746&lon=-113.437
 
 ## What actually matters here this season
 
 The goal is a good trip, not a scary one. These are the hazards NPS highlights for this area and season, and what to do about each.
 
-- **East-side wind and cold.** Glacier sits where Pacific air from the west meets arctic air from the northeast. NWS forecast for St. Mary this week: rain and snow Monday, snow likely Monday night and Tuesday with gusts up to 58 mph through midweek, then mostly sunny by the weekend, with highs around 32–39°F and lows near 18–33°F. Expect colder, harsher conditions higher up. Sources: [National Weather Service point forecasts (api.weather.gov, fetched Nov 30)](https://www.weather.gov/); [Glacier current conditions & safety](https://www.nps.gov/glac/planyourvisit/conditions.htm); [NPS Data API (parks, operating hours, fees)](https://www.nps.gov/subjects/developer/api-documentation.htm)
+- **East-side wind and cold.** Glacier sits where Pacific air from the west meets arctic air from the northeast. NWS forecast for St. Mary this week: a High Wind Warning through noon Wednesday, gusts up to 66 mph into Wednesday night, rain and snow most days through Friday (1–2 inches possible Thursday night and again Friday), then chances of light snow over the weekend, with highs around 24–43°F and lows near 17–36°F. Expect colder, harsher conditions higher up. Sources: [National Weather Service point forecasts (api.weather.gov, fetched Dec 7)](https://www.weather.gov/); [Glacier current conditions & safety](https://www.nps.gov/glac/planyourvisit/conditions.htm); [NPS Data API (parks, operating hours, fees)](https://www.nps.gov/subjects/developer/api-documentation.htm)
   - In GOES: Environmental Health: hypothermia and frostbite assessments
 - **Bears.** Grizzlies and black bears live on both sides of the Divide. Make noise, hike in a group, and carry bear spray where you can reach it. Sources: [Glacier bear safety](https://www.nps.gov/glac/planyourvisit/bears.htm)
   - In GOES: Wildlife Encounters: location-specific risk indicators for bears and other dangerous animals
@@ -64,7 +66,7 @@ Follow official NPS rules, posted closures and ranger instructions. They overrid
 
 ## All active Glacier NPS alerts
 
-From the NPS Data API, fetched Nov 30, 2026. Live: https://www.nps.gov/glac/planyourvisit/conditions.htm
+From the NPS Data API, fetched Dec 7, 2026. Live: https://www.nps.gov/glac/planyourvisit/conditions.htm
 
 - **[Park Closure] Going-to-the-Sun Road Seasonal Closure.** Going-to-the-Sun Road is closed for the season at Avalanche Creek on the west side of the park. On the east side, the closure is located at Rising Sun. Travel on open sections of the road may change at any time due to winter weather conditions. Visitors should check road conditions before their arrival and be prepared for winter weather. (https://www.nps.gov/glac/planyourvisit/directions.htm)
 
@@ -87,12 +89,12 @@ Free to download. Premium features need a monthly or annual subscription after a
 
 ## Sources
 
-Fetched Mon Nov 30, 2026, about 9 am Pacific. We don't publish wait times, wildlife sightings or conditions we can't source.
+Fetched Mon Dec 7, 2026, about 9 am Pacific. We don't publish wait times, wildlife sightings or conditions we can't source.
 
-- [NPS Glacier alerts (NPS Data API, fetched Nov 30)](https://www.nps.gov/glac/planyourvisit/conditions.htm)
+- [NPS Glacier alerts (NPS Data API, fetched Dec 7)](https://www.nps.gov/glac/planyourvisit/conditions.htm)
 - [Glacier: visiting in winter](https://www.nps.gov/glac/planyourvisit/winter.htm)
 - [Glacier operating hours & seasons](https://www.nps.gov/glac/planyourvisit/hours.htm)
-- [National Weather Service point forecasts (api.weather.gov, fetched Nov 30)](https://www.weather.gov/)
+- [National Weather Service point forecasts (api.weather.gov, fetched Dec 7)](https://www.weather.gov/)
 - [News release: Tularemia detected in St. Mary Lake area (Sep 17, 2026)](https://www.nps.gov/glac/learn/news/tularemia-detected-in-st-mary-lake-area-of-glacier-national-park.htm)
 - [Glacier directions, transportation & road status](https://www.nps.gov/glac/planyourvisit/directions.htm)
 - [Glacier current conditions & safety](https://www.nps.gov/glac/planyourvisit/conditions.htm)
@@ -106,4 +108,4 @@ Fetched Mon Nov 30, 2026, about 9 am Pacific. We don't publish wait times, wildl
 
 *GOES provides guidance. It is not a substitute for professional medical care. ParkReady Guides is not affiliated with or endorsed by the National Park Service. Always follow official NPS rules, posted closures and ranger instructions. Conditions change quickly; check the linked NPS pages before you go. In an emergency, call 911.*
 
-ParkReady Guides by GOES Health · Week of Nov 30–Dec 6, 2026 · facts fetched Nov 30, 2026 from NPS and NWS. Agent overview: https://parks.goes.health/llms.txt · Conditions feed (JSON): https://parks.goes.health/conditions.json
+ParkReady Guides by GOES Health · Week of Dec 7–13, 2026 · facts fetched Dec 7, 2026 from NPS and NWS. Agent overview: https://parks.goes.health/llms.txt · Conditions feed (JSON): https://parks.goes.health/conditions.json

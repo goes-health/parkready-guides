@@ -1,6 +1,6 @@
 # What's open this week — and what to know before you go.
 
-> ParkReady Guides by GOES Health · Week of Nov 30–Dec 6, 2026. Weekly entrance briefings for 6 of America's busiest national parks (17 open entrances): which entrances are open, this week's official closures and weather, and what to prepare for at that entrance and season. Every fact links to the National Park Service or National Weather Service page it came from.
+> ParkReady Guides by GOES Health · Week of Dec 7–13, 2026. Weekly entrance briefings for 6 of America's busiest national parks (17 open entrances): which entrances are open, this week's official closures and weather, and what to prepare for at that entrance and season. Every fact links to the National Park Service or National Weather Service page it came from.
 
 HTML version: https://parks.goes.health/
 
@@ -18,7 +18,7 @@ WY · MT · ID · Winter shoulder season: only the North ↔ Northeast road is o
 
 ### [Yosemite National Park](https://parks.goes.health/parks/yosemite/index.md)
 
-CA · Tioga and Glacier Point roads are closed for the season; rain early this week, then rain and snow late in the week.
+CA · Tioga and Glacier Point roads are closed for the season; a sunny, dry week is forecast, with frosty nights.
 
 - [Arch Rock Entrance](https://parks.goes.health/parks/yosemite/arch-rock-entrance.md): Open — Hwy 140 / El Portal Road
 - [Big Oak Flat Entrance](https://parks.goes.health/parks/yosemite/big-oak-flat-entrance.md): Open — weekday delays
@@ -28,28 +28,28 @@ CA · Tioga and Glacier Point roads are closed for the season; rain early this w
 
 ### [Grand Canyon National Park](https://parks.goes.health/parks/grand-canyon/index.md)
 
-AZ · The South Rim is open 24/7 with lodging back; the North Rim gate closes for winter at sunset Nov 30.
+AZ · The South Rim is open 24/7 with lodging back and a sunny week ahead; the North Rim is closed for winter.
 
 - [South Entrance](https://parks.goes.health/parks/grand-canyon/south-entrance.md): Open 24/7 — lodging reopened Nov 20
 - [Desert View (East) Entrance](https://parks.goes.health/parks/grand-canyon/desert-view-east-entrance.md): Open 24/7
-- [North Rim Entrance](https://parks.goes.health/parks/grand-canyon/north-rim-entrance.md): Closed for winter from sunset Nov 30
+- [North Rim Entrance](https://parks.goes.health/parks/grand-canyon/north-rim-entrance.md): Closed for winter (since Nov 30)
 - Closed / limited: North Rim Entrance (SR 67); Phantom Ranch, Bright Angel Campground, Black & Silver bridges, entire North Kaibab Trail
 
 ### [Great Smoky Mountains National Park](https://parks.goes.health/parks/great-smoky-mountains/index.md)
 
-TN · NC · Kuwohi Road is closed for the season; primary roads are open, with a sunny start to the week and rain from Friday.
+TN · NC · Primary roads are open, with US-441 lane closures for tree work Dec 7–18; rain midweek turns to snow showers up high Thursday night.
 
-- [Gatlinburg Entrance (Sugarlands)](https://parks.goes.health/parks/great-smoky-mountains/gatlinburg-entrance.md): Open — Bypass lane closures Nov 30–Dec 2
-- [Townsend Entrance](https://parks.goes.health/parks/great-smoky-mountains/townsend-entrance.md): Open — rain from Friday
+- [Gatlinburg Entrance (Sugarlands)](https://parks.goes.health/parks/great-smoky-mountains/gatlinburg-entrance.md): Open — US-441 lane closures Dec 7–18
+- [Townsend Entrance](https://parks.goes.health/parks/great-smoky-mountains/townsend-entrance.md): Open — rain midweek, then a sunny weekend
 - [Cherokee Entrance (Oconaluftee)](https://parks.goes.health/parks/great-smoky-mountains/cherokee-entrance.md): Open — elk area
 - Closed / limited: Seasonal secondary roads
 
 ### [Zion National Park](https://parks.goes.health/parks/zion/index.md)
 
-UT · Shuttles are off until Dec 26, so you can drive the Scenic Drive in your own car; rain midweek and rain and snow by the weekend.
+UT · Shuttles are off until Dec 26, so you can drive the Scenic Drive yourself; sunny all week, and the tunnel closes overnight Dec 8–10.
 
 - [South Entrance](https://parks.goes.health/parks/zion/south-entrance.md): Open — drive the Scenic Drive (no shuttle)
-- [East Entrance](https://parks.goes.health/parks/zion/east-entrance.md): Open — tunnel open overnight again
+- [East Entrance](https://parks.goes.health/parks/zion/east-entrance.md): Open — tunnel closed overnight Dec 8–10
 - [Kolob Canyons Entrance](https://parks.goes.health/parks/zion/kolob-canyons-entrance.md): Open — may close for snow or ice
 - Closed / limited: Lava Point and West Rim Trailhead road; Watchman Trail; Hidden Canyon / Observation Point from Zion Canyon
 
@@ -88,4 +88,4 @@ Free to download. Premium features need a monthly or annual subscription after a
 
 *GOES provides guidance. It is not a substitute for professional medical care. ParkReady Guides is not affiliated with or endorsed by the National Park Service. Always follow official NPS rules, posted closures and ranger instructions. Conditions change quickly; check the linked NPS pages before you go. In an emergency, call 911.*
 
-ParkReady Guides by GOES Health · Week of Nov 30–Dec 6, 2026 · facts fetched Nov 30, 2026 from NPS and NWS. Agent overview: https://parks.goes.health/llms.txt · Conditions feed (JSON): https://parks.goes.health/conditions.json
+ParkReady Guides by GOES Health · Week of Dec 7–13, 2026 · facts fetched Dec 7, 2026 from NPS and NWS. Agent overview: https://parks.goes.health/llms.txt · Conditions feed (JSON): https://parks.goes.health/conditions.json

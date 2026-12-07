@@ -1,4 +1,4 @@
-src("yose-cond", "Yosemite Current Conditions (updated Nov 25, 2026)", "https://www.nps.gov/yose/planyourvisit/conditions.htm")
+src("yose-cond", "Yosemite Current Conditions (updated Dec 4, 2026)", "https://www.nps.gov/yose/planyourvisit/conditions.htm")
 src("yose-hours", "Yosemite operating hours (Hetch Hetchy daylight hours)", "https://www.nps.gov/yose/planyourvisit/hours.htm")
 src("yose-driving", "Yosemite driving directions, fuel & GPS warning", "https://www.nps.gov/yose/planyourvisit/driving.htm")
 src("yose-bears", "Yosemite bears", "https://www.nps.gov/yose/learn/nature/bears.htm")
@@ -8,8 +8,8 @@ src("yose-dome", "Dome Fire update, Oct 13, 2026", "https://www.nps.gov/yose/lea
 PARKS.append({
  "slug": "yosemite", "code": "yose", "name": "Yosemite National Park", "short": "Yosemite",
  "state": "CA",
- "tagline": "Tioga and Glacier Point roads are closed for the season; rain early this week, then rain and snow late in the week.",
- "summary": "Yosemite is open 24 hours a day, and the high country is now closed for winter: Tioga Road (Hwy 120 through the park) and Glacier Point Road are closed for the season and usually reopen in late May or June. NPS lists El Portal Road (Hwy 140), Wawona Road (Hwy 41) and Big Oak Flat Road (Hwy 120 west) as open; call 209/372-0200 (press 1, then 1) for the latest. NWS forecasts rain Monday into Tuesday, a sunny Wednesday, then rain and snow Thursday night into Friday and a chance of snow over the weekend. Carry tire chains: they can become mandatory at any time, even for 4WD.",
+ "tagline": "Tioga and Glacier Point roads are closed for the season; a sunny, dry week is forecast, with frosty nights.",
+ "summary": "Yosemite is open 24 hours a day, and the high country is now closed for winter: Tioga Road (Hwy 120 through the park) and Glacier Point Road are closed for the season and usually reopen in late May or June. NPS lists El Portal Road (Hwy 140), Wawona Road (Hwy 41) and Big Oak Flat Road (Hwy 120 west) as open; call 209/372-0200 (press 1, then 1) for the latest. NWS forecasts sunshine every day this week, with Valley highs in the upper 40s to about 60°F and frosty nights. On the trails, NPS has closed the upper Mist Trail (to the top of Vernal Fall) and the John Muir Trail between Clark Point and the Panorama Trail junction for the season because of ice, and the Four Mile Trail is closed near Union Point. Carry tire chains: they can become mandatory at any time, even for 4WD.",
  "summary_sources": ["yose-alerts", "yose-cond", "nws"],
  "cta_reason": "Black bears active in every part of the park, slick granite by the rivers, and freezing nights. GOES works offline, so its assessment and how-to guides still help if a fall or a cold soaking happens out of signal.",
  "fees": "Private vehicle $35. Non-US residents 16+ pay an additional $100 nonresident fee unless entering with an annual / America the Beautiful pass.",
@@ -21,7 +21,7 @@ PARKS.append({
  "park_risks": [
    R("Black bears in all areas", "NPS: bears remain active in all areas of the park. Store food properly, use bear-proof dumpsters, and stay at least 50 yards from bears in forest and meadows — but yell at and scare away a bear that approaches you or is in a developed area. Yosemite has an estimated 300–500 black bears and no grizzlies.", ["yose-cond", "yose-bears"], "bears"),
    R("Rivers and slick rock", "Waterfalls are flowing low, as usual for November, but NPS still asks visitors to use caution along rivers and creeks: rocks are slippery even when dry.", ["yose-cond"], "injury"),
-   R("Rain, then snow, chains and ice", "There were no NWS watches or warnings for the park when we checked. Highs in the Valley run around 43–55°F, with rain Monday into Tuesday and rain and snow from Thursday night; NWS forecasts frost near Big Oak Flat and Hetch Hetchy Wednesday night, with lows down to about 22–24°F. NPS: carry chains even with 4WD and expect icy spots on mostly dry roads.", ["yose-cond", "nws"], "cold"),
+   R("Frosty nights, chains and ice", "A short NWS Cold Weather Advisory near Wawona ended Monday morning, and no other watches or warnings were posted when we checked. NWS forecasts a sunny week with Valley highs around 48–60°F and lows near 29–35°F; Big Oak Flat and Wawona drop to about 24–27°F, with frost Monday morning and Wednesday night near Big Oak Flat. NPS: carry chains even with 4WD and expect icy spots on mostly dry roads.", ["yose-cond", "nws"], "cold"),
    R("Smoke and air quality", "The Dome Fire (Sept–Oct) was 86% contained with minimal activity as of NPS's Oct 13 update, and fire closures remain around the Glacier Point Road area. Air quality can still be affected by fires elsewhere or prescribed burns, so check current AQI before strenuous hikes.", ["yose-dome", "yose-cond", "airnow"], "smoke"),
  ],
  "entrances": [
@@ -32,14 +32,15 @@ PARKS.append({
    "conditions": [
      C("El Portal Road (Hwy 140): open.", ["yose-cond"], "open"),
      C("Yosemite Valley roads: open, with 15-minute delays on weekdays 7 am – 7 pm at El Capitan Bridge (stabilization work through December 2026). The Valley Loop Trail crossing at El Capitan Bridge is closed on weekdays.", ["yose-cond"], "caution"),
-     C("Valley campgrounds: Upper Pines and Camp 4 open (reservation required). Lower Pines and North Pines are closed.", ["yose-cond"], None),
+     C("Valley campgrounds: Upper Pines open (reservation required) and Camp 4 open (first-come, first-served). Lower Pines and North Pines are closed.", ["yose-cond"], None),
+     C("Icy-trail closures: the Mist Trail above the Vernal Fall footbridge junction and the John Muir Trail between Clark Point and the Panorama Trail junction are closed for the season; the open sections still reach the tops of Vernal and Nevada falls. The Four Mile Trail is closed near Union Point, with no access to Glacier Point.", ["yose-cond"], "closed"),
      C("Fuel: 24/7 by credit card at El Portal, Wawona and Crane Flat. There's no gas in Yosemite Valley.", ["yose-driving"], None),
      C("Half Dome cables are down for the season.", ["yose-cond"], "closed"),
    ],
    "risks": [
      R("Merced River banks", "The river is low, but NPS warns rocks are slippery even when dry. Stay off wet granite near waterfalls and the river's edge.", ["yose-cond"], "injury"),
      R("Valley bears", "Bears are active in all areas, including the Valley. Use food lockers and bear-proof trash cans, and never leave food unattended at picnic spots.", ["yose-cond", "yose-bears"], "bears"),
-     R("Rain early and late", "This week's NWS forecast for the Arch Rock area: rain Monday into Tuesday, sunny Wednesday, then rain turning to rain and snow Thursday night into Friday, and a chance of rain and snow over the weekend, with highs around 43–53°F and lows around 33–43°F.", ["nws"], "weather"),
+     R("Sunny days, cold mornings", "This week's NWS forecast for the Arch Rock area: sunny to mostly sunny every day, with highs around 46–58°F and lows around 33–41°F. Shaded river rock can stay icy in the morning.", ["nws"], "weather"),
    ],
    "prep": [
      ("Fuel at El Portal or before", "No gas in the Valley."),
@@ -60,7 +61,7 @@ PARKS.append({
      C("Fuel: Crane Flat, 24/7 by credit card.", ["yose-driving"], None),
    ],
    "risks": [
-     R("Freezing nights", "This week's NWS forecast here: rain Monday and Monday night, frost Tuesday and Wednesday nights, then rain and showers Thursday and a chance of rain and snow Friday night and Sunday, with highs around 43–53°F and lows around 22–32°F. Cold and wet together is how hikers get hypothermia.", ["nws"], "cold"),
+     R("Freezing nights", "This week's NWS forecast here: sunny all week, with widespread frost Monday morning and areas of frost Wednesday night, highs around 46–60°F and lows around 24–32°F. A warm afternoon can turn to freezing quickly after sunset, so carry layers.", ["nws"], "cold"),
      R("Bears at campgrounds and pullouts", "Hodgdon Meadow is open. Use the food lockers, keep a clean camp, and stay 50 yards from bears in the forest.", ["yose-cond", "yose-bears"], "bears"),
      R("Road work and wildlife on the road", "Expect weekday work zones on Big Oak Flat Road. NPS posts signs where bears have been hit by vehicles, so drive the speed limit.", ["yose-cond", "yose-bears"], "wildlife"),
    ],
@@ -79,12 +80,12 @@ PARKS.append({
    "conditions": [
      C("Wawona Road (Hwy 41): open. Conditions can change quickly this week, so call 209/372-0200 (press 1, then 1) before you drive.", ["yose-cond"], "open"),
      C("Mariposa Grove Road: closed for the season. (When open, it's for vehicles with a disability placard only; the free shuttle from the Welcome Plaza runs approximately late April through November.)", ["yose-cond"], "closed"),
-     C("Wawona Campground: open (NPS lists reservations as required until Nov 29 and hasn't yet posted the policy after that date). Bridalveil Creek Campground: closed. NPS is burning debris piles in Wawona and western Yosemite Valley, which may cause locally smoky conditions at times.", ["yose-cond"], None),
+     C("Wawona Campground: open, first-come, first-served. Bridalveil Creek Campground: closed. NPS is burning debris piles in Wawona and western Yosemite Valley, which may cause locally smoky conditions at times.", ["yose-cond"], None),
      C("Glacier Point Road is closed for the season due to snow. An area east of Wawona Road and south of Glacier Point Road remains closed after the Dome Fire; the Chilnualna Falls trail has reopened.", ["yose-alerts", "yose-cond"], "closed"),
      C("Fuel: Wawona, 24/7 by credit card.", ["yose-driving"], None),
    ],
    "risks": [
-     R("Cold nights on Hwy 41", "The NWS forecast here: rain Monday into Tuesday, mostly sunny Wednesday, then rain and snow Thursday night into Friday and a chance of light snow over the weekend, with highs around 38–48°F and lows near 24–34°F. NPS says chain controls can start at any time.", ["nws", "yose-cond"], "cold"),
+     R("Cold nights on Hwy 41", "The NWS forecast here: sunny all week, with highs around 41–55°F and lows near 27–36°F, after a Cold Weather Advisory that ended Monday morning. NPS says chain controls can start at any time.", ["nws", "yose-cond"], "cold"),
      R("Fire-scarred areas", "Stay out of the posted Dome Fire closure area. Burned slopes can drop rocks and trees, especially in rain.", ["yose-cond", "yose-dome"], "injury"),
      R("Bears in the groves and around Wawona", "Bears are active parkwide. Store food properly and keep your distance in forest and meadows.", ["yose-cond"], "bears"),
    ],
@@ -108,7 +109,7 @@ PARKS.append({
    "risks": [
      R("Getting caught by darkness", "Sunset comes early in early December and the gate closes at sunset. Turn around with daylight to spare: a twisted ankle on the Wapama Falls trail can turn into a cold night out.", ["yose-hours", "yose-hetch"], "injury"),
      R("Rattlesnakes and poison oak", "NPS's Hetch Hetchy page tells hikers to watch for rattlesnakes and poison oak.", ["yose-hetch"], "snakes"),
-     R("Frost, rain and possible snow", "This week's NWS forecast here: rain Monday and Monday night, frost Wednesday, rain and showers Thursday into Friday, then a slight chance of rain and snow Friday night and Sunday night, with highs around 45–57°F and lows around 24–34°F. If snow is forecast overnight, the road may not open.", ["nws", "yose-cond"], "cold"),
+     R("Clear days, freezing nights", "This week's NWS forecast here: sunny all week, with highs around 51–64°F and lows around 28–36°F. If snow is forecast overnight, the road may not open.", ["nws", "yose-cond"], "cold"),
    ],
    "prep": [
      ("Call before you drive", "209/372-0200, then press 1, 1 for current road conditions."),

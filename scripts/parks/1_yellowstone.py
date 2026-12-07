@@ -38,7 +38,7 @@ PARKS.append({
      R("Thermal terraces at Mammoth", "Mammoth Hot Springs is the main thermal area you can reach by car right now. Stay on boardwalks and designated trails; thermal runoff can burn. Pets aren't allowed on boardwalks or in thermal areas. If you feel sick in a thermal area, leave immediately — gases can build up.", ["yell-safety"], "injury"),
      R("Elk and bison around Mammoth and the road", "The rule: at least 25 yards from elk and bison, 100 yards from bears and wolves. If an animal moves toward you, back away. It's illegal to stay near any animal at a distance that disturbs it.", ["yell-safety"], "wildlife"),
      R("Bears may still be active", "NPS treats all of Yellowstone as bear country. Carry bear spray on any walk away from the car, hike in a group, and never leave packs or coolers unattended.", ["yell-safety"], "bears"),
-     R("Cold, ice and short days", "This week's NWS forecast for Gardiner: scattered rain and snow showers Monday, mostly dry Tuesday through Thursday, then chances of rain and snow showers Friday and Saturday, with highs around 41–46°F and lows near 26–35°F. NPS asks drivers to carry blankets and keep a full tank.", ["nws", "yell-close-nov1"], "cold"),
+     R("Cold, ice and short days", "This week's NWS forecast for Gardiner: partly sunny Monday, a chance of snow showers Tuesday evening into Wednesday, then snow showers Thursday night into Friday and chances of light snow through the weekend, with highs around 28–42°F and lows down to about 13°F. NPS asks drivers to carry blankets and keep a full tank.", ["nws", "yell-close-nov1"], "cold"),
    ],
    "prep": [
      ("Fill the tank in Gardiner", "NPS lists the Mammoth gas station as closed for winter."),
@@ -62,7 +62,7 @@ PARKS.append({
    "risks": [
      R("Lamar Valley wildlife: bison, wolves, bears", "Use pullouts, stay in or near your vehicle, keep 100 yards from wolves and bears and 25 yards from bison. Don't stop in the travel lane.", ["yell-safety"], "wildlife"),
      R("Bear country right up to town", "Hike in a group of 3+, make noise, carry bear spray, and if you find a carcass, leave by the way you came and report it.", ["yell-safety"], "bears"),
-     R("Remote, cold and far from help", "This week's NWS forecast near Silver Gate: snow showers Monday and Monday night (under an inch), drier Wednesday and Thursday, then chances of snow showers Friday through Saturday night, with highs around 37–41°F and lows down to about 15°F. Services in the northeast corner are closed for the winter; the nearest year-round park facilities are back at Mammoth.", ["nws", "yell-hours"], "cold"),
+     R("Remote, cold and far from help", "This week's NWS forecast near Silver Gate: mostly sunny Monday, then snow showers on most days from Tuesday night on, with 2–4 inches possible Friday, highs around 22–35°F and lows down to about 4°F. Services in the northeast corner are closed for the winter; the nearest year-round park facilities are back at Mammoth.", ["nws", "yell-hours"], "cold"),
    ],
    "prep": [
      ("Plan an out-and-back trip", "With Beartooth closed, Cooke City is reached through the park from Gardiner."),
