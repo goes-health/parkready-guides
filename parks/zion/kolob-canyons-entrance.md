@@ -1,6 +1,6 @@
 # Zion Kolob Canyons Entrance: this week
 
-> Week of Dec 7–13, 2026 · Zion National Park · I-15 Exit 40 (near Cedar City) · Status: **Open — may close for snow or ice**. Facts fetched Dec 7, 2026 from official NPS and NWS sources.
+> Week of Dec 14–20, 2026 · Zion National Park · I-15 Exit 40 (near Cedar City) · Status: **Open — may close for snow or ice**. Facts fetched Dec 14, 2026 from official NPS and NWS sources.
 
 HTML version: https://parks.goes.health/parks/zion/kolob-canyons-entrance.html
 
@@ -18,22 +18,22 @@ Kolob Canyons is Zion's quieter northwest district, at I-15 Exit 40, 17 miles so
 
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 41°F | Sunny | 8 to 13 mph |
-| Tonight | 24°F | Clear | 13 to 23 mph |
-| Tuesday | 39°F | Sunny | 17 to 23 mph |
-| Tuesday Night | 26°F | Mostly Clear | 20 mph |
-| Wednesday | 48°F | Sunny | 8 to 17 mph |
-| Wednesday Night | 29°F | Clear | 8 to 12 mph |
-| Thursday | 52°F | Sunny | 2 to 8 mph |
-| Thursday Night | 33°F | Mostly Clear | 2 to 7 mph |
+| Today | 41°F | Mostly Sunny | 13 to 16 mph |
+| Tonight | 27°F | Mostly Clear | 8 to 16 mph |
+| Tuesday | 49°F | Sunny | 3 to 8 mph |
+| Tuesday Night | 27°F | Mostly Clear | 5 to 18 mph |
+| Wednesday | 47°F | Sunny | 3 to 17 mph |
+| Wednesday Night | 29°F | Partly Cloudy | 2 to 6 mph |
+| Thursday | 50°F | Sunny | 5 mph |
+| Thursday Night | 28°F | Mostly Clear | 5 to 14 mph |
 
-Snapshot from the National Weather Service, fetched Dec 7, 2026. Live forecast: https://forecast.weather.gov/MapClick.php?lat=37.453&lon=-113.225
+Snapshot from the National Weather Service, fetched Dec 14, 2026. Live forecast: https://forecast.weather.gov/MapClick.php?lat=37.453&lon=-113.225
 
 ## What actually matters here this season
 
 The goal is a good trip, not a scary one. These are the hazards NPS highlights for this area and season, and what to do about each.
 
-- **Cold, exposed wilderness trails.** NWS forecast for Kolob: sunny to mostly sunny all week, with highs around 39–52°F and lows near 21–33°F. These are designated wilderness trails with few people around to help. Sources: [National Weather Service point forecasts (api.weather.gov, fetched Dec 7)](https://www.weather.gov/); [Kolob Canyons](https://www.nps.gov/zion/planyourvisit/kolob-canyons.htm)
+- **Cold, exposed wilderness trails.** NWS forecast for Kolob: sunny to mostly sunny all week, with highs around 41–54°F and lows near 27–35°F. These are designated wilderness trails with few people around to help. Sources: [National Weather Service point forecasts (api.weather.gov, fetched Dec 14)](https://www.weather.gov/); [Kolob Canyons](https://www.nps.gov/zion/planyourvisit/kolob-canyons.htm)
   - In GOES: Environmental Health: hypothermia and frostbite assessments
 - **Flash floods in narrow canyons.** Know the forecast before entering any narrow canyon and have a plan to reach high ground. Sources: [Zion safety: flash floods, cliffs, hypothermia, water](https://www.nps.gov/zion/planyourvisit/safety.htm)
   - In GOES: 125+ extreme weather alerts
@@ -48,9 +48,9 @@ Follow official NPS rules, posted closures and ranger instructions. They overrid
 
 ## Zion park-wide
 
-- **Flash floods.** Flash floods can happen at any time in Zion, carrying trees and boulders. The Narrows closes when flow exceeds 150 cfs or when NWS issues a Flash Flood Warning. This week's NWS forecast is sunny and dry, but conditions upstream can change, so check it the morning you go. Sources: [Zion safety: flash floods, cliffs, hypothermia, water](https://www.nps.gov/zion/planyourvisit/safety.htm); [Zion Current Conditions](https://www.nps.gov/zion/planyourvisit/conditions.htm); [National Weather Service point forecasts (api.weather.gov, fetched Dec 7)](https://www.weather.gov/)
+- **Flash floods.** Flash floods can happen at any time in Zion, carrying trees and boulders. The Narrows closes when flow exceeds 150 cfs or when NWS issues a Flash Flood Warning. This week's NWS forecast is sunny and dry, but conditions upstream can change, so check it the morning you go. Sources: [Zion safety: flash floods, cliffs, hypothermia, water](https://www.nps.gov/zion/planyourvisit/safety.htm); [Zion Current Conditions](https://www.nps.gov/zion/planyourvisit/conditions.htm); [National Weather Service point forecasts (api.weather.gov, fetched Dec 14)](https://www.weather.gov/)
   - In GOES: 125+ extreme weather alerts
-- **Toxic cyanobacteria.** Don't drink water from rivers, streams or pools, and don't submerge your head in them. Use potable water, and treat spring water only as a last resort. Sources: [Zion toxic cyanobacteria advisory](https://www.nps.gov/zion/planyourvisit/toxic-cyanobacteria-bloom-in-the-virgin-river-and-the-streams-of-zion-national-park.htm); [NPS Zion alerts (NPS Data API, fetched Dec 7)](https://www.nps.gov/zion/planyourvisit/conditions.htm)
+- **Toxic cyanobacteria.** Don't drink water from rivers, streams or pools, and don't submerge your head in them. Use potable water, and treat spring water only as a last resort. Sources: [Zion toxic cyanobacteria advisory](https://www.nps.gov/zion/planyourvisit/toxic-cyanobacteria-bloom-in-the-virgin-river-and-the-streams-of-zion-national-park.htm); [NPS Zion alerts (NPS Data API, fetched Dec 14)](https://www.nps.gov/zion/planyourvisit/conditions.htm)
   - In GOES: Offline interactive health assessment + 50+ visual how-to guides
 - **Hypothermia in the canyons.** NPS: hypothermia is a major hazard in narrow canyons, and immersion in water is the fastest way to lose body heat. Avoid cotton and eat before you get chilled. Sources: [Zion safety: flash floods, cliffs, hypothermia, water](https://www.nps.gov/zion/planyourvisit/safety.htm)
   - In GOES: Environmental Health: hypothermia and frostbite assessments
@@ -59,8 +59,9 @@ Follow official NPS rules, posted closures and ranger instructions. They overrid
 
 ## All active Zion NPS alerts
 
-From the NPS Data API, fetched Dec 7, 2026. Live: https://www.nps.gov/zion/planyourvisit/conditions.htm
+From the NPS Data API, fetched Dec 14, 2026. Live: https://www.nps.gov/zion/planyourvisit/conditions.htm
 
+- **[Park Closure] Weeping Rock Trail Closed.** Weeping Rock Trail closed due to falling ice and hazardous conditions.
 - **[Park Closure] Road to Lava Point and West Rim Trailhead closed.** This is a regular, seasonal closure, and we will remove this alert when snow melts. Lava Point Overlook is also closed.
 - **[Park Closure] Watchman Trail closed.** The Watchman Trail is closed pending repairs.
 - **[Caution] Large vehicle restrictions on Zion-Mt. Carmel Highway.** Vehicles that exceed length, width, height, or weight limits cannot travel between Canyon Junction and the park's East Entrance. See the current limits on the page linked below. (https://www.nps.gov/zion/planyourvisit/large-vehicles.htm)
@@ -83,20 +84,20 @@ Free to download. Premium features need a monthly or annual subscription after a
 ## Other Zion entrances
 
 - [South Entrance](https://parks.goes.health/parks/zion/south-entrance.md): Open — drive the Scenic Drive (no shuttle)
-- [East Entrance](https://parks.goes.health/parks/zion/east-entrance.md): Open — tunnel closed overnight Dec 8–10
+- [East Entrance](https://parks.goes.health/parks/zion/east-entrance.md): Open — Zion–Mt. Carmel Highway
 - [Zion overview, closures and park-wide risks](https://parks.goes.health/parks/zion/index.md)
 
 ## Sources
 
-Fetched Mon Dec 7, 2026, about 9 am Pacific. We don't publish wait times, wildlife sightings or conditions we can't source.
+Fetched Mon Dec 14, 2026, about 9 am Pacific. We don't publish wait times, wildlife sightings or conditions we can't source.
 
 - [Zion operating hours & facility hours](https://www.nps.gov/zion/planyourvisit/hours.htm)
 - [Kolob Canyons](https://www.nps.gov/zion/planyourvisit/kolob-canyons.htm)
-- [National Weather Service point forecasts (api.weather.gov, fetched Dec 7)](https://www.weather.gov/)
+- [National Weather Service point forecasts (api.weather.gov, fetched Dec 14)](https://www.weather.gov/)
 - [Zion safety: flash floods, cliffs, hypothermia, water](https://www.nps.gov/zion/planyourvisit/safety.htm)
 - [Zion Canyon shuttle schedule](https://www.nps.gov/zion/planyourvisit/zion-canyon-shuttle-system.htm)
-- [NPS Zion alerts (NPS Data API, fetched Dec 7)](https://www.nps.gov/zion/planyourvisit/conditions.htm)
-- [UDOT Zion Canyon fiber project: construction update (Dec 3, 2026)](https://udotinput.utah.gov/ziontechnology)
+- [NPS Zion alerts (NPS Data API, fetched Dec 14)](https://www.nps.gov/zion/planyourvisit/conditions.htm)
+- [UDOT Zion Canyon fiber project: construction update (Dec 10, 2026)](https://udotinput.utah.gov/ziontechnology)
 - [Zion Current Conditions](https://www.nps.gov/zion/planyourvisit/conditions.htm)
 - [NPS Zion fees & passes](https://www.nps.gov/zion/planyourvisit/fees.htm)
 - [NPS Data API (parks, operating hours, fees)](https://www.nps.gov/subjects/developer/api-documentation.htm)
@@ -108,4 +109,4 @@ Fetched Mon Dec 7, 2026, about 9 am Pacific. We don't publish wait times, wildli
 
 *GOES provides guidance. It is not a substitute for professional medical care. ParkReady Guides is not affiliated with or endorsed by the National Park Service. Always follow official NPS rules, posted closures and ranger instructions. Conditions change quickly; check the linked NPS pages before you go. In an emergency, call 911.*
 
-ParkReady Guides by GOES Health · Week of Dec 7–13, 2026 · facts fetched Dec 7, 2026 from NPS and NWS. Agent overview: https://parks.goes.health/llms.txt · Conditions feed (JSON): https://parks.goes.health/conditions.json
+ParkReady Guides by GOES Health · Week of Dec 14–20, 2026 · facts fetched Dec 14, 2026 from NPS and NWS. Agent overview: https://parks.goes.health/llms.txt · Conditions feed (JSON): https://parks.goes.health/conditions.json

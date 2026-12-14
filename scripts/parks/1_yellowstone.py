@@ -1,21 +1,22 @@
 src("yell-roads", "Yellowstone Park Roads (updated Nov 23, 2026)", "https://www.nps.gov/yell/planyourvisit/parkroads.htm")
 src("yell-close-nov1", "News release: Most Yellowstone roads and entrances close Nov. 1, 2026 (Oct 21)", "https://www.nps.gov/yell/learn/news/26026.htm")
-src("yell-hours", "Yellowstone operating dates (updated Nov 9, 2026)", "https://www.nps.gov/yell/planyourvisit/hours.htm")
+src("yell-winter", "News release: Yellowstone winter season begins Dec. 15 (Dec 9, 2026)", "https://www.nps.gov/yell/learn/news/26028.htm")
+src("yell-hours", "Yellowstone operating dates (updated Dec 3, 2026)", "https://www.nps.gov/yell/planyourvisit/hours.htm")
 src("yell-safety", "Yellowstone safety: thermal areas, wildlife, bears", "https://www.nps.gov/yell/planyourvisit/safety.htm")
 
 PARKS.append({
  "slug": "yellowstone", "code": "yell", "name": "Yellowstone National Park", "short": "Yellowstone",
  "state": "WY · MT · ID",
- "tagline": "Winter shoulder season: only the North ↔ Northeast road is open to cars.",
- "summary": "Yellowstone closed its West, South and East entrances and nearly all roads to regular vehicles on Nov. 1. Until snowmobile and snowcoach season starts Dec. 15, the only way to drive into the park is the road between the North Entrance (Gardiner, MT) and the Northeast Entrance (Cooke City/Silver Gate, MT), through Mammoth Hot Springs, Tower Junction and Lamar Valley.",
- "summary_sources": ["yell-close-nov1", "yell-roads", "yell-alerts"],
+ "tagline": "Winter season starts Tuesday, Dec 15: guided snowmobile and snowcoach tours roll in, and the North ↔ Northeast road stays open to cars.",
+ "summary": "Yellowstone's winter season begins Tuesday, Dec. 15. From then until mid-March, visitors can travel most park roads from the West, South, East and North entrances by commercially guided snowmobile and snowcoach, or through the non-commercially guided snowmobile access program. Most roads stay closed to cars: the only road open to regular vehicles year-round runs between the North Entrance (Gardiner, MT) and the Northeast Entrance (Cooke City/Silver Gate, MT), through Mammoth Hot Springs, Tower Junction and Lamar Valley. NPS says Old Faithful Snow Lodge and Mammoth Hot Springs Hotel are open for winter, and that you likely won't be able to call or text, even in the few places with cell reception.",
+ "summary_sources": ["yell-winter", "yell-roads", "yell-alerts"],
  "cta_reason": "Grizzly and black bear country, thermal ground that can scald, bison and elk along the road, and a single winter road where you can't count on a signal. GOES keeps its injury assessment, how-to guides and prevention tips on your phone offline.",
  "fees": "Private vehicle $35. Non-US residents 16+ pay an additional $100 nonresident fee unless entering with an annual / America the Beautiful pass.",
  "fees_sources": ["yell-fees", "nps-api"],
  "closed": [
-   {"name": "West Entrance (West Yellowstone, MT)", "note": "Closed to cars Nov 1 – Dec 14 (shoulder season). Opens to commercially guided snowmobiles and snowcoaches Dec 15.", "sources": ["yell-close-nov1", "nps-api"]},
-   {"name": "South Entrance (from Grand Teton)", "note": "Closed to cars Nov 1 – Dec 14. Opens to oversnow travel Dec 15.", "sources": ["yell-close-nov1", "nps-api"]},
-   {"name": "East Entrance (from Cody, WY)", "note": "Closed to cars Nov 1 – Dec 14. Oversnow dates differ between NPS pages (Park Roads lists Dec 15; operating hours list Dec 22) — confirm before planning.", "sources": ["yell-roads", "nps-api"]},
+   {"name": "West Entrance (West Yellowstone, MT)", "note": "Closed to cars until mid-April. Opens to commercially guided snowmobiles and snowcoaches (and the non-commercially guided snowmobile access program) Tuesday, Dec 15, through Mar 15, 2027, weather permitting.", "sources": ["yell-winter", "yell-roads", "nps-api"]},
+   {"name": "South Entrance (from Grand Teton)", "note": "Closed to cars until May. Opens to guided oversnow travel Tuesday, Dec 15, through Mar 15, 2027, weather permitting.", "sources": ["yell-winter", "yell-roads", "nps-api"]},
+   {"name": "East Entrance (from Cody, WY)", "note": "Closed to cars until May. NPS's Dec 9 winter-season release and the Park Roads page list oversnow travel from Dec 15, but the NPS operating-hours entry still says Dec 22 — confirm with your tour operator before planning.", "sources": ["yell-winter", "yell-roads", "nps-api"]},
  ],
  "park_risks": [
    R("Thermal areas (scald burns)", "Burns from thermal features are a common cause of serious injury and death in Yellowstone. Ground that looks solid can be a thin crust over superheated water. Stay on boardwalks, keep kids close, and never touch runoff. More than 20 people have died after entering or falling into hot springs. Biscuit Basin (near Old Faithful) remains closed after the July 2024 hydrothermal explosion.", ["yell-safety", "yell-alerts"], "injury"),
@@ -29,8 +30,8 @@ PARKS.append({
    "status_label": "Open to cars (year-round road)",
    "intro": "The North Entrance at Gardiner, Montana is the only Yellowstone entrance open to wheeled vehicles all year, and right now it's one of only two ways to drive in. From here the road climbs to Mammoth Hot Springs and continues east through Tower Junction and Lamar Valley to the Northeast Entrance.",
    "conditions": [
-     C("Open year-round to regular vehicles: North Entrance → Mammoth → Tower Junction → Lamar Valley → Northeast Entrance. Every other park road is closed to cars (oversnow travel only from Dec 15).", ["yell-roads", "yell-close-nov1"], "open"),
-     C("Mammoth to Norris is closed to cars; it opens to oversnow vehicles Dec 15, 2026.", ["yell-roads"], "closed"),
+     C("Open year-round to regular vehicles: North Entrance → Mammoth → Tower Junction → Lamar Valley → Northeast Entrance. Every other park road is closed to cars; guided snowmobile and snowcoach travel starts Tuesday, Dec 15.", ["yell-roads", "yell-winter"], "open"),
+     C("Mammoth to Norris is closed to cars; it opens to oversnow vehicles only from Tuesday, Dec 15, 2026 through Mar 7, 2027.", ["yell-roads"], "closed"),
      C("Open at Mammoth per NPS operating dates: Albright Visitor Center, Mammoth Campground (first-come, first-served after Oct 15), Mammoth General Store, Mammoth Medical Clinic, Mammoth Hot Springs Hotel & Cabins, Post Office. The Mammoth gas station is listed as closed — fill up in Gardiner.", ["yell-hours"], "open"),
      C("Road status: call (307) 344-2117 or text 82190 to 888-777 for Yellowstone road alerts.", ["yell-roads"], None),
    ],
@@ -38,13 +39,13 @@ PARKS.append({
      R("Thermal terraces at Mammoth", "Mammoth Hot Springs is the main thermal area you can reach by car right now. Stay on boardwalks and designated trails; thermal runoff can burn. Pets aren't allowed on boardwalks or in thermal areas. If you feel sick in a thermal area, leave immediately — gases can build up.", ["yell-safety"], "injury"),
      R("Elk and bison around Mammoth and the road", "The rule: at least 25 yards from elk and bison, 100 yards from bears and wolves. If an animal moves toward you, back away. It's illegal to stay near any animal at a distance that disturbs it.", ["yell-safety"], "wildlife"),
      R("Bears may still be active", "NPS treats all of Yellowstone as bear country. Carry bear spray on any walk away from the car, hike in a group, and never leave packs or coolers unattended.", ["yell-safety"], "bears"),
-     R("Cold, ice and short days", "This week's NWS forecast for Gardiner: partly sunny Monday, a chance of snow showers Tuesday evening into Wednesday, then snow showers Thursday night into Friday and chances of light snow through the weekend, with highs around 28–42°F and lows down to about 13°F. NPS asks drivers to carry blankets and keep a full tank.", ["nws", "yell-close-nov1"], "cold"),
+     R("Cold, ice and short days", "This week's NWS forecast for Gardiner: a chance of snow showers Monday and snow showers Tuesday (around an inch possible), drier and partly sunny Wednesday through Friday, then snow showers likely Friday night through the weekend, with highs around 30–42°F and lows down to about 16°F. NPS: drive cautiously, watch for snowplows, and wear traction aids on icy boardwalks.", ["nws", "yell-winter"], "cold"),
    ],
    "prep": [
      ("Fill the tank in Gardiner", "NPS lists the Mammoth gas station as closed for winter."),
      ("Download offline maps + the GOES app before the arch", "NPS says to dial 911 \u201cif cell service is available\u201d — don't plan around it."),
      ("Bear spray within reach", "One can per person, in a holster, not in the pack. NPS: spray when a charging bear is 30–60 ft away."),
-     ("Pack winter layers and a blanket", "Even after a 60°F afternoon, nights drop near freezing."),
+     ("Pack winter layers and a blanket", "NPS: winter temperatures range from 0 to 20°F, and subzero nights are common."),
      ("Check road status the morning you go", "(307) 344-2117, or text 82190 to 888-777."),
    ],
    "cta_reason": "Mammoth's thermal terraces, elk and bison along the road, and grizzly country beyond. Download GOES in Gardiner so its injury assessment, how-to guides and prevention tips work without a signal.",
@@ -62,7 +63,7 @@ PARKS.append({
    "risks": [
      R("Lamar Valley wildlife: bison, wolves, bears", "Use pullouts, stay in or near your vehicle, keep 100 yards from wolves and bears and 25 yards from bison. Don't stop in the travel lane.", ["yell-safety"], "wildlife"),
      R("Bear country right up to town", "Hike in a group of 3+, make noise, carry bear spray, and if you find a carcass, leave by the way you came and report it.", ["yell-safety"], "bears"),
-     R("Remote, cold and far from help", "This week's NWS forecast near Silver Gate: mostly sunny Monday, then snow showers on most days from Tuesday night on, with 2–4 inches possible Friday, highs around 22–35°F and lows down to about 4°F. Services in the northeast corner are closed for the winter; the nearest year-round park facilities are back at Mammoth.", ["nws", "yell-hours"], "cold"),
+     R("Remote, cold and far from help", "This week's NWS forecast near Silver Gate: snow showers Monday and Tuesday (3–7 inches possible Tuesday), a mostly sunny break Wednesday and Thursday, then steady snow showers Friday night through Sunday with 3–7 inches possible in each period, highs around 22–36°F and lows down to about 8°F. Services in the northeast corner are closed for the winter; the nearest year-round park facilities are back at Mammoth.", ["nws", "yell-hours"], "cold"),
    ],
    "prep": [
      ("Plan an out-and-back trip", "With Beartooth closed, Cooke City is reached through the park from Gardiner."),

@@ -6,21 +6,22 @@ src("zion-large", "Zion large-vehicle restrictions", "https://www.nps.gov/zion/p
 src("zion-cyano", "Zion toxic cyanobacteria advisory", "https://www.nps.gov/zion/planyourvisit/toxic-cyanobacteria-bloom-in-the-virgin-river-and-the-streams-of-zion-national-park.htm")
 src("zion-angels", "Angels Landing permits", "https://www.nps.gov/zion/planyourvisit/angels-landing-hiking-permits.htm")
 src("zion-kolob", "Kolob Canyons", "https://www.nps.gov/zion/planyourvisit/kolob-canyons.htm")
-src("udot-zion", "UDOT Zion Canyon fiber project: construction update (Dec 3, 2026)", "https://udotinput.utah.gov/ziontechnology")
+src("udot-zion", "UDOT Zion Canyon fiber project: construction update (Dec 10, 2026)", "https://udotinput.utah.gov/ziontechnology")
 src("zion-narrows", "Zion: The Narrows (permits, closures)", "https://www.nps.gov/zion/planyourvisit/thenarrows.htm")
 src("zion-safety", "Zion safety: flash floods, cliffs, hypothermia, water", "https://www.nps.gov/zion/planyourvisit/safety.htm")
 
 PARKS.append({
  "slug": "zion", "code": "zion", "name": "Zion National Park", "short": "Zion",
  "state": "UT",
- "tagline": "Shuttles are off until Dec 26, so you can drive the Scenic Drive yourself; sunny all week, and the tunnel closes overnight Dec 8–10.",
- "summary": "Zion is open 24/7 year-round. There's no Zion Canyon shuttle service Nov 29 – Dec 25, so you can drive the Zion Canyon Scenic Drive in your own car; NPS may temporarily close the road if parking fills. Shuttles return Dec 26 (8 am – 5:45 pm through Jan 2). UDOT will fully close the Zion–Mt. Carmel Tunnel nightly from 9 pm to 6 am Tuesday night, Dec 8, through Thursday morning, Dec 10, to pull fiber cable, and the road to Lava Point and the West Rim Trailhead is closed for the season. NWS forecasts sunny days all week in Springdale, with highs around 52–63°F and lows near 28–35°F. The Narrows closes whenever NWS issues a Flash Flood Warning or the Virgin River tops 150 cfs.",
+ "tagline": "Shuttles are off until Dec 26, so you can drive the Scenic Drive yourself; sunny all week, with Weeping Rock Trail closed for falling ice.",
+ "summary": "Zion is open 24/7 year-round. There's no Zion Canyon shuttle service Nov 29 – Dec 25, so you can drive the Zion Canyon Scenic Drive in your own car; NPS may temporarily close the road if parking fills. Shuttles return Dec 26 (8 am – 5:45 pm through Jan 2). NPS has closed Weeping Rock Trail because of falling ice and hazardous conditions, and the road to Lava Point and the West Rim Trailhead is closed for the season. UDOT's fiber work on SR-9 means one-way traffic with minor delays at the south end of Springdale in the daytime through about Dec 18. NWS forecasts sunny days all week in Springdale, with highs around 54–65°F and lows near 30–38°F. The Narrows closes whenever NWS issues a Flash Flood Warning or the Virgin River tops 150 cfs.",
  "summary_sources": ["zion-shuttle", "zion-hours", "zion-alerts", "udot-zion", "nws", "zion-cond"],
  "cta_reason": "Flash floods, cliff edges, cold water that causes hypothermia, and toxic cyanobacteria in the river. GOES carries offline guidance for all of these.",
  "fees": "Private vehicle $35. Non-US residents 16+ pay an additional $100 nonresident fee unless entering with an annual / America the Beautiful pass. Angels Landing requires a separate permit.",
  "fees_sources": ["zion-fees", "nps-api", "zion-angels"],
  "closed": [
    {"name": "Lava Point and West Rim Trailhead road", "note": "Regular seasonal closure for snow; Lava Point Overlook is also closed. NPS will lift it when the snow melts.", "sources": ["zion-alerts"]},
+   {"name": "Weeping Rock Trail", "note": "Closed due to falling ice and hazardous conditions.", "sources": ["zion-alerts"]},
    {"name": "Watchman Trail", "note": "Closed pending repairs.", "sources": ["zion-alerts"]},
    {"name": "Hidden Canyon / Observation Point from Zion Canyon", "note": "The East Rim Trail is partially closed by a large rockfall: Hidden Canyon is closed, and Observation Point can only be reached from the east.", "sources": ["zion-cond"]},
  ],
@@ -39,14 +40,14 @@ PARKS.append({
      C("No Zion Canyon or Springdale shuttle service Nov 29 – Dec 25: drive the Zion Canyon Scenic Drive in your own vehicle. If parking fills, NPS may temporarily close the road. Shuttles resume Dec 26 (first bus 8 am; last bus up-canyon 4:30 pm; last bus out of Temple of Sinawava 5:45 pm through Jan 2).", ["zion-shuttle", "zion-hours"], "open"),
      C("Zion Canyon Visitor Center, park store and wilderness desk: 8 am – 5 pm. Human History Museum: 10 am – 5 pm.", ["zion-hours"], None),
      C("The Narrows: NPS lists no Narrows closure in this week's park alerts. Bottom-up to Big Spring needs no permit; the 16-mile top-down through-hike needs a wilderness permit. It closes above 150 cfs or under a Flash Flood Warning.", ["zion-alerts", "zion-narrows"], "open"),
-     C("Watchman Trail is closed pending repairs and Hidden Canyon is closed (rockfall). Angels Landing requires a permit.", ["zion-alerts", "zion-cond", "zion-angels"], "closed"),
-     C("UDOT fiber work on SR-9: UDOT's Dec 3 update says that through Dec 10 crews are trenching along the southbound shoulder at the west end of Springdale in the daytime, so expect one-way traffic with minor delays and pedestrian and bike detours. The Zion–Mt. Carmel Tunnel closes fully 9 pm – 6 am Tuesday night, Dec 8, through Thursday morning, Dec 10.", ["udot-zion"], "caution"),
+     C("Weeping Rock Trail is closed for falling ice and hazardous conditions, Watchman Trail is closed pending repairs, and Hidden Canyon is closed (rockfall). Angels Landing requires a permit.", ["zion-alerts", "zion-cond", "zion-angels"], "closed"),
+     C("UDOT fiber work on SR-9: UDOT's Dec 10 update says that through Dec 18 crews are drilling along the westbound shoulder at the southern end of Springdale in the daytime, so expect one-way traffic with minor delays and pedestrian and bike detours. Schedules can shift with weather.", ["udot-zion"], "caution"),
      C("Parking is limited. When park lots fill, park in Springdale; vehicles outside designated spaces can be cited and towed.", ["zion-alerts"], "caution"),
      C("Watchman Campground is open year-round (reservations required). South Campground closes seasonally in winter.", ["zion-cond", "zion-hours"], None),
    ],
    "risks": [
-     R("The Narrows in November", "Cold water and short days. Check USGS flow and the NWS forecast the morning you go; the route closes at 150 cfs or under a Flash Flood Warning. NWS forecasts sunny days in Springdale all week (highs around 52–63°F, lows near 28–35°F), but the water stays cold, so dress in non-cotton layers.", ["zion-cond", "zion-narrows", "nws"], "cold"),
-     R("Don't miss the last shuttle", "NPS says not to wait for the last shuttle of the day. Being stuck in the canyon after dark in November means a long, cold walk out.", ["zion-shuttle"], "cold"),
+     R("The Narrows in December", "Cold water and short days. Check USGS flow and the NWS forecast the morning you go; the route closes at 150 cfs or under a Flash Flood Warning. NWS forecasts sunny days in Springdale all week (highs around 54–65°F, lows near 30–38°F), but the water stays cold, so dress in non-cotton layers.", ["zion-cond", "zion-narrows", "nws"], "cold"),
+     R("Falling ice under the cliffs", "NPS closed Weeping Rock Trail this week because of falling ice and hazardous conditions. Respect closures, and be careful under shaded walls and on icy trail sections on cold mornings.", ["zion-alerts"], "injury"),
      R("Cyanobacteria in the Virgin River", "Don't drink river water or put your head under. NPS's advisory covers rivers, streams and pools parkwide.", ["zion-cyano"], "injury"),
    ],
    "prep": [
@@ -59,21 +60,19 @@ PARKS.append({
   },
   {
    "slug": "east-entrance", "name": "East Entrance", "gateway": "Mt. Carmel Junction, UT (SR-9)", "nws": "zion-east", "status": "open",
-   "status_label": "Open — tunnel closed overnight Dec 8–10",
+   "status_label": "Open — Zion–Mt. Carmel Highway",
    "intro": "The East Entrance west of Mt. Carmel Junction starts the Zion–Mt. Carmel Highway: slickrock country, the Canyon Overlook Trail, and the historic tunnel down to Zion Canyon.",
    "conditions": [
-     C("Zion–Mt. Carmel Tunnel: UDOT will fully close it nightly from 9 pm to 6 am Tuesday night, Dec 8, through Thursday morning, Dec 10, while crews pull fiber cable. Vehicles are turned around at the Canyon Junction Bridge and near the east tunnel entrance. It's open the rest of the time.", ["udot-zion"], "caution"),
      C("The Zion–Mt. Carmel Highway reopened to visitors Oct 9 after a Sept 30 rockfall. One section is temporarily gravel until it's repaved, so drive with caution and watch for crews and pedestrians.", ["zion-zmch"], "caution"),
      C("Large-vehicle restrictions: vehicles over the length, width, height or weight limits can't travel between Canyon Junction and the East Entrance and must go around through Springdale.", ["zion-alerts", "zion-large"], "caution"),
      C("Personal vehicles are allowed on the Zion–Mt. Carmel Highway year-round, including during shuttle season.", ["zion-hours"], "open"),
    ],
    "risks": [
      R("Slickrock edges", "Canyon Overlook and the slickrock pullouts have drop-offs. Sand on stone is slippery: stay back from edges and watch kids.", ["zion-safety"], "injury"),
-     R("Colder, higher side of the park", "NWS forecast near the East Entrance: sunny to mostly sunny all week, with highs around 41–51°F and lows around 20–27°F. Expect icy mornings.", ["nws"], "cold"),
-     R("Short days and flash floods", "This week looks dry, but NPS warns flash floods can occur at any time in Zion; avoid washes and narrow canyons when storms are around, and plan around an early-December sunset.", ["zion-safety", "nws"], "weather"),
+     R("Colder, higher side of the park", "NWS forecast near the East Entrance: sunny to mostly sunny all week, with highs around 42–54°F and lows around 21–30°F. Expect icy mornings.", ["nws"], "cold"),
+     R("Short days and flash floods", "This week looks dry, but NPS warns flash floods can occur at any time in Zion; avoid washes and narrow canyons when storms are around, and plan around a mid-December sunset.", ["zion-safety", "nws"], "weather"),
    ],
    "prep": [
-     ("Cross the tunnel before 9 pm Dec 8 and 9", "UDOT closes it overnight, 9 pm – 6 am, through Thursday morning, Dec 10."),
      ("Check your vehicle size", "Oversize vehicles must go around through Springdale."),
      ("Allow time for the gravel section", "A temporary surface after the rockfall."),
      ("Download GOES before Mt. Carmel Junction", "Plan for thin coverage on the east side."),
@@ -90,7 +89,7 @@ PARKS.append({
      C("Personal vehicles are allowed on Kolob Canyons Scenic Drive year-round.", ["zion-hours"], "open"),
    ],
    "risks": [
-     R("Cold, exposed wilderness trails", "NWS forecast for Kolob: sunny to mostly sunny all week, with highs around 39–52°F and lows near 21–33°F. These are designated wilderness trails with few people around to help.", ["nws", "zion-kolob"], "cold"),
+     R("Cold, exposed wilderness trails", "NWS forecast for Kolob: sunny to mostly sunny all week, with highs around 41–54°F and lows near 27–35°F. These are designated wilderness trails with few people around to help.", ["nws", "zion-kolob"], "cold"),
      R("Flash floods in narrow canyons", "Know the forecast before entering any narrow canyon and have a plan to reach high ground.", ["zion-safety"], "weather"),
    ],
    "prep": [

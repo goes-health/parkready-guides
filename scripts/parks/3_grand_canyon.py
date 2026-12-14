@@ -1,5 +1,5 @@
 src("grca-cond", "Grand Canyon Alerts & Conditions", "https://www.nps.gov/grca/planyourvisit/conditions.htm")
-src("grca-key", "Grand Canyon Key Hiking Messages (updated Dec 5, 2026)", "https://www.nps.gov/grca/planyourvisit/key-messages.htm")
+src("grca-key", "Grand Canyon Key Hiking Messages (updated Dec 11, 2026)", "https://www.nps.gov/grca/planyourvisit/key-messages.htm")
 src("grca-water", "News release: Projected dates for restoring water to the South Rim (Sep 19, 2026)", "https://www.nps.gov/grca/learn/news/grand-canyon-national-park-announces-projected-dates-for-restoring-water-to-south-rim.htm")
 src("grca-lodging", "News release: Stage 3 water conservation and South Rim lodging reopens Nov 20 (Nov 18, 2026)", "https://www.nps.gov/grca/learn/news/transitions-to-stage-3-water-conservation-measures-and-south-rim-lodging-reopens-nov-20.htm")
 src("grca-trails", "News release: Select inner canyon trails reopen (Oct 26, 2026)", "https://www.nps.gov/grca/learn/news/select-inner-canyon-trails-reopen-in-grand-canyon-national-park.htm")
@@ -11,8 +11,8 @@ src("grca-hours", "Grand Canyon operating hours", "https://www.nps.gov/grca/plan
 PARKS.append({
  "slug": "grand-canyon", "code": "grca", "name": "Grand Canyon National Park", "short": "Grand Canyon",
  "state": "AZ",
- "tagline": "The South Rim is open 24/7 with lodging back and a sunny week ahead; the North Rim is closed for winter.",
- "summary": "Good news at Grand Canyon: on Friday, Nov. 20 the park moved from Stage 4 to Stage 3 water conservation, and South Rim hotels reopened to overnight guests (El Tovar, Thunderbird, Kachina, Bright Angel, Maswik and Yavapai lodges). NPS says food and beverage services are resuming gradually and asks everyone to keep conserving water. The Aug. 29 flash flood that damaged the Transcanyon Waterline still has most inner-canyon water off and Phantom Ranch and the North Kaibab Trail closed. NPS lists water on at Havasupai Gardens, but since Dec 5 it's under a boil water notice: boil it for one minute or use bottled water. Both South Rim entrances are open 24/7. The North Rim entrance gate on SR 67 closed for winter at sunset Nov 30, per NPS. NWS forecasts sunny, dry days all week, with South Rim highs in the upper 30s to about 50°F and nights in the teens to low 20s.",
+ "tagline": "The South Rim is open 24/7 with lodging back and a sunny week ahead; Havasupai Gardens' boil water advisory is lifted.",
+ "summary": "Good news at Grand Canyon: on Friday, Nov. 20 the park moved from Stage 4 to Stage 3 water conservation, and South Rim hotels reopened to overnight guests (El Tovar, Thunderbird, Kachina, Bright Angel, Maswik and Yavapai lodges). NPS says food and beverage services are resuming gradually and asks everyone to keep conserving water. The Aug. 29 flash flood that damaged the Transcanyon Waterline still has most inner-canyon water off and Phantom Ranch and the North Kaibab Trail closed. NPS lists water on at Havasupai Gardens, and the boil water advisory there was lifted Dec 7. Both South Rim entrances are open 24/7. The North Rim entrance gate on SR 67 closed for winter at sunset Nov 30, per NPS. NWS forecasts sunny, dry days all week, with South Rim highs around 41–56°F and nights in the mid-teens to upper 20s.",
  "summary_sources": ["grca-lodging", "grca-alerts", "grca-key", "nws"],
  "cta_reason": "7,000-foot rims, icy overlook paths, a rim edge with no second chances, and no water in the inner canyon. GOES carries altitude, cold and dehydration guidance offline.",
  "fees": "Private vehicle $35 (cash is not accepted at the entrances). Non-US residents 16+ pay an additional $100 nonresident fee unless entering with an annual / America the Beautiful pass.",
@@ -22,7 +22,7 @@ PARKS.append({
    {"name": "Phantom Ranch, Bright Angel Campground, Black & Silver bridges, entire North Kaibab Trail", "note": "Closed after flash flooding, with no estimated reopening. Boat Beach is closed except for emergencies and brief scouting.", "sources": ["grca-key", "grca-trails", "grca-alerts"]},
  ],
  "park_risks": [
-   R("Water: carry your own on the trail", "The South Rim moved to Stage 3 water conservation on Nov 20, and NPS asks visitors to keep conserving. Inner-canyon water is off at the 1.5 Mile and 3 Mile resthouses and everywhere below the closed Phantom Ranch area. NPS lists water on at Havasupai Gardens, but under a boil water notice since Dec 5 after unsatisfactory test results: boil it for one minute before drinking, or use bottled water. Potable water tanks are at the Bright Angel and South Kaibab trailheads. Carry all your water or a reliable treatment method.", ["grca-lodging", "grca-key", "grca-trails", "grca-alerts"], "injury"),
+   R("Water: carry your own on the trail", "The South Rim moved to Stage 3 water conservation on Nov 20, and NPS asks visitors to keep conserving. Inner-canyon water is off at the 1.5 Mile and 3 Mile resthouses and everywhere below the closed Phantom Ranch area. Water is on at Havasupai Gardens (NPS lifted the boil water advisory Dec 7) and at the Bright Angel Trailhead; South Kaibab Trailhead water is off for the winter. NPS says statuses can change suddenly with waterline breaks, so carry all your water plus a treatment option.", ["grca-lodging", "grca-key", "grca-trails", "grca-alerts"], "injury"),
    R("Elevation", "The South Rim is about 7,000 ft and the North Rim about 8,000 ft. NPS warns the altitude and dry air can cause dehydration, nausea, shortness of breath and exhaustion, so take your time at overlooks.", ["grca-safety"], "altitude"),
    R("The rim edge and ice", "Stay on trails and walkways, at least 6 feet from the edge, and never climb railings. In winter, walkways can be icy; NPS recommends over-the-shoe traction and hiking poles.", ["grca-safety"], "injury"),
    R("Inner canyon hiking", "Temperatures rise about 5.5°F for every 1,000 ft you descend. Rescue isn't guaranteed and response can be delayed. Rockfall is common during or after rain and freeze/thaw, and flash floods can hit with no warning.", ["grca-key", "grca-trails"], "cold"),
@@ -37,15 +37,15 @@ PARKS.append({
      C("NPS notes this station has the longest lines, with waits of up to 2 hours between 9:30 am and 4 pm. That's NPS's general guidance, not a live wait time. Desert View (East) usually has shorter waits.", ["nps-api"], "caution"),
      C("South Rim lodging reopened to overnight guests Fri Nov 20: El Tovar, Thunderbird, Kachina, Bright Angel, Maswik and Yavapai lodges. Food and beverage services are resuming gradually; check NPS for current dining hours.", ["grca-lodging"], "open"),
      C("Stage 2 fire restrictions were lifted on the South Rim Nov 4; Stage 1 remains. Campfires at Mather Campground are allowed only in established rings.", ["grca-fire"], None),
-     C("Open trails: Bright Angel to River Resthouse, Plateau Point, River Trail, South Kaibab to the Black Bridge, and Tonto Trail (Tip-Off to Havasupai Gardens). Expect intermittent closures for Bright Angel Trail repairs, and, since Nov 18, intermittent delays just above 3-Mile Resthouse for rockfall mitigation work.", ["grca-key", "grca-trails", "grca-alerts"], "open"),
+     C("Open trails: Bright Angel to River Resthouse, Plateau Point, River Trail, South Kaibab to the Black Bridge, and Tonto Trail (Tip-Off to Havasupai Gardens). On the Bright Angel Trail, expect delays just above 3-Mile Resthouse (typically 30–45 minutes, per NPS) while crews finish rockfall mitigation work.", ["grca-key", "grca-alerts"], "open"),
    ],
    "risks": [
-     R("Dehydration in high, dry air", "At 7,000 feet in desert air you lose water fast. The South Rim is on Stage 3 water conservation, the resthouse water stations are off, and Havasupai Gardens water is under a boil notice, so fill up at the rim and carry what you need.", ["grca-safety", "grca-key"], "altitude"),
-     R("Cold mornings and icy rim paths", "NWS forecast for the South Rim this week: sunny to mostly sunny every day, with highs around 37–51°F and lows around 16–21°F. Shady stretches of trail can stay icy, and freeze/thaw increases rockfall.", ["nws", "grca-key"], "cold"),
+     R("Dehydration in high, dry air", "At 7,000 feet in desert air you lose water fast. The South Rim is on Stage 3 water conservation, and the resthouse water stations are off, so fill up at the Bright Angel Trailhead and carry what you need.", ["grca-safety", "grca-key"], "altitude"),
+     R("Cold mornings and icy rim paths", "NWS forecast for the South Rim this week: sunny every day, with highs around 41–56°F and lows around 14–27°F. Shady stretches of trail can stay icy, and freeze/thaw increases rockfall.", ["nws", "grca-key"], "cold"),
      R("Hiking down is the easy half", "NPS: rescue is not guaranteed and response can be delayed. If you feel nauseated, dizzy or exhausted, stop, rest, and slowly eat and drink. Don't force fluids; drinking too much can cause hyponatremia.", ["grca-key", "grca-trails"], "injury"),
    ],
    "prep": [
-     ("Water for everyone, plus treatment if hiking", "Stage 3 conservation; Havasupai Gardens water must be boiled."),
+     ("Water for everyone, plus treatment if hiking", "Stage 3 conservation; resthouse water is off, and NPS says statuses can change suddenly."),
      ("In-park lodging is back", "South Rim hotels reopened Nov 20; book with the lodge directly."),
      ("Card, not cash, at the gate", "Cash isn't accepted."),
      ("Traction devices for icy walkways", "NPS recommends them in winter."),
@@ -63,7 +63,7 @@ PARKS.append({
      C("Park-wide: Stage 3 water conservation since Nov 20, when South Rim lodging also reopened. NPS asks everyone to keep conserving water.", ["grca-lodging"], "caution"),
    ],
    "risks": [
-     R("Cold at the Watchtower", "NWS forecast for Desert View: sunny to mostly sunny all week, with highs around 33–45°F and lows around 23–29°F. The rim is exposed, so it feels colder in any wind.", ["nws"], "cold"),
+     R("Cold at the Watchtower", "NWS forecast for Desert View: sunny all week, with highs around 37–48°F and lows around 21–33°F, and gusts up to about 32 mph Sunday night. The rim is exposed, so it feels colder in any wind.", ["nws"], "cold"),
      R("Long, remote approach", "US 89 and SR 64 cross long empty stretches. NPS advises keeping your gas tank full and carrying water in the car.", ["grca-safety"], "weather"),
      R("Edges and overlooks", "Stay 6 feet back from the edge and behind railings, and watch children closely.", ["grca-safety"], "injury"),
    ],
@@ -86,7 +86,7 @@ PARKS.append({
      C("Road conditions: Arizona Highway Information, 1-888-411-ROAD (7623). Nearest lodging, food and fuel: Jacob Lake, about 45 miles north.", ["grca-nr"], None),
    ],
    "risks": [
-     R("Snow at 8,000 feet", "NPS: snow, ice and rain are common here this time of year. NWS forecast this week: sunny and dry, with highs around 29–42°F and lows around 13–21°F.", ["grca-nr", "nws"], "cold"),
+     R("Snow at 8,000 feet", "NPS: snow, ice and rain are common here this time of year. NWS forecast this week: sunny and dry, with highs around 33–50°F, lows around 15–26°F, and gusts up to about 44 mph Sunday night.", ["grca-nr", "nws"], "cold"),
      R("Very limited emergency response", "NPS says emergency response on the North Rim will be extremely limited and response times may be significantly delayed. Travel self-sufficient.", ["grca-nr"], "injury"),
      R("Altitude", "The North Rim is about 8,000 ft. Take it slow if you've come up from lower elevations.", ["grca-safety"], "altitude"),
    ],

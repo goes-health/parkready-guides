@@ -9,9 +9,9 @@ src("glac-tula-sm", "News release: Tularemia detected in St. Mary Lake area (Sep
 PARKS.append({
  "slug": "glacier", "code": "glac", "name": "Glacier National Park", "short": "Glacier",
  "state": "MT",
- "tagline": "Going-to-the-Sun Road is closed for the season at Avalanche Creek and, on the east side, now at Rising Sun.",
- "summary": "Glacier is open 24 hours a day, 365 days a year, but it's in its late-fall, low-service season. Going-to-the-Sun Road is closed for the season at Avalanche Creek on the west side and, at Rising Sun on the east. The lower road from West Glacier to Lake McDonald Lodge is plowed year-round, weather permitting. There's no fuel inside the park and no in-park lodging this time of year. Entrance fees still apply; use the self-pay stations when entrances aren't staffed.",
- "summary_sources": ["glac-alerts", "glac-winter", "glac-roads", "nps-api"],
+ "tagline": "Going-to-the-Sun Road is closed for the season at Avalanche Creek and Rising Sun; high winds on the east side, then a snowy weekend.",
+ "summary": "Glacier is open 24 hours a day, 365 days a year, but it's in its winter, low-service season. Going-to-the-Sun Road is closed for the season at Avalanche Creek on the west side and, at Rising Sun on the east. The lower road from West Glacier to Lake McDonald Lodge is plowed year-round, weather permitting. NWS has a High Wind Warning around St. Mary until 5 pm Tuesday, Dec 15 (Mountain time), and forecasts snow on both sides of the park Friday through Sunday. There's no fuel inside the park and no in-park lodging this time of year. Entrance fees still apply; use the self-pay stations when entrances aren't staffed.",
+ "summary_sources": ["glac-alerts", "glac-winter", "glac-roads", "nps-api", "nws"],
  "cta_reason": "Grizzly country with nearly 1,000 bears, cold water that is the park's leading cause of death, and almost no services. GOES works offline when you're out of signal.",
  "fees": "Private vehicle $35 (self-pay when stations are unstaffed). Non-US residents 16+ pay an additional $100 nonresident fee unless entering with an annual / America the Beautiful pass.",
  "fees_sources": ["glac-fees", "nps-api"],
@@ -40,7 +40,7 @@ PARKS.append({
    "risks": [
      R("Bears on the lower road and trails", "Bears may still be active and foraging before denning. Carry bear spray, call out and clap (NPS says bells aren't enough), and don't stop near roadside bears: drive at least 100 yards past before pulling over.", ["glac-bears", "glac-hours"], "bears"),
      R("Lake McDonald's cold water", "Water is the park's top cause of death. Slick shoreline rocks and near-freezing water make a fall dangerous within minutes.", ["glac-cond"], "cold"),
-     R("Fog and short days", "NWS forecast for West Glacier this week: patchy fog Monday, rain and snow Tuesday through Thursday night, then light snow on and off Friday into Sunday, with highs around 29–43°F and lows around 22–34°F.", ["nws"], "weather"),
+     R("Fog and short days", "NWS forecast for West Glacier this week: a chance of light snow Monday, rain and snow Tuesday, patchy fog Tuesday night into Wednesday, then light snow from Thursday night through Sunday (1–3 inches possible in each period over the weekend), with highs around 34–39°F and lows around 23–33°F.", ["nws"], "weather"),
    ],
    "prep": [
      ("Fuel and food in West Glacier or Columbia Falls", "No gas in the park; Apgar's camp store may or may not be open."),
@@ -57,12 +57,12 @@ PARKS.append({
    "conditions": [
      C("Going-to-the-Sun Road is closed for the season at Rising Sun on the east side. Open sections can change at any time due to winter weather.", ["glac-alerts"], "caution"),
      C("St. Mary Visitor Center is closed for the winter. Primitive camping is available year-round at St. Mary Campground.", ["glac-winter", "glac-hours"], "closed"),
-     C("NWS has a High Wind Warning for the St. Mary area until noon Wednesday, Dec 9 (Mountain time). The forecast calls for gusts as high as 54–55 mph Monday night and Tuesday and up to 66 mph Wednesday night, with snow, sleet and rain Tuesday.", ["nws"], "caution"),
+     C("NWS has a High Wind Warning for the St. Mary area until 5 pm Tuesday, Dec 15 (Mountain time). The forecast calls for gusts as high as 49 mph Monday night with rain and snow showers into Tuesday, and gusts up to 59 mph Thursday night.", ["nws"], "caution"),
      C("Tularemia was confirmed in a dead snowshoe hare in the St. Mary Lake area (Sept 17 release).", ["glac-tula-sm"], "caution"),
      C("No fuel inside the park. The St. Mary grocery store sometimes stays open in fall; full-service groceries are in Browning.", ["glac-roads", "glac-hours"], None),
    ],
    "risks": [
-     R("East-side wind and cold", "Glacier sits where Pacific air from the west meets arctic air from the northeast. NWS forecast for St. Mary this week: a High Wind Warning through noon Wednesday, gusts up to 66 mph into Wednesday night, rain and snow most days through Friday (1–2 inches possible Thursday night and again Friday), then chances of light snow over the weekend, with highs around 24–43°F and lows near 17–36°F. Expect colder, harsher conditions higher up.", ["nws", "glac-cond", "nps-api"], "cold"),
+     R("East-side wind and cold", "Glacier sits where Pacific air from the west meets arctic air from the northeast. NWS forecast for St. Mary this week: a High Wind Warning through 5 pm Tuesday, rain and snow showers Monday night and Tuesday, a mostly sunny but breezy Wednesday, gusts up to 59 mph Thursday night, then snow Friday through Sunday (1–4 inches possible in each period), with highs around 29–39°F and lows near 18–34°F. Expect colder, harsher conditions higher up.", ["nws", "glac-cond", "nps-api"], "cold"),
      R("Bears", "Grizzlies and black bears live on both sides of the Divide. Make noise, hike in a group, and carry bear spray where you can reach it.", ["glac-bears"], "bears"),
      R("Tularemia and ticks", "Don't touch dead animals, use repellent, check for ticks, and drink only treated or boiled water.", ["glac-tula-sm"], "ticks"),
    ],

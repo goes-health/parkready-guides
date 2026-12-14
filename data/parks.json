@@ -1,10 +1,10 @@
 {
  "week": {
-  "label": "Week of Dec 7–13, 2026",
-  "start": "2026-12-07",
-  "end": "2026-12-13",
-  "fetched": "2026-12-07",
-  "fetched_note": "Fetched Mon Dec 7, 2026, about 9 am Pacific."
+  "label": "Week of Dec 14–20, 2026",
+  "start": "2026-12-14",
+  "end": "2026-12-20",
+  "fetched": "2026-12-14",
+  "fetched_note": "Fetched Mon Dec 14, 2026, about 9 am Pacific."
  },
  "goes": {
   "ios": "https://apps.apple.com/us/app/goes-outdoor-health-safety/id1576527901",
@@ -28,7 +28,7 @@
  },
  "sources": {
   "yell-alerts": {
-   "label": "NPS Yellowstone alerts (NPS Data API, fetched Dec 7)",
+   "label": "NPS Yellowstone alerts (NPS Data API, fetched Dec 14)",
    "url": "https://www.nps.gov/yell/planyourvisit/conditions.htm"
   },
   "yell-home": {
@@ -40,7 +40,7 @@
    "url": "https://www.nps.gov/yell/planyourvisit/fees.htm"
   },
   "yose-alerts": {
-   "label": "NPS Yosemite alerts (NPS Data API, fetched Dec 7)",
+   "label": "NPS Yosemite alerts (NPS Data API, fetched Dec 14)",
    "url": "https://www.nps.gov/yose/planyourvisit/conditions.htm"
   },
   "yose-home": {
@@ -52,7 +52,7 @@
    "url": "https://www.nps.gov/yose/planyourvisit/fees.htm"
   },
   "grca-alerts": {
-   "label": "NPS Grand Canyon alerts (NPS Data API, fetched Dec 7)",
+   "label": "NPS Grand Canyon alerts (NPS Data API, fetched Dec 14)",
    "url": "https://www.nps.gov/grca/planyourvisit/conditions.htm"
   },
   "grca-home": {
@@ -64,7 +64,7 @@
    "url": "https://www.nps.gov/grca/planyourvisit/fees.htm"
   },
   "grsm-alerts": {
-   "label": "NPS Great Smoky Mountains alerts (NPS Data API, fetched Dec 7)",
+   "label": "NPS Great Smoky Mountains alerts (NPS Data API, fetched Dec 14)",
    "url": "https://www.nps.gov/grsm/planyourvisit/conditions.htm"
   },
   "grsm-home": {
@@ -76,7 +76,7 @@
    "url": "https://www.nps.gov/grsm/planyourvisit/fees.htm"
   },
   "zion-alerts": {
-   "label": "NPS Zion alerts (NPS Data API, fetched Dec 7)",
+   "label": "NPS Zion alerts (NPS Data API, fetched Dec 14)",
    "url": "https://www.nps.gov/zion/planyourvisit/conditions.htm"
   },
   "zion-home": {
@@ -88,7 +88,7 @@
    "url": "https://www.nps.gov/zion/planyourvisit/fees.htm"
   },
   "glac-alerts": {
-   "label": "NPS Glacier alerts (NPS Data API, fetched Dec 7)",
+   "label": "NPS Glacier alerts (NPS Data API, fetched Dec 14)",
    "url": "https://www.nps.gov/glac/planyourvisit/conditions.htm"
   },
   "glac-home": {
@@ -104,7 +104,7 @@
    "url": "https://www.nps.gov/subjects/developer/api-documentation.htm"
   },
   "nws": {
-   "label": "National Weather Service point forecasts (api.weather.gov, fetched Dec 7)",
+   "label": "National Weather Service point forecasts (api.weather.gov, fetched Dec 14)",
    "url": "https://www.weather.gov/"
   },
   "airnow": {
@@ -123,8 +123,12 @@
    "label": "News release: Most Yellowstone roads and entrances close Nov. 1, 2026 (Oct 21)",
    "url": "https://www.nps.gov/yell/learn/news/26026.htm"
   },
+  "yell-winter": {
+   "label": "News release: Yellowstone winter season begins Dec. 15 (Dec 9, 2026)",
+   "url": "https://www.nps.gov/yell/learn/news/26028.htm"
+  },
   "yell-hours": {
-   "label": "Yellowstone operating dates (updated Nov 9, 2026)",
+   "label": "Yellowstone operating dates (updated Dec 3, 2026)",
    "url": "https://www.nps.gov/yell/planyourvisit/hours.htm"
   },
   "yell-safety": {
@@ -132,7 +136,7 @@
    "url": "https://www.nps.gov/yell/planyourvisit/safety.htm"
   },
   "yose-cond": {
-   "label": "Yosemite Current Conditions (updated Dec 4, 2026)",
+   "label": "Yosemite Current Conditions (updated Dec 13, 2026)",
    "url": "https://www.nps.gov/yose/planyourvisit/conditions.htm"
   },
   "yose-hours": {
@@ -160,7 +164,7 @@
    "url": "https://www.nps.gov/grca/planyourvisit/conditions.htm"
   },
   "grca-key": {
-   "label": "Grand Canyon Key Hiking Messages (updated Dec 5, 2026)",
+   "label": "Grand Canyon Key Hiking Messages (updated Dec 11, 2026)",
    "url": "https://www.nps.gov/grca/planyourvisit/key-messages.htm"
   },
   "grca-water": {
@@ -256,7 +260,7 @@
    "url": "https://www.nps.gov/zion/planyourvisit/kolob-canyons.htm"
   },
   "udot-zion": {
-   "label": "UDOT Zion Canyon fiber project: construction update (Dec 3, 2026)",
+   "label": "UDOT Zion Canyon fiber project: construction update (Dec 10, 2026)",
    "url": "https://udotinput.utah.gov/ziontechnology"
   },
   "zion-narrows": {
@@ -303,10 +307,10 @@
    "name": "Yellowstone National Park",
    "short": "Yellowstone",
    "state": "WY · MT · ID",
-   "tagline": "Winter shoulder season: only the North ↔ Northeast road is open to cars.",
-   "summary": "Yellowstone closed its West, South and East entrances and nearly all roads to regular vehicles on Nov. 1. Until snowmobile and snowcoach season starts Dec. 15, the only way to drive into the park is the road between the North Entrance (Gardiner, MT) and the Northeast Entrance (Cooke City/Silver Gate, MT), through Mammoth Hot Springs, Tower Junction and Lamar Valley.",
+   "tagline": "Winter season starts Tuesday, Dec 15: guided snowmobile and snowcoach tours roll in, and the North ↔ Northeast road stays open to cars.",
+   "summary": "Yellowstone's winter season begins Tuesday, Dec. 15. From then until mid-March, visitors can travel most park roads from the West, South, East and North entrances by commercially guided snowmobile and snowcoach, or through the non-commercially guided snowmobile access program. Most roads stay closed to cars: the only road open to regular vehicles year-round runs between the North Entrance (Gardiner, MT) and the Northeast Entrance (Cooke City/Silver Gate, MT), through Mammoth Hot Springs, Tower Junction and Lamar Valley. NPS says Old Faithful Snow Lodge and Mammoth Hot Springs Hotel are open for winter, and that you likely won't be able to call or text, even in the few places with cell reception.",
    "summary_sources": [
-    "yell-close-nov1",
+    "yell-winter",
     "yell-roads",
     "yell-alerts"
    ],
@@ -319,24 +323,27 @@
    "closed": [
     {
      "name": "West Entrance (West Yellowstone, MT)",
-     "note": "Closed to cars Nov 1 – Dec 14 (shoulder season). Opens to commercially guided snowmobiles and snowcoaches Dec 15.",
+     "note": "Closed to cars until mid-April. Opens to commercially guided snowmobiles and snowcoaches (and the non-commercially guided snowmobile access program) Tuesday, Dec 15, through Mar 15, 2027, weather permitting.",
      "sources": [
-      "yell-close-nov1",
+      "yell-winter",
+      "yell-roads",
       "nps-api"
      ]
     },
     {
      "name": "South Entrance (from Grand Teton)",
-     "note": "Closed to cars Nov 1 – Dec 14. Opens to oversnow travel Dec 15.",
+     "note": "Closed to cars until May. Opens to guided oversnow travel Tuesday, Dec 15, through Mar 15, 2027, weather permitting.",
      "sources": [
-      "yell-close-nov1",
+      "yell-winter",
+      "yell-roads",
       "nps-api"
      ]
     },
     {
      "name": "East Entrance (from Cody, WY)",
-     "note": "Closed to cars Nov 1 – Dec 14. Oversnow dates differ between NPS pages (Park Roads lists Dec 15; operating hours list Dec 22) — confirm before planning.",
+     "note": "Closed to cars until May. NPS's Dec 9 winter-season release and the Park Roads page list oversnow travel from Dec 15, but the NPS operating-hours entry still says Dec 22 — confirm with your tour operator before planning.",
      "sources": [
+      "yell-winter",
       "yell-roads",
       "nps-api"
      ]
@@ -388,15 +395,15 @@
      "intro": "The North Entrance at Gardiner, Montana is the only Yellowstone entrance open to wheeled vehicles all year, and right now it's one of only two ways to drive in. From here the road climbs to Mammoth Hot Springs and continues east through Tower Junction and Lamar Valley to the Northeast Entrance.",
      "conditions": [
       {
-       "text": "Open year-round to regular vehicles: North Entrance → Mammoth → Tower Junction → Lamar Valley → Northeast Entrance. Every other park road is closed to cars (oversnow travel only from Dec 15).",
+       "text": "Open year-round to regular vehicles: North Entrance → Mammoth → Tower Junction → Lamar Valley → Northeast Entrance. Every other park road is closed to cars; guided snowmobile and snowcoach travel starts Tuesday, Dec 15.",
        "sources": [
         "yell-roads",
-        "yell-close-nov1"
+        "yell-winter"
        ],
        "status": "open"
       },
       {
-       "text": "Mammoth to Norris is closed to cars; it opens to oversnow vehicles Dec 15, 2026.",
+       "text": "Mammoth to Norris is closed to cars; it opens to oversnow vehicles only from Tuesday, Dec 15, 2026 through Mar 7, 2027.",
        "sources": [
         "yell-roads"
        ],
@@ -444,10 +451,10 @@
       },
       {
        "title": "Cold, ice and short days",
-       "body": "This week's NWS forecast for Gardiner: partly sunny Monday, a chance of snow showers Tuesday evening into Wednesday, then snow showers Thursday night into Friday and chances of light snow through the weekend, with highs around 28–42°F and lows down to about 13°F. NPS asks drivers to carry blankets and keep a full tank.",
+       "body": "This week's NWS forecast for Gardiner: a chance of snow showers Monday and snow showers Tuesday (around an inch possible), drier and partly sunny Wednesday through Friday, then snow showers likely Friday night through the weekend, with highs around 30–42°F and lows down to about 16°F. NPS: drive cautiously, watch for snowplows, and wear traction aids on icy boardwalks.",
        "sources": [
         "nws",
-        "yell-close-nov1"
+        "yell-winter"
        ],
        "goes": "cold"
       }
@@ -467,7 +474,7 @@
       ],
       [
        "Pack winter layers and a blanket",
-       "Even after a 60°F afternoon, nights drop near freezing."
+       "NPS: winter temperatures range from 0 to 20°F, and subzero nights are common."
       ],
       [
        "Check road status the morning you go",
@@ -534,7 +541,7 @@
       },
       {
        "title": "Remote, cold and far from help",
-       "body": "This week's NWS forecast near Silver Gate: mostly sunny Monday, then snow showers on most days from Tuesday night on, with 2–4 inches possible Friday, highs around 22–35°F and lows down to about 4°F. Services in the northeast corner are closed for the winter; the nearest year-round park facilities are back at Mammoth.",
+       "body": "This week's NWS forecast near Silver Gate: snow showers Monday and Tuesday (3–7 inches possible Tuesday), a mostly sunny break Wednesday and Thursday, then steady snow showers Friday night through Sunday with 3–7 inches possible in each period, highs around 22–36°F and lows down to about 8°F. Services in the northeast corner are closed for the winter; the nearest year-round park facilities are back at Mammoth.",
        "sources": [
         "nws",
         "yell-hours"
@@ -570,8 +577,8 @@
    "name": "Yosemite National Park",
    "short": "Yosemite",
    "state": "CA",
-   "tagline": "Tioga and Glacier Point roads are closed for the season; a sunny, dry week is forecast, with frosty nights.",
-   "summary": "Yosemite is open 24 hours a day, and the high country is now closed for winter: Tioga Road (Hwy 120 through the park) and Glacier Point Road are closed for the season and usually reopen in late May or June. NPS lists El Portal Road (Hwy 140), Wawona Road (Hwy 41) and Big Oak Flat Road (Hwy 120 west) as open; call 209/372-0200 (press 1, then 1) for the latest. NWS forecasts sunshine every day this week, with Valley highs in the upper 40s to about 60°F and frosty nights. On the trails, NPS has closed the upper Mist Trail (to the top of Vernal Fall) and the John Muir Trail between Clark Point and the Panorama Trail junction for the season because of ice, and the Four Mile Trail is closed near Union Point. Carry tire chains: they can become mandatory at any time, even for 4WD.",
+   "tagline": "Tioga and Glacier Point roads are closed for the season; sunshine through Saturday, with rain and snow possible Sunday night.",
+   "summary": "Yosemite is open 24 hours a day, and the high country is now closed for winter: Tioga Road (Hwy 120 through the park) and Glacier Point Road are closed for the season and usually reopen in late May or June. NPS lists El Portal Road (Hwy 140), Wawona Road (Hwy 41) and Big Oak Flat Road (Hwy 120 west) as open; call 209/372-0200 (press 1, then 1) for the latest. NWS forecasts sunshine Monday through Saturday, with Valley highs around 56–62°F and lows near 31–38°F, then a chance of light rain Sunday turning to rain and snow Sunday night. On the trails, NPS has closed the upper Mist Trail (to the top of Vernal Fall) and the John Muir Trail between Clark Point and the Panorama Trail junction for the season because of ice, and the Four Mile Trail is closed near Union Point. Carry tire chains: they can become mandatory at any time, even for 4WD.",
    "summary_sources": [
     "yose-alerts",
     "yose-cond",
@@ -614,7 +621,7 @@
     },
     {
      "title": "Rivers and slick rock",
-     "body": "Waterfalls are flowing low, as usual for November, but NPS still asks visitors to use caution along rivers and creeks: rocks are slippery even when dry.",
+     "body": "Waterfalls are flowing low, as usual for this time of year, but NPS still asks visitors to use caution along rivers and creeks: rocks are slippery even when dry.",
      "sources": [
       "yose-cond"
      ],
@@ -622,7 +629,7 @@
     },
     {
      "title": "Frosty nights, chains and ice",
-     "body": "A short NWS Cold Weather Advisory near Wawona ended Monday morning, and no other watches or warnings were posted when we checked. NWS forecasts a sunny week with Valley highs around 48–60°F and lows near 29–35°F; Big Oak Flat and Wawona drop to about 24–27°F, with frost Monday morning and Wednesday night near Big Oak Flat. NPS: carry chains even with 4WD and expect icy spots on mostly dry roads.",
+     "body": "No NWS watches or warnings were posted for Yosemite's entrances when we checked. NWS forecasts a sunny week through Saturday with Valley highs around 56–62°F and lows near 31–38°F; Big Oak Flat and Hetch Hetchy drop to about 29–30°F, with frost Monday and Tuesday mornings. A chance of rain Sunday turns to rain and snow Sunday night. NPS: carry chains even with 4WD and expect icy spots on mostly dry roads.",
      "sources": [
       "yose-cond",
       "nws"
@@ -713,7 +720,7 @@
       },
       {
        "title": "Sunny days, cold mornings",
-       "body": "This week's NWS forecast for the Arch Rock area: sunny to mostly sunny every day, with highs around 46–58°F and lows around 33–41°F. Shaded river rock can stay icy in the morning.",
+       "body": "This week's NWS forecast for the Arch Rock area: sunny to mostly sunny Monday through Saturday, with highs around 54–60°F and lows around 38–45°F, then a chance of light rain Sunday and rain or snow Sunday night. Shaded river rock can stay icy in the morning.",
        "sources": [
         "nws"
        ],
@@ -738,7 +745,7 @@
        "Don't count on coverage in the Merced canyon and Valley."
       ]
      ],
-     "cta_reason": "Bears in the Valley, slick river rock and short November days. Get GOES before the canyon so its offline injury assessment and how-to guides are ready without a signal."
+     "cta_reason": "Bears in the Valley, slick river rock and short December days. Get GOES before the canyon so its offline injury assessment and how-to guides are ready without a signal."
     },
     {
      "slug": "big-oak-flat-entrance",
@@ -746,15 +753,15 @@
      "gateway": "Groveland (Hwy 120 west)",
      "nws": "yose-big-oak-flat",
      "status": "open",
-     "status_label": "Open — weekday delays",
+     "status_label": "Open — Hwy 120 west / Big Oak Flat Road",
      "intro": "Big Oak Flat is the Highway 120 entrance from the Bay Area via Groveland, next to Hodgdon Meadow. With Tioga Road closed, Hwy 120 inside the park now leads only toward Crane Flat and Yosemite Valley (about 45 minutes away).",
      "conditions": [
       {
-       "text": "Big Oak Flat Road: open, with 15-minute delays on weekdays for fire-safety vegetation work between Foresta and Big Oak Flat. For the latest, call 209/372-0200 (press 1, then 1).",
+       "text": "Big Oak Flat Road: open. For the latest, call 209/372-0200 (press 1, then 1).",
        "sources": [
         "yose-cond"
        ],
-       "status": "caution"
+       "status": "open"
       },
       {
        "text": "Tioga Road (east of Crane Flat) is closed for the season due to snow.",
@@ -782,7 +789,7 @@
      "risks": [
       {
        "title": "Freezing nights",
-       "body": "This week's NWS forecast here: sunny all week, with widespread frost Monday morning and areas of frost Wednesday night, highs around 46–60°F and lows around 24–32°F. A warm afternoon can turn to freezing quickly after sunset, so carry layers.",
+       "body": "This week's NWS forecast here: frost Monday morning and widespread frost Monday night into Tuesday, then sunny through Saturday, with highs around 56–64°F and lows around 29–36°F; rain is possible Sunday, turning to rain and snow Sunday night. A warm afternoon can turn to freezing quickly after sunset, so carry layers.",
        "sources": [
         "nws"
        ],
@@ -798,8 +805,8 @@
        "goes": "bears"
       },
       {
-       "title": "Road work and wildlife on the road",
-       "body": "Expect weekday work zones on Big Oak Flat Road. NPS posts signs where bears have been hit by vehicles, so drive the speed limit.",
+       "title": "Wildlife on the road",
+       "body": "Deer and bears cross Big Oak Flat Road. NPS posts signs where bears have been hit by vehicles, so drive the speed limit, especially at dawn and dusk.",
        "sources": [
         "yose-cond",
         "yose-bears"
@@ -813,8 +820,8 @@
        "Chains can become mandatory at any time."
       ],
       [
-       "Allow extra time on weekdays",
-       "15-minute delays on Big Oak Flat Road."
+       "Call before you drive",
+       "209/372-0200, press 1, then 1, for current road conditions."
       ],
       [
        "Don't plan on Tioga",
@@ -825,7 +832,7 @@
        "Before the climb into the park."
       ]
      ],
-     "cta_reason": "Frosty nights, weekday road work and bears around camp. Download GOES before Groveland so its hypothermia guidance and offline how-to guides work without a signal."
+     "cta_reason": "Frosty nights, wildlife on the road and bears around camp. Download GOES before Groveland so its hypothermia guidance and offline how-to guides work without a signal."
     },
     {
      "slug": "south-entrance",
@@ -851,7 +858,7 @@
        "status": "closed"
       },
       {
-       "text": "Wawona Campground: open, first-come, first-served. Bridalveil Creek Campground: closed. NPS is burning debris piles in Wawona and western Yosemite Valley, which may cause locally smoky conditions at times.",
+       "text": "Wawona Campground: open, first-come, first-served. Bridalveil Creek Campground: closed. NPS says it may burn debris piles around the park at times, which can cause locally smoky conditions.",
        "sources": [
         "yose-cond"
        ],
@@ -876,7 +883,7 @@
      "risks": [
       {
        "title": "Cold nights on Hwy 41",
-       "body": "The NWS forecast here: sunny all week, with highs around 41–55°F and lows near 27–36°F, after a Cold Weather Advisory that ended Monday morning. NPS says chain controls can start at any time.",
+       "body": "The NWS forecast here: sunny to mostly sunny Monday through Saturday, with highs around 51–57°F and lows near 31–38°F, then a chance of rain Sunday turning to rain and snow Sunday night. NPS says chain controls can start at any time.",
        "sources": [
         "nws",
         "yose-cond"
@@ -957,7 +964,7 @@
      "risks": [
       {
        "title": "Getting caught by darkness",
-       "body": "Sunset comes early in early December and the gate closes at sunset. Turn around with daylight to spare: a twisted ankle on the Wapama Falls trail can turn into a cold night out.",
+       "body": "Mid-December has the shortest days of the year, and the gate closes at sunset. Turn around with daylight to spare: a twisted ankle on the Wapama Falls trail can turn into a cold night out.",
        "sources": [
         "yose-hours",
         "yose-hetch"
@@ -974,7 +981,7 @@
       },
       {
        "title": "Clear days, freezing nights",
-       "body": "This week's NWS forecast here: sunny all week, with highs around 51–64°F and lows around 28–36°F. If snow is forecast overnight, the road may not open.",
+       "body": "This week's NWS forecast here: sunny Monday through Saturday, with frost Monday night into Tuesday morning, highs around 59–67°F and lows around 30–38°F, then a chance of rain Sunday and rain and snow Sunday night. If snow is forecast overnight, the road may not open.",
        "sources": [
         "nws",
         "yose-cond"
@@ -1010,8 +1017,8 @@
    "name": "Grand Canyon National Park",
    "short": "Grand Canyon",
    "state": "AZ",
-   "tagline": "The South Rim is open 24/7 with lodging back and a sunny week ahead; the North Rim is closed for winter.",
-   "summary": "Good news at Grand Canyon: on Friday, Nov. 20 the park moved from Stage 4 to Stage 3 water conservation, and South Rim hotels reopened to overnight guests (El Tovar, Thunderbird, Kachina, Bright Angel, Maswik and Yavapai lodges). NPS says food and beverage services are resuming gradually and asks everyone to keep conserving water. The Aug. 29 flash flood that damaged the Transcanyon Waterline still has most inner-canyon water off and Phantom Ranch and the North Kaibab Trail closed. NPS lists water on at Havasupai Gardens, but since Dec 5 it's under a boil water notice: boil it for one minute or use bottled water. Both South Rim entrances are open 24/7. The North Rim entrance gate on SR 67 closed for winter at sunset Nov 30, per NPS. NWS forecasts sunny, dry days all week, with South Rim highs in the upper 30s to about 50°F and nights in the teens to low 20s.",
+   "tagline": "The South Rim is open 24/7 with lodging back and a sunny week ahead; Havasupai Gardens' boil water advisory is lifted.",
+   "summary": "Good news at Grand Canyon: on Friday, Nov. 20 the park moved from Stage 4 to Stage 3 water conservation, and South Rim hotels reopened to overnight guests (El Tovar, Thunderbird, Kachina, Bright Angel, Maswik and Yavapai lodges). NPS says food and beverage services are resuming gradually and asks everyone to keep conserving water. The Aug. 29 flash flood that damaged the Transcanyon Waterline still has most inner-canyon water off and Phantom Ranch and the North Kaibab Trail closed. NPS lists water on at Havasupai Gardens, and the boil water advisory there was lifted Dec 7. Both South Rim entrances are open 24/7. The North Rim entrance gate on SR 67 closed for winter at sunset Nov 30, per NPS. NWS forecasts sunny, dry days all week, with South Rim highs around 41–56°F and nights in the mid-teens to upper 20s.",
    "summary_sources": [
     "grca-lodging",
     "grca-alerts",
@@ -1045,7 +1052,7 @@
    "park_risks": [
     {
      "title": "Water: carry your own on the trail",
-     "body": "The South Rim moved to Stage 3 water conservation on Nov 20, and NPS asks visitors to keep conserving. Inner-canyon water is off at the 1.5 Mile and 3 Mile resthouses and everywhere below the closed Phantom Ranch area. NPS lists water on at Havasupai Gardens, but under a boil water notice since Dec 5 after unsatisfactory test results: boil it for one minute before drinking, or use bottled water. Potable water tanks are at the Bright Angel and South Kaibab trailheads. Carry all your water or a reliable treatment method.",
+     "body": "The South Rim moved to Stage 3 water conservation on Nov 20, and NPS asks visitors to keep conserving. Inner-canyon water is off at the 1.5 Mile and 3 Mile resthouses and everywhere below the closed Phantom Ranch area. Water is on at Havasupai Gardens (NPS lifted the boil water advisory Dec 7) and at the Bright Angel Trailhead; South Kaibab Trailhead water is off for the winter. NPS says statuses can change suddenly with waterline breaks, so carry all your water plus a treatment option.",
      "sources": [
       "grca-lodging",
       "grca-key",
@@ -1120,10 +1127,9 @@
        "status": null
       },
       {
-       "text": "Open trails: Bright Angel to River Resthouse, Plateau Point, River Trail, South Kaibab to the Black Bridge, and Tonto Trail (Tip-Off to Havasupai Gardens). Expect intermittent closures for Bright Angel Trail repairs, and, since Nov 18, intermittent delays just above 3-Mile Resthouse for rockfall mitigation work.",
+       "text": "Open trails: Bright Angel to River Resthouse, Plateau Point, River Trail, South Kaibab to the Black Bridge, and Tonto Trail (Tip-Off to Havasupai Gardens). On the Bright Angel Trail, expect delays just above 3-Mile Resthouse (typically 30–45 minutes, per NPS) while crews finish rockfall mitigation work.",
        "sources": [
         "grca-key",
-        "grca-trails",
         "grca-alerts"
        ],
        "status": "open"
@@ -1132,7 +1138,7 @@
      "risks": [
       {
        "title": "Dehydration in high, dry air",
-       "body": "At 7,000 feet in desert air you lose water fast. The South Rim is on Stage 3 water conservation, the resthouse water stations are off, and Havasupai Gardens water is under a boil notice, so fill up at the rim and carry what you need.",
+       "body": "At 7,000 feet in desert air you lose water fast. The South Rim is on Stage 3 water conservation, and the resthouse water stations are off, so fill up at the Bright Angel Trailhead and carry what you need.",
        "sources": [
         "grca-safety",
         "grca-key"
@@ -1141,7 +1147,7 @@
       },
       {
        "title": "Cold mornings and icy rim paths",
-       "body": "NWS forecast for the South Rim this week: sunny to mostly sunny every day, with highs around 37–51°F and lows around 16–21°F. Shady stretches of trail can stay icy, and freeze/thaw increases rockfall.",
+       "body": "NWS forecast for the South Rim this week: sunny every day, with highs around 41–56°F and lows around 14–27°F. Shady stretches of trail can stay icy, and freeze/thaw increases rockfall.",
        "sources": [
         "nws",
         "grca-key"
@@ -1161,7 +1167,7 @@
      "prep": [
       [
        "Water for everyone, plus treatment if hiking",
-       "Stage 3 conservation; Havasupai Gardens water must be boiled."
+       "Stage 3 conservation; resthouse water is off, and NPS says statuses can change suddenly."
       ],
       [
        "In-park lodging is back",
@@ -1217,7 +1223,7 @@
      "risks": [
       {
        "title": "Cold at the Watchtower",
-       "body": "NWS forecast for Desert View: sunny to mostly sunny all week, with highs around 33–45°F and lows around 23–29°F. The rim is exposed, so it feels colder in any wind.",
+       "body": "NWS forecast for Desert View: sunny all week, with highs around 37–48°F and lows around 21–33°F, and gusts up to about 32 mph Sunday night. The rim is exposed, so it feels colder in any wind.",
        "sources": [
         "nws"
        ],
@@ -1306,7 +1312,7 @@
      "risks": [
       {
        "title": "Snow at 8,000 feet",
-       "body": "NPS: snow, ice and rain are common here this time of year. NWS forecast this week: sunny and dry, with highs around 29–42°F and lows around 13–21°F.",
+       "body": "NPS: snow, ice and rain are common here this time of year. NWS forecast this week: sunny and dry, with highs around 33–50°F, lows around 15–26°F, and gusts up to about 44 mph Sunday night.",
        "sources": [
         "grca-nr",
         "nws"
@@ -1358,8 +1364,8 @@
    "name": "Great Smoky Mountains National Park",
    "short": "Great Smoky Mountains",
    "state": "TN · NC",
-   "tagline": "Primary roads are open, with US-441 lane closures for tree work Dec 7–18; rain midweek turns to snow showers up high Thursday night.",
-   "summary": "The Smokies' primary roads (Newfound Gap Road/US-441, Little River Road and Laurel Creek Road) are open 24/7 year-round, weather permitting. NPS now lists Kuwohi Road as closed for the season, and Roaring Fork Motor Nature Trail's 2026 season ran through Nov 29. On Newfound Gap Road (US-441), expect single-lane closures Dec 7–18 for hazard tree removal (8 am – 5 pm Monday to Thursday, 8 am – noon Friday). Bullhead Trail reopened Nov 19 after a two-year rehabilitation. NWS forecasts a mostly sunny Tuesday, rain Wednesday night into Thursday, then rain and snow showers Thursday night into Friday (about an inch of snow possible at Newfound Gap) before a sunny Saturday. There's no entrance fee, but any vehicle parked longer than 15 minutes needs a parking tag ($5 daily, $15 weekly, $40 annual).",
+   "tagline": "Primary roads are open, with US-441 tree-work lane closures through Friday, Dec 18; rain Monday turns to chances of light snow up high midweek.",
+   "summary": "The Smokies' primary roads (Newfound Gap Road/US-441, Little River Road and Laurel Creek Road) are open 24/7 year-round, weather permitting. NPS now lists Kuwohi Road as closed for the season, and Roaring Fork Motor Nature Trail's 2026 season ran through Nov 29. On Newfound Gap Road (US-441), single-lane closures for hazard tree removal continue through Friday, Dec 18 (8 am – 5 pm Monday to Thursday, 8 am – noon Friday). Bullhead Trail reopened Nov 19 after a two-year rehabilitation. NWS forecasts rain Monday and Monday night, chances of rain and snow Tuesday into Wednesday morning, another round of rain and snow chances Thursday into Thursday night (under an inch of snow at Newfound Gap), then a mostly sunny Sunday. There's no entrance fee, but any vehicle parked longer than 15 minutes needs a parking tag ($5 daily, $15 weekly, $40 annual).",
    "summary_sources": [
     "grsm-alerts",
     "grsm-seasonal",
@@ -1405,7 +1411,7 @@
     },
     {
      "title": "Wet cold and fast-changing mountain weather",
-     "body": "Temperatures can vary 10–20°F between base and summit, and clear skies lower down don't guarantee the same up high. This week Newfound Gap is forecast with highs around 34–51°F and lows near 26–39°F, with rain midweek turning to light snow Thursday night and Friday, and wet clothes plus wind on a ridge can chill you fast.",
+     "body": "Temperatures can vary 10–20°F between base and summit, and clear skies lower down don't guarantee the same up high. This week Newfound Gap is forecast with highs around 29–54°F and lows near 17–30°F, rain Monday, chances of light snow Tuesday, Wednesday morning and Thursday, and gusts up to about 35 mph; wet clothes plus wind on a ridge can chill you fast.",
      "sources": [
       "nps-api",
       "nws"
@@ -1428,11 +1434,11 @@
      "gateway": "Gatlinburg, TN (US-441)",
      "nws": "grsm-gatlinburg",
      "status": "open",
-     "status_label": "Open — US-441 lane closures Dec 7–18",
+     "status_label": "Open — US-441 lane closures through Dec 18",
      "intro": "The Gatlinburg entrance on US-441 leads to Sugarlands Visitor Center and then up Newfound Gap Road over the crest to North Carolina. It's one of the park's three main entrances.",
      "conditions": [
       {
-       "text": "Newfound Gap Road (US-441) is a primary road, open 24/7 year-round, weather permitting. NWS forecast at Newfound Gap: mostly sunny Tuesday, rain Wednesday night, rain and snow Thursday, light snow Thursday night into Friday (around an inch possible), then sunny Saturday, with highs around 34–51°F and lows near 26–39°F.",
+       "text": "Newfound Gap Road (US-441) is a primary road, open 24/7 year-round, weather permitting. NWS forecast at Newfound Gap: light rain Monday and Monday night, chances of light snow Tuesday into Wednesday morning, sunny Wednesday afternoon, a chance of light snow Thursday and Thursday night (under an inch), then mostly sunny Friday and Sunday, with highs around 29–54°F and lows near 17–30°F.",
        "sources": [
         "nps-api",
         "grsm-seasonal",
@@ -1441,7 +1447,7 @@
        "status": "open"
       },
       {
-       "text": "Newfound Gap Road (US-441): single-lane closures Dec 7–18 for hazard tree removal and pruning, 8 am – 5 pm Monday to Thursday and 8 am – noon Friday. Drive with extra caution and follow posted signs.",
+       "text": "Newfound Gap Road (US-441): single-lane closures for hazard tree removal and pruning continue through Friday, Dec 18, 8 am – 5 pm Monday to Thursday and 8 am – noon Friday. Drive with extra caution and follow posted signs.",
        "sources": [
         "grsm-trees"
        ],
@@ -1489,7 +1495,7 @@
      "risks": [
       {
        "title": "Cold, wet crest",
-       "body": "Gatlinburg is forecast in the upper 40s and 50s, but Newfound Gap runs about 10°F colder, with rain Wednesday night and snow possible Thursday night into Friday. Bring a warm, waterproof layer for the overlooks.",
+       "body": "Gatlinburg is forecast with highs in the 40s and 50s after a mild, rainy Monday, but Newfound Gap runs about 10°F colder, with light snow possible Tuesday into Wednesday morning and again Thursday. Bring a warm, waterproof layer for the overlooks.",
        "sources": [
         "nws"
        ],
@@ -1506,7 +1512,7 @@
       },
       {
        "title": "Short days on the trail",
-       "body": "This week in Gatlinburg: highs around 46–58°F, lows near 33–44°F, mostly sunny Tuesday, rain showers Wednesday night into Thursday, then rain and snow showers Thursday night into Friday. Early-December sunset comes early, so carry a light and a layer in case a hike runs long.",
+       "body": "This week in Gatlinburg: highs around 41–66°F, lows near 27–38°F, rain showers Monday, rain and snow chances Tuesday night into Wednesday morning and again Thursday night, then a mostly sunny Sunday. Mid-December sunset comes early, so carry a light and a layer in case a hike runs long.",
        "sources": [
         "nws"
        ],
@@ -1520,7 +1526,7 @@
       ],
       [
        "Allow time on Newfound Gap Road",
-       "Single-lane closures for tree work Dec 7–18 (weekdays; Fridays until noon)."
+       "Single-lane closures for tree work through Fri Dec 18 (Mon–Thu 8–5; Friday until noon)."
       ],
       [
        "Rain shell and warm, non-cotton layers",
@@ -1539,7 +1545,7 @@
      "gateway": "Townsend, TN (TN-73)",
      "nws": "grsm-townsend",
      "status": "open",
-     "status_label": "Open — rain midweek, then a sunny weekend",
+     "status_label": "Open — wet, cold midweek; sunny Sunday",
      "intro": "The Townsend entrance on TN-73 is the 'quiet side' gateway to Little River Road, Laurel Creek Road and Cades Cove.",
      "conditions": [
       {
@@ -1585,7 +1591,7 @@
       },
       {
        "title": "Cold mornings in the cove",
-       "body": "NWS forecast for Townsend: sunny Tuesday, rain showers Wednesday night into Thursday, rain and snow showers Thursday night into Friday, then sunny Saturday, with highs around 46–59°F and lows near 29–42°F. Cold, wet early starts in Cades Cove call for layers.",
+       "body": "NWS forecast for Townsend: showers and thunderstorms Monday night, rain turning to a chance of rain and snow Tuesday into Wednesday morning, rain and snow showers possible Thursday and Thursday night, then mostly sunny Sunday, with highs around 40–66°F and lows near 25–36°F. Cold, wet early starts in Cades Cove call for layers.",
        "sources": [
         "nws"
        ],
@@ -1626,7 +1632,7 @@
      "intro": "The Cherokee entrance on US-441 in North Carolina leads to Oconaluftee Visitor Center and the Mountain Farm Museum, then north up Newfound Gap Road to the state line.",
      "conditions": [
       {
-       "text": "Newfound Gap Road (US-441): open 24/7 year-round, weather permitting. NWS forecasts a mostly sunny Tuesday at Newfound Gap, then rain turning to light snow Thursday night into Friday.",
+       "text": "Newfound Gap Road (US-441): open 24/7 year-round, weather permitting. NWS forecasts rain Monday at Newfound Gap, then chances of light snow Tuesday into Wednesday morning and again Thursday.",
        "sources": [
         "nps-api",
         "nws"
@@ -1634,7 +1640,7 @@
        "status": "open"
       },
       {
-       "text": "Newfound Gap Road (US-441): single-lane closures Dec 7–18 for hazard tree removal and pruning, 8 am – 5 pm Monday to Thursday and 8 am – noon Friday. Drive with extra caution and follow posted signs.",
+       "text": "Newfound Gap Road (US-441): single-lane closures for hazard tree removal and pruning continue through Friday, Dec 18, 8 am – 5 pm Monday to Thursday and 8 am – noon Friday. Drive with extra caution and follow posted signs.",
        "sources": [
         "grsm-trees"
        ],
@@ -1691,7 +1697,7 @@
       },
       {
        "title": "Chilly nights",
-       "body": "NWS forecast for Cherokee: sunny Tuesday, light rain Wednesday night into Thursday, rain and snow Thursday night, then sunny Saturday, with highs around 47–62°F and lows near 27–42°F.",
+       "body": "NWS forecast for Cherokee: light rain Monday and Monday night, a chance of light snow Tuesday night into Wednesday morning, rain and snow possible Thursday and Thursday night, then mostly sunny Friday and Sunday, with highs around 43–65°F and lows near 23–41°F.",
        "sources": [
         "nws"
        ],
@@ -1722,8 +1728,8 @@
    "name": "Zion National Park",
    "short": "Zion",
    "state": "UT",
-   "tagline": "Shuttles are off until Dec 26, so you can drive the Scenic Drive yourself; sunny all week, and the tunnel closes overnight Dec 8–10.",
-   "summary": "Zion is open 24/7 year-round. There's no Zion Canyon shuttle service Nov 29 – Dec 25, so you can drive the Zion Canyon Scenic Drive in your own car; NPS may temporarily close the road if parking fills. Shuttles return Dec 26 (8 am – 5:45 pm through Jan 2). UDOT will fully close the Zion–Mt. Carmel Tunnel nightly from 9 pm to 6 am Tuesday night, Dec 8, through Thursday morning, Dec 10, to pull fiber cable, and the road to Lava Point and the West Rim Trailhead is closed for the season. NWS forecasts sunny days all week in Springdale, with highs around 52–63°F and lows near 28–35°F. The Narrows closes whenever NWS issues a Flash Flood Warning or the Virgin River tops 150 cfs.",
+   "tagline": "Shuttles are off until Dec 26, so you can drive the Scenic Drive yourself; sunny all week, with Weeping Rock Trail closed for falling ice.",
+   "summary": "Zion is open 24/7 year-round. There's no Zion Canyon shuttle service Nov 29 – Dec 25, so you can drive the Zion Canyon Scenic Drive in your own car; NPS may temporarily close the road if parking fills. Shuttles return Dec 26 (8 am – 5:45 pm through Jan 2). NPS has closed Weeping Rock Trail because of falling ice and hazardous conditions, and the road to Lava Point and the West Rim Trailhead is closed for the season. UDOT's fiber work on SR-9 means one-way traffic with minor delays at the south end of Springdale in the daytime through about Dec 18. NWS forecasts sunny days all week in Springdale, with highs around 54–65°F and lows near 30–38°F. The Narrows closes whenever NWS issues a Flash Flood Warning or the Virgin River tops 150 cfs.",
    "summary_sources": [
     "zion-shuttle",
     "zion-hours",
@@ -1743,6 +1749,13 @@
     {
      "name": "Lava Point and West Rim Trailhead road",
      "note": "Regular seasonal closure for snow; Lava Point Overlook is also closed. NPS will lift it when the snow melts.",
+     "sources": [
+      "zion-alerts"
+     ]
+    },
+    {
+     "name": "Weeping Rock Trail",
+     "note": "Closed due to falling ice and hazardous conditions.",
      "sources": [
       "zion-alerts"
      ]
@@ -1833,7 +1846,7 @@
        "status": "open"
       },
       {
-       "text": "Watchman Trail is closed pending repairs and Hidden Canyon is closed (rockfall). Angels Landing requires a permit.",
+       "text": "Weeping Rock Trail is closed for falling ice and hazardous conditions, Watchman Trail is closed pending repairs, and Hidden Canyon is closed (rockfall). Angels Landing requires a permit.",
        "sources": [
         "zion-alerts",
         "zion-cond",
@@ -1842,7 +1855,7 @@
        "status": "closed"
       },
       {
-       "text": "UDOT fiber work on SR-9: UDOT's Dec 3 update says that through Dec 10 crews are trenching along the southbound shoulder at the west end of Springdale in the daytime, so expect one-way traffic with minor delays and pedestrian and bike detours. The Zion–Mt. Carmel Tunnel closes fully 9 pm – 6 am Tuesday night, Dec 8, through Thursday morning, Dec 10.",
+       "text": "UDOT fiber work on SR-9: UDOT's Dec 10 update says that through Dec 18 crews are drilling along the westbound shoulder at the southern end of Springdale in the daytime, so expect one-way traffic with minor delays and pedestrian and bike detours. Schedules can shift with weather.",
        "sources": [
         "udot-zion"
        ],
@@ -1866,8 +1879,8 @@
      ],
      "risks": [
       {
-       "title": "The Narrows in November",
-       "body": "Cold water and short days. Check USGS flow and the NWS forecast the morning you go; the route closes at 150 cfs or under a Flash Flood Warning. NWS forecasts sunny days in Springdale all week (highs around 52–63°F, lows near 28–35°F), but the water stays cold, so dress in non-cotton layers.",
+       "title": "The Narrows in December",
+       "body": "Cold water and short days. Check USGS flow and the NWS forecast the morning you go; the route closes at 150 cfs or under a Flash Flood Warning. NWS forecasts sunny days in Springdale all week (highs around 54–65°F, lows near 30–38°F), but the water stays cold, so dress in non-cotton layers.",
        "sources": [
         "zion-cond",
         "zion-narrows",
@@ -1876,12 +1889,12 @@
        "goes": "cold"
       },
       {
-       "title": "Don't miss the last shuttle",
-       "body": "NPS says not to wait for the last shuttle of the day. Being stuck in the canyon after dark in November means a long, cold walk out.",
+       "title": "Falling ice under the cliffs",
+       "body": "NPS closed Weeping Rock Trail this week because of falling ice and hazardous conditions. Respect closures, and be careful under shaded walls and on icy trail sections on cold mornings.",
        "sources": [
-        "zion-shuttle"
+        "zion-alerts"
        ],
-       "goes": "cold"
+       "goes": "injury"
       },
       {
        "title": "Cyanobacteria in the Virgin River",
@@ -1918,16 +1931,9 @@
      "gateway": "Mt. Carmel Junction, UT (SR-9)",
      "nws": "zion-east",
      "status": "open",
-     "status_label": "Open — tunnel closed overnight Dec 8–10",
+     "status_label": "Open — Zion–Mt. Carmel Highway",
      "intro": "The East Entrance west of Mt. Carmel Junction starts the Zion–Mt. Carmel Highway: slickrock country, the Canyon Overlook Trail, and the historic tunnel down to Zion Canyon.",
      "conditions": [
-      {
-       "text": "Zion–Mt. Carmel Tunnel: UDOT will fully close it nightly from 9 pm to 6 am Tuesday night, Dec 8, through Thursday morning, Dec 10, while crews pull fiber cable. Vehicles are turned around at the Canyon Junction Bridge and near the east tunnel entrance. It's open the rest of the time.",
-       "sources": [
-        "udot-zion"
-       ],
-       "status": "caution"
-      },
       {
        "text": "The Zion–Mt. Carmel Highway reopened to visitors Oct 9 after a Sept 30 rockfall. One section is temporarily gravel until it's repaved, so drive with caution and watch for crews and pedestrians.",
        "sources": [
@@ -1962,7 +1968,7 @@
       },
       {
        "title": "Colder, higher side of the park",
-       "body": "NWS forecast near the East Entrance: sunny to mostly sunny all week, with highs around 41–51°F and lows around 20–27°F. Expect icy mornings.",
+       "body": "NWS forecast near the East Entrance: sunny to mostly sunny all week, with highs around 42–54°F and lows around 21–30°F. Expect icy mornings.",
        "sources": [
         "nws"
        ],
@@ -1970,7 +1976,7 @@
       },
       {
        "title": "Short days and flash floods",
-       "body": "This week looks dry, but NPS warns flash floods can occur at any time in Zion; avoid washes and narrow canyons when storms are around, and plan around an early-December sunset.",
+       "body": "This week looks dry, but NPS warns flash floods can occur at any time in Zion; avoid washes and narrow canyons when storms are around, and plan around a mid-December sunset.",
        "sources": [
         "zion-safety",
         "nws"
@@ -1979,10 +1985,6 @@
       }
      ],
      "prep": [
-      [
-       "Cross the tunnel before 9 pm Dec 8 and 9",
-       "UDOT closes it overnight, 9 pm – 6 am, through Thursday morning, Dec 10."
-      ],
       [
        "Check your vehicle size",
        "Oversize vehicles must go around through Springdale."
@@ -2033,7 +2035,7 @@
      "risks": [
       {
        "title": "Cold, exposed wilderness trails",
-       "body": "NWS forecast for Kolob: sunny to mostly sunny all week, with highs around 39–52°F and lows near 21–33°F. These are designated wilderness trails with few people around to help.",
+       "body": "NWS forecast for Kolob: sunny to mostly sunny all week, with highs around 41–54°F and lows near 27–35°F. These are designated wilderness trails with few people around to help.",
        "sources": [
         "nws",
         "zion-kolob"
@@ -2073,13 +2075,14 @@
    "name": "Glacier National Park",
    "short": "Glacier",
    "state": "MT",
-   "tagline": "Going-to-the-Sun Road is closed for the season at Avalanche Creek and, on the east side, now at Rising Sun.",
-   "summary": "Glacier is open 24 hours a day, 365 days a year, but it's in its late-fall, low-service season. Going-to-the-Sun Road is closed for the season at Avalanche Creek on the west side and, at Rising Sun on the east. The lower road from West Glacier to Lake McDonald Lodge is plowed year-round, weather permitting. There's no fuel inside the park and no in-park lodging this time of year. Entrance fees still apply; use the self-pay stations when entrances aren't staffed.",
+   "tagline": "Going-to-the-Sun Road is closed for the season at Avalanche Creek and Rising Sun; high winds on the east side, then a snowy weekend.",
+   "summary": "Glacier is open 24 hours a day, 365 days a year, but it's in its winter, low-service season. Going-to-the-Sun Road is closed for the season at Avalanche Creek on the west side and, at Rising Sun on the east. The lower road from West Glacier to Lake McDonald Lodge is plowed year-round, weather permitting. NWS has a High Wind Warning around St. Mary until 5 pm Tuesday, Dec 15 (Mountain time), and forecasts snow on both sides of the park Friday through Sunday. There's no fuel inside the park and no in-park lodging this time of year. Entrance fees still apply; use the self-pay stations when entrances aren't staffed.",
    "summary_sources": [
     "glac-alerts",
     "glac-winter",
     "glac-roads",
-    "nps-api"
+    "nps-api",
+    "nws"
    ],
    "cta_reason": "Grizzly country with nearly 1,000 bears, cold water that is the park's leading cause of death, and almost no services. GOES works offline when you're out of signal.",
    "fees": "Private vehicle $35 (self-pay when stations are unstaffed). Non-US residents 16+ pay an additional $100 nonresident fee unless entering with an annual / America the Beautiful pass.",
@@ -2212,7 +2215,7 @@
       },
       {
        "title": "Fog and short days",
-       "body": "NWS forecast for West Glacier this week: patchy fog Monday, rain and snow Tuesday through Thursday night, then light snow on and off Friday into Sunday, with highs around 29–43°F and lows around 22–34°F.",
+       "body": "NWS forecast for West Glacier this week: a chance of light snow Monday, rain and snow Tuesday, patchy fog Tuesday night into Wednesday, then light snow from Thursday night through Sunday (1–3 inches possible in each period over the weekend), with highs around 34–39°F and lows around 23–33°F.",
        "sources": [
         "nws"
        ],
@@ -2264,7 +2267,7 @@
        "status": "closed"
       },
       {
-       "text": "NWS has a High Wind Warning for the St. Mary area until noon Wednesday, Dec 9 (Mountain time). The forecast calls for gusts as high as 54–55 mph Monday night and Tuesday and up to 66 mph Wednesday night, with snow, sleet and rain Tuesday.",
+       "text": "NWS has a High Wind Warning for the St. Mary area until 5 pm Tuesday, Dec 15 (Mountain time). The forecast calls for gusts as high as 49 mph Monday night with rain and snow showers into Tuesday, and gusts up to 59 mph Thursday night.",
        "sources": [
         "nws"
        ],
@@ -2289,7 +2292,7 @@
      "risks": [
       {
        "title": "East-side wind and cold",
-       "body": "Glacier sits where Pacific air from the west meets arctic air from the northeast. NWS forecast for St. Mary this week: a High Wind Warning through noon Wednesday, gusts up to 66 mph into Wednesday night, rain and snow most days through Friday (1–2 inches possible Thursday night and again Friday), then chances of light snow over the weekend, with highs around 24–43°F and lows near 17–36°F. Expect colder, harsher conditions higher up.",
+       "body": "Glacier sits where Pacific air from the west meets arctic air from the northeast. NWS forecast for St. Mary this week: a High Wind Warning through 5 pm Tuesday, rain and snow showers Monday night and Tuesday, a mostly sunny but breezy Wednesday, gusts up to 59 mph Thursday night, then snow Friday through Sunday (1–4 inches possible in each period), with highs around 29–39°F and lows near 18–34°F. Expect colder, harsher conditions higher up.",
        "sources": [
         "nws",
         "glac-cond",
