@@ -1,6 +1,6 @@
 # Great Smoky Mountains Cherokee Entrance (Oconaluftee): this week
 
-> Week of Dec 14–20, 2026 · Great Smoky Mountains National Park · Cherokee, NC (US-441) · Status: **Open — elk area**. Facts fetched Dec 14, 2026 from official NPS and NWS sources.
+> Week of Dec 21–27, 2026 · Great Smoky Mountains National Park · Cherokee, NC (US-441) · Status: **Open — elk area**. Facts fetched Dec 21, 2026 from official NPS and NWS sources.
 
 HTML version: https://parks.goes.health/parks/great-smoky-mountains/cherokee-entrance.html
 
@@ -8,39 +8,38 @@ The Cherokee entrance on US-441 in North Carolina leads to Oconaluftee Visitor C
 
 ## This week at the Cherokee Entrance (Oconaluftee) (official conditions)
 
-- **Open:** Newfound Gap Road (US-441): open 24/7 year-round, weather permitting. NWS forecasts rain Monday at Newfound Gap, then chances of light snow Tuesday into Wednesday morning and again Thursday. Sources: [NPS Data API (parks, operating hours, fees)](https://www.nps.gov/subjects/developer/api-documentation.htm); [National Weather Service point forecasts (api.weather.gov, fetched Dec 14)](https://www.weather.gov/)
-- **Heads-up:** Newfound Gap Road (US-441): single-lane closures for hazard tree removal and pruning continue through Friday, Dec 18, 8 am – 5 pm Monday to Thursday and 8 am – noon Friday. Drive with extra caution and follow posted signs. Sources: [News release: Hazard tree removal on US-441/Newfound Gap Road Dec 7–18 (Dec 3, 2026)](https://www.nps.gov/grsm/learn/news/great-smoky-mountains-to-remove-hazard-trees-on-u-s-441-newfound-gap-road-dec-7-18.htm)
-- **Closed:** Heintooga Ridge Road (off the Blue Ridge Parkway) is closed for the season, and Straight Fork and the one-way section of Balsam Mountain Road are closed. Sources: [NPS Great Smoky Mountains alerts (NPS Data API, fetched Dec 14)](https://www.nps.gov/grsm/planyourvisit/conditions.htm); [Smokies seasonal road schedule (2026 season)](https://www.nps.gov/grsm/planyourvisit/seasonalroads.htm)
-- **Closed:** Kuwohi Road: closed for the season, per NPS. Sources: [NPS Great Smoky Mountains alerts (NPS Data API, fetched Dec 14)](https://www.nps.gov/grsm/planyourvisit/conditions.htm); [Smokies seasonal road schedule (2026 season)](https://www.nps.gov/grsm/planyourvisit/seasonalroads.htm)
+- **Open:** Newfound Gap Road (US-441): open 24/7 year-round, weather permitting. NWS forecasts sunny skies Monday–Tuesday at Newfound Gap, rain Tuesday night through Wednesday night, then a cold drop Thursday into Christmas Day with slight snow-shower chances. Sources: [NPS Data API (parks, operating hours, fees)](https://www.nps.gov/subjects/developer/api-documentation.htm); [National Weather Service point forecasts (api.weather.gov, fetched Dec 21)](https://www.weather.gov/)
+- **Closed:** Heintooga Ridge Road (off the Blue Ridge Parkway) is closed for the season, and Straight Fork and the one-way section of Balsam Mountain Road are closed. Sources: [NPS Great Smoky Mountains alerts (NPS Data API, fetched Dec 21)](https://www.nps.gov/grsm/planyourvisit/conditions.htm); [Smokies seasonal road schedule (2026 season)](https://www.nps.gov/grsm/planyourvisit/seasonalroads.htm)
+- **Closed:** Kuwohi Road: closed for the season, per NPS. Sources: [NPS Great Smoky Mountains alerts (NPS Data API, fetched Dec 21)](https://www.nps.gov/grsm/planyourvisit/conditions.htm); [Smokies seasonal road schedule (2026 season)](https://www.nps.gov/grsm/planyourvisit/seasonalroads.htm)
 - **Info:** Cataloochee Road: a year-round gravel road that may close for snow and ice. Sources: [Smokies seasonal road schedule (2026 season)](https://www.nps.gov/grsm/planyourvisit/seasonalroads.htm)
-- **Info:** Parking tags are sold at Oconaluftee Visitor Center and online. Sources: [NPS Great Smoky Mountains fees & passes](https://www.nps.gov/grsm/planyourvisit/fees.htm)
+- **Info:** Parking tags are sold at Oconaluftee Visitor Center (closed Christmas Day) and online. Sources: [NPS Great Smoky Mountains fees & passes](https://www.nps.gov/grsm/planyourvisit/fees.htm); [Smokies current conditions & trail closures](https://www.nps.gov/grsm/planyourvisit/conditions.htm)
 
-**Entrance fee:** No entrance fee. A parking tag is required for any vehicle parked more than 15 minutes: daily $5, weekly $15, annual $40. America the Beautiful passes are not accepted in place of a tag. Sources: [NPS Great Smoky Mountains alerts (NPS Data API, fetched Dec 14)](https://www.nps.gov/grsm/planyourvisit/conditions.htm); [NPS Great Smoky Mountains fees & passes](https://www.nps.gov/grsm/planyourvisit/fees.htm)
+**Entrance fee:** No entrance fee. A parking tag is required for any vehicle parked more than 15 minutes: daily $5, weekly $15, annual $40. America the Beautiful passes are not accepted in place of a tag. Sources: [NPS Great Smoky Mountains alerts (NPS Data API, fetched Dec 21)](https://www.nps.gov/grsm/planyourvisit/conditions.htm); [NPS Great Smoky Mountains fees & passes](https://www.nps.gov/grsm/planyourvisit/fees.htm)
 
 ## Forecast near the Cherokee Entrance (Oconaluftee)
 
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| This Afternoon | 65°F | Chance Light Rain | 5 mph |
-| Tonight | 41°F | Light Rain Likely | 5 mph |
-| Tuesday | 51°F | Partly Sunny then Slight Chance Light Snow | 5 mph |
-| Tuesday Night | 23°F | Chance Light Snow | 5 mph |
-| Wednesday | 43°F | Slight Chance Light Snow then Sunny | 3 mph |
-| Wednesday Night | 26°F | Clear | 1 mph |
-| Thursday | 46°F | Mostly Sunny then Chance Rain And Snow | 5 mph |
-| Thursday Night | 27°F | Chance Rain And Snow | 2 mph |
+| Today | 61°F | Sunny | 2 mph |
+| Tonight | 38°F | Clear | 1 mph |
+| Tuesday | 62°F | Sunny | 1 to 5 mph |
+| Tuesday Night | 46°F | Light Rain | 3 to 8 mph |
+| Wednesday | 63°F | Rain | 5 to 8 mph |
+| Wednesday Night | 42°F | Rain | 5 mph |
+| Thursday | 49°F | Chance Light Rain then Slight Chance Light Snow | 5 mph |
+| Thursday Night | 22°F | Slight Chance Light Snow then Mostly Cloudy | 5 mph |
 
-Snapshot from the National Weather Service, fetched Dec 14, 2026. Live forecast: https://forecast.weather.gov/MapClick.php?lat=35.513&lon=-83.306
+Snapshot from the National Weather Service, fetched Dec 21, 2026. Live forecast: https://forecast.weather.gov/MapClick.php?lat=35.513&lon=-83.306
 
 ## What actually matters here this season
 
 The goal is a good trip, not a scary one. These are the hazards NPS highlights for this area and season, and what to do about each.
 
-- **Elk in the Oconaluftee fields.** Stay at least 25 yards (75 ft) from elk; bulls in the fall rut can charge people, cars and pets. NPS closed these fields to visitors during the rut, so follow posted closures and ranger instructions. Sources: [News release: View elk and black bears safely this fall (Sep 14, 2026)](https://www.nps.gov/grsm/learn/news/great-smoky-mountains-national-park-reminds-visitors-to-view-elk-and-black-bears-safely-this-fall.htm); [News release: Approaching elk is dangerous and illegal (Oct 7, 2026)](https://www.nps.gov/grsm/learn/news/great-smoky-mountains-national-park-reminds-visitors-approaching-elk-is-both-dangerous-and-illegal.htm)
+- **Elk in the Oconaluftee fields.** Stay at least 25 yards (75 ft) from elk; bulls can charge people, cars and pets. Follow posted closures and ranger instructions. Sources: [News release: View elk and black bears safely this fall (Sep 14, 2026)](https://www.nps.gov/grsm/learn/news/great-smoky-mountains-national-park-reminds-visitors-to-view-elk-and-black-bears-safely-this-fall.htm); [News release: Approaching elk is dangerous and illegal (Oct 7, 2026)](https://www.nps.gov/grsm/learn/news/great-smoky-mountains-national-park-reminds-visitors-approaching-elk-is-both-dangerous-and-illegal.htm)
   - In GOES: Wildlife Encounters: location-specific risk indicators for dangerous animals
-- **Bears along US-441.** Black bears move across the park feeding on acorns in fall. Never stop in the roadway to watch; use pull-offs. Sources: [News release: View elk and black bears safely this fall (Sep 14, 2026)](https://www.nps.gov/grsm/learn/news/great-smoky-mountains-national-park-reminds-visitors-to-view-elk-and-black-bears-safely-this-fall.htm)
+- **Bears along US-441.** Black bears can still move across the park in mild winter weather. Never stop in the roadway to watch; use pull-offs. Sources: [News release: View elk and black bears safely this fall (Sep 14, 2026)](https://www.nps.gov/grsm/learn/news/great-smoky-mountains-national-park-reminds-visitors-to-view-elk-and-black-bears-safely-this-fall.htm)
   - In GOES: Wildlife Encounters: location-specific risk indicators for bears and other dangerous animals
-- **Chilly nights.** NWS forecast for Cherokee: light rain Monday and Monday night, a chance of light snow Tuesday night into Wednesday morning, rain and snow possible Thursday and Thursday night, then mostly sunny Friday and Sunday, with highs around 43–65°F and lows near 23–41°F. Sources: [National Weather Service point forecasts (api.weather.gov, fetched Dec 14)](https://www.weather.gov/)
+- **Midweek rain and freezing nights.** NWS forecast for Cherokee: sunny Monday–Tuesday (highs 61–62°F), rain Tuesday night through Wednesday night, colder Thursday with a slight chance of light snow and a 22°F low Thursday night, mostly sunny Christmas Day (high 39°F) and Saturday (51°F), then a slight chance of light snow Saturday night and Sunday. Sources: [National Weather Service point forecasts (api.weather.gov, fetched Dec 21)](https://www.weather.gov/)
   - In GOES: Environmental Health: hypothermia and frostbite assessments
 
 ## Checklist for the Cherokee Entrance (Oconaluftee)
@@ -53,18 +52,18 @@ Follow official NPS rules, posted closures and ranger instructions. They overrid
 
 ## Great Smoky Mountains park-wide
 
-- **Black bears.** Over the last 10 years the Smokies averaged 339 reported negative human–bear encounters a year. In fall, bears feed heavily (up to 20,000 calories a day) and show up near roadsides. Approaching within 50 yards (150 ft) is illegal. If a black bear attacks and isn't after your food, fight back; don't play dead. Sources: [Smokies black bears](https://www.nps.gov/grsm/learn/nature/black-bears.htm); [News release: View elk and black bears safely this fall (Sep 14, 2026)](https://www.nps.gov/grsm/learn/news/great-smoky-mountains-national-park-reminds-visitors-to-view-elk-and-black-bears-safely-this-fall.htm)
+- **Black bears.** Over the last 10 years the Smokies averaged 339 reported negative human–bear encounters a year. Bears can still be active in mild winter weather and show up near roadsides. Approaching within 50 yards (150 ft) is illegal. If a black bear attacks and isn't after your food, fight back; don't play dead. Sources: [Smokies black bears](https://www.nps.gov/grsm/learn/nature/black-bears.htm); [News release: View elk and black bears safely this fall (Sep 14, 2026)](https://www.nps.gov/grsm/learn/news/great-smoky-mountains-national-park-reminds-visitors-to-view-elk-and-black-bears-safely-this-fall.htm)
   - In GOES: Wildlife Encounters: location-specific risk indicators for bears and other dangerous animals
-- **Elk.** It's illegal to approach elk within 25 yards (75 ft). During the fall rut, bulls can be aggressive toward people, vehicles and pets. NPS closed the fields around Oconaluftee and Cataloochee to visitors during the rut, so obey any posted closures. Sources: [News release: View elk and black bears safely this fall (Sep 14, 2026)](https://www.nps.gov/grsm/learn/news/great-smoky-mountains-national-park-reminds-visitors-to-view-elk-and-black-bears-safely-this-fall.htm); [News release: Approaching elk is dangerous and illegal (Oct 7, 2026)](https://www.nps.gov/grsm/learn/news/great-smoky-mountains-national-park-reminds-visitors-approaching-elk-is-both-dangerous-and-illegal.htm)
+- **Elk.** It's illegal to approach elk within 25 yards (75 ft). Give elk plenty of space around Oconaluftee and Cataloochee, and obey any posted closures. Sources: [News release: View elk and black bears safely this fall (Sep 14, 2026)](https://www.nps.gov/grsm/learn/news/great-smoky-mountains-national-park-reminds-visitors-to-view-elk-and-black-bears-safely-this-fall.htm); [News release: Approaching elk is dangerous and illegal (Oct 7, 2026)](https://www.nps.gov/grsm/learn/news/great-smoky-mountains-national-park-reminds-visitors-approaching-elk-is-both-dangerous-and-illegal.htm)
   - In GOES: Wildlife Encounters: location-specific risk indicators for dangerous animals
-- **Wet cold and fast-changing mountain weather.** Temperatures can vary 10–20°F between base and summit, and clear skies lower down don't guarantee the same up high. This week Newfound Gap is forecast with highs around 29–54°F and lows near 17–30°F, rain Monday, chances of light snow Tuesday, Wednesday morning and Thursday, and gusts up to about 35 mph; wet clothes plus wind on a ridge can chill you fast. Sources: [NPS Data API (parks, operating hours, fees)](https://www.nps.gov/subjects/developer/api-documentation.htm); [National Weather Service point forecasts (api.weather.gov, fetched Dec 14)](https://www.weather.gov/)
+- **Wet cold and fast-changing mountain weather.** Temperatures can vary 10–20°F between base and summit, and clear skies lower down don't guarantee the same up high. This week Newfound Gap is forecast with rain Tuesday night through Wednesday night (winds 15–30 mph), a sharp cooldown Thursday with slight chances of light snow and a low of 17°F Thursday night (high 26°F Christmas Day), and highs 26–53°F overall; wet clothes plus wind on a ridge can chill you fast. Sources: [NPS Data API (parks, operating hours, fees)](https://www.nps.gov/subjects/developer/api-documentation.htm); [National Weather Service point forecasts (api.weather.gov, fetched Dec 21)](https://www.weather.gov/)
   - In GOES: Environmental Health: hypothermia and frostbite assessments
 - **GPS and no signal.** NPS warns that GPS units may send drivers the wrong way on one-way roads or to dead ends, and points mobile users to offline maps for areas without cell service. Sources: [Smokies directions & GPS warning](https://www.nps.gov/grsm/planyourvisit/directions.htm)
   - In GOES: 125+ extreme weather alerts
 
 ## All active Great Smoky Mountains NPS alerts
 
-From the NPS Data API, fetched Dec 14, 2026. Live: https://www.nps.gov/grsm/planyourvisit/conditions.htm
+From the NPS Data API, fetched Dec 21, 2026. Live: https://www.nps.gov/grsm/planyourvisit/conditions.htm
 
 - **[Park Closure] Seasonal road closures.** Kuwohi Road, Roaring Fork Motor Nature Trail, Little Greenbrier Road, Heintooga Ridge Road, Parson Branch Road, and Rich Mountain Road are closed for the season. (https://www.nps.gov/grsm/planyourvisit/seasonalroads.htm)
 - **[Park Closure] Park Headquarters Road is closed.** Park Headquarters Road is closed due to rehabilitation work on the Sugarlands water and wastewater systems.
@@ -85,20 +84,20 @@ Free to download. Premium features need a monthly or annual subscription after a
 
 ## Other Great Smoky Mountains entrances
 
-- [Gatlinburg Entrance (Sugarlands)](https://parks.goes.health/parks/great-smoky-mountains/gatlinburg-entrance.md): Open — US-441 lane closures through Dec 18
-- [Townsend Entrance](https://parks.goes.health/parks/great-smoky-mountains/townsend-entrance.md): Open — wet, cold midweek; sunny Sunday
+- [Gatlinburg Entrance (Sugarlands)](https://parks.goes.health/parks/great-smoky-mountains/gatlinburg-entrance.md): Open — primary roads clear
+- [Townsend Entrance](https://parks.goes.health/parks/great-smoky-mountains/townsend-entrance.md): Open — rain Wed, crisp Christmas
 - [Great Smoky Mountains overview, closures and park-wide risks](https://parks.goes.health/parks/great-smoky-mountains/index.md)
 
 ## Sources
 
-Fetched Mon Dec 14, 2026, about 9 am Pacific. We don't publish wait times, wildlife sightings or conditions we can't source.
+Fetched Mon Dec 21, 2026, about 9 am Pacific. We don't publish wait times, wildlife sightings or conditions we can't source.
 
 - [NPS Data API (parks, operating hours, fees)](https://www.nps.gov/subjects/developer/api-documentation.htm)
-- [National Weather Service point forecasts (api.weather.gov, fetched Dec 14)](https://www.weather.gov/)
-- [News release: Hazard tree removal on US-441/Newfound Gap Road Dec 7–18 (Dec 3, 2026)](https://www.nps.gov/grsm/learn/news/great-smoky-mountains-to-remove-hazard-trees-on-u-s-441-newfound-gap-road-dec-7-18.htm)
-- [NPS Great Smoky Mountains alerts (NPS Data API, fetched Dec 14)](https://www.nps.gov/grsm/planyourvisit/conditions.htm)
+- [National Weather Service point forecasts (api.weather.gov, fetched Dec 21)](https://www.weather.gov/)
+- [NPS Great Smoky Mountains alerts (NPS Data API, fetched Dec 21)](https://www.nps.gov/grsm/planyourvisit/conditions.htm)
 - [Smokies seasonal road schedule (2026 season)](https://www.nps.gov/grsm/planyourvisit/seasonalroads.htm)
 - [NPS Great Smoky Mountains fees & passes](https://www.nps.gov/grsm/planyourvisit/fees.htm)
+- [Smokies current conditions & trail closures](https://www.nps.gov/grsm/planyourvisit/conditions.htm)
 - [News release: View elk and black bears safely this fall (Sep 14, 2026)](https://www.nps.gov/grsm/learn/news/great-smoky-mountains-national-park-reminds-visitors-to-view-elk-and-black-bears-safely-this-fall.htm)
 - [News release: Approaching elk is dangerous and illegal (Oct 7, 2026)](https://www.nps.gov/grsm/learn/news/great-smoky-mountains-national-park-reminds-visitors-approaching-elk-is-both-dangerous-and-illegal.htm)
 - [News release: Bullhead Trail reopens (Nov 19, 2026)](https://www.nps.gov/grsm/learn/news/great-smoky-mountains-national-park-reopens-rehabilitated-bullhead-trail.htm)
@@ -110,4 +109,4 @@ Fetched Mon Dec 14, 2026, about 9 am Pacific. We don't publish wait times, wildl
 
 *GOES provides guidance. It is not a substitute for professional medical care. ParkReady Guides is not affiliated with or endorsed by the National Park Service. Always follow official NPS rules, posted closures and ranger instructions. Conditions change quickly; check the linked NPS pages before you go. In an emergency, call 911.*
 
-ParkReady Guides by GOES Health · Week of Dec 14–20, 2026 · facts fetched Dec 14, 2026 from NPS and NWS. Agent overview: https://parks.goes.health/llms.txt · Conditions feed (JSON): https://parks.goes.health/conditions.json
+ParkReady Guides by GOES Health · Week of Dec 21–27, 2026 · facts fetched Dec 21, 2026 from NPS and NWS. Agent overview: https://parks.goes.health/llms.txt · Conditions feed (JSON): https://parks.goes.health/conditions.json

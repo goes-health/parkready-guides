@@ -1,5 +1,5 @@
 {
- "compiled_at": "2026-12-14T09:02:27-08:00",
+ "compiled_at": "2026-12-21T08:58:28-08:00",
  "note": "Machine-fetched facts. Editorial page copy lives in scripts/parks/*.py and data/parks.json.",
  "sources": {
   "nps_alerts": "https://developer.nps.gov/api/v1/alerts",
@@ -12,11 +12,11 @@
    "url": "https://www.nps.gov/yell/index.htm",
    "alerts": [
     {
-     "title": "Most Park Roads Closed to All Vehicles",
+     "title": "Most Park Roads Open to Guided Oversnow Tours Only",
      "category": "Park Closure",
-     "description": "Most roads are closed to prepare for commercially-guided snowcoach and snowmobile travel during the winter season, which will begin December 15 (weather depending). The road between the North and Northeast entrances is the only road open year-round to regular vehicles.",
+     "description": "In winter, most roads are only open to commercially-guided snowcoach and snowmobile tours. The road between the North and Northeast entrances is the only road open year-round to regular vehicles.",
      "url": "https://www.nps.gov/yell/planyourvisit/parkroads.htm",
-     "last_indexed": "2026-10-29 00:00:00.0"
+     "last_indexed": "2026-12-15 00:00:00.0"
     },
     {
      "title": "Biscuit Basin Closed Due to Hydrothermal Explosion",
@@ -43,8 +43,8 @@
       },
       {
        "name": "Fall Shoulder Season",
-       "start": "2026-11-01",
-       "end": "2026-12-14"
+       "start": "2027-11-01",
+       "end": "2027-12-14"
       }
      ]
     },
@@ -64,8 +64,8 @@
       },
       {
        "name": "Fall Shoulder Season",
-       "start": "2026-11-01",
-       "end": "2026-12-14"
+       "start": "2027-11-01",
+       "end": "2027-12-14"
       }
      ]
     },
@@ -80,8 +80,8 @@
       },
       {
        "name": "Fall Shoulder Season",
-       "start": "2026-11-01",
-       "end": "2026-12-14"
+       "start": "2027-11-01",
+       "end": "2027-12-14"
       }
      ]
     },
@@ -172,18 +172,18 @@
    "url": "https://www.nps.gov/yose/index.htm",
    "alerts": [
     {
+     "title": "Tioga and Glacier Point Roads are closed due to snow",
+     "category": "Park Closure",
+     "description": "Tioga Road (continuation of Highway 120 through the park) and Glacier Point Road are closed for the season. They usually reopen in late May or June, depending on conditions.",
+     "url": "https://www.nps.gov/yose/planyourvisit/wroads.htm",
+     "last_indexed": "2026-12-17 00:00:00.0"
+    },
+    {
      "title": "Tire chains may be required",
      "category": "Information",
      "description": "Carry tire chains in your car and be prepared to use them (even if your car has four-wheel drive): chains may become mandatory at any time. Drive carefully even when there are no chain requirements: you may encounter icy spots on mostly dry roads.",
      "url": "https://www.nps.gov/yose/planyourvisit/tirechains.htm",
      "last_indexed": "2026-11-24 00:00:00.0"
-    },
-    {
-     "title": "Tioga and Glacier Point Roads are closed due snow",
-     "category": "Park Closure",
-     "description": "Tioga Road (continuation of Highway 120 through the park) and Glacier Point Road are closed for the season. They usually reopen in late May or June, depending on conditions.",
-     "url": "https://www.nps.gov/yose/planyourvisit/wroads.htm",
-     "last_indexed": "2026-11-17 00:00:00.0"
     }
    ],
    "operating_hours": [
@@ -463,13 +463,6 @@
    "url": "https://www.nps.gov/zion/index.htm",
    "alerts": [
     {
-     "title": "Weeping Rock Trail Closed",
-     "category": "Park Closure",
-     "description": "Weeping Rock Trail closed due to falling ice and hazardous conditions.",
-     "url": null,
-     "last_indexed": "2026-12-13 00:00:00.0"
-    },
-    {
      "title": "Road to Lava Point and West Rim Trailhead closed",
      "category": "Park Closure",
      "description": "This is a regular, seasonal closure, and we will remove this alert when snow melts. Lava Point Overlook is also closed.",
@@ -477,17 +470,10 @@
      "last_indexed": "2026-11-21 00:00:00.0"
     },
     {
-     "title": "Watchman Trail closed",
-     "category": "Park Closure",
-     "description": "The Watchman Trail is closed pending repairs.",
-     "url": null,
-     "last_indexed": "2026-09-29 00:00:00.0"
-    },
-    {
-     "title": "Large vehicle restrictions on Zion-Mt. Carmel Highway",
-     "category": "Caution",
-     "description": "Vehicles that exceed length, width, height, or weight limits cannot travel between Canyon Junction and the park's East Entrance. See the current limits on the page linked below.",
-     "url": "https://www.nps.gov/zion/planyourvisit/large-vehicles.htm",
+     "title": "Angels Landing Pilot Permit Program",
+     "category": "Information",
+     "description": "All hikers need a permit to hike Angels Landing. Learn why you need a permit and how to get one using the link below.",
+     "url": "https://www.nps.gov/zion/planyourvisit/angels-landing-hiking-permits.htm",
      "last_indexed": "2026-09-16 00:00:00.0"
     },
     {
@@ -498,10 +484,10 @@
      "last_indexed": "2026-09-16 00:00:00.0"
     },
     {
-     "title": "Angels Landing Pilot Permit Program",
-     "category": "Information",
-     "description": "All hikers need a permit to hike Angels Landing. Learn why you need a permit and how to get one using the link below.",
-     "url": "https://www.nps.gov/zion/planyourvisit/angels-landing-hiking-permits.htm",
+     "title": "Large vehicle restrictions on Zion-Mt. Carmel Highway",
+     "category": "Caution",
+     "description": "Vehicles that exceed length, width, height, or weight limits cannot travel between Canyon Junction and the park's East Entrance. See the current limits on the page linked below.",
+     "url": "https://www.nps.gov/zion/planyourvisit/large-vehicles.htm",
      "last_indexed": "2026-09-16 00:00:00.0"
     },
     {
@@ -582,9 +568,9 @@
     {
      "title": "Going-to-the-Sun Road Seasonal Closure",
      "category": "Park Closure",
-     "description": "Going-to-the-Sun Road is closed for the season at Avalanche Creek on the west side of the park. On the east side, the closure is located at Rising Sun. Travel on open sections of the road may change at any time due to winter weather conditions. Visitors should check road conditions before their arrival and be prepared for winter weather.",
+     "description": "Going-to-the-Sun Road is closed for the season at Lake McDonald Lodge on the west side of the park. On the east side, the closure is located at Rising Sun. Travel on open sections of the road may change at any time due to winter weather conditions. Visitors should check road conditions before their arrival and be prepared for winter weather.",
      "url": "https://www.nps.gov/glac/planyourvisit/directions.htm",
-     "last_indexed": "2026-11-23 00:00:00.0"
+     "last_indexed": "2026-12-15 00:00:00.0"
     }
    ],
    "operating_hours": [
@@ -631,9 +617,9 @@
    "weather_info": "Glacier's weather is highly variable and can be extreme. Expect warm, sunny summer days but be ready for any type of conditions. In the winter, temperatures can fall well below freezing and typically the park receives considerable amounts of snow. Glacier's geography, straddling the Continental Divide, sets the stage for clashes of two very different climates. Warm, wet Pacific air moves in from the west, and cold, dry Arctic air flows from the northeast. They meet at the Divide.",
    "recent_news": [
     {
-     "date": "2026-10-21",
-     "title": "White Nose Syndrome Detected in Bats in Glacier National Park",
-     "url": "https://www.nps.gov/glac/learn/news/white-nose-syndrome-detected-in-bats-in-glacier-national-park.htm"
+     "date": "2026-12-18",
+     "title": "Glacier National Park Announces 2027 Summer Operations",
+     "url": "https://www.nps.gov/glac/learn/news/glacier-national-park-announces-2027-summer-operations.htm"
     },
     {
      "date": "2026-10-15",
@@ -659,119 +645,119 @@
    "lon": -110.708,
    "forecast_url": "https://api.weather.gov/gridpoints/RIW/52,210/forecast",
    "forecast_page": "https://forecast.weather.gov/MapClick.php?lat=45.029&lon=-110.708",
-   "generated": "2026-12-14T17:01:48+00:00",
+   "generated": "2026-12-21T16:57:53+00:00",
    "periods": [
     {
      "name": "Today",
-     "temp": 35,
+     "temp": 38,
      "unit": "F",
-     "short": "Chance Snow Showers",
-     "detailed": "A chance of snow showers before 5pm. Mostly cloudy. High near 35, with temperatures falling to around 30 in the afternoon. South wind around 5 mph. Chance of precipitation is 50%. New snow accumulation of less than half an inch possible.",
-     "wind": "5 mph"
+     "short": "Partly Sunny then Chance Light Snow",
+     "detailed": "A chance of snow after 2pm. Partly sunny. High near 38, with temperatures falling to around 25 in the afternoon. South southwest wind 15 to 23 mph, with gusts as high as 32 mph. Chance of precipitation is 40%. New snow accumulation of less than one inch possible.",
+     "wind": "15 to 23 mph"
     },
     {
      "name": "Tonight",
-     "temp": 27,
+     "temp": 13,
      "unit": "F",
-     "short": "Mostly Cloudy",
-     "detailed": "Mostly cloudy. Low around 27, with temperatures rising to around 34 overnight. South southeast wind 5 to 12 mph. New snow accumulation of less than half an inch possible.",
-     "wind": "5 to 12 mph"
+     "short": "Partly Cloudy then Chance Light Snow",
+     "detailed": "A chance of snow after 3am. Partly cloudy. Low around 13, with temperatures rising to around 18 overnight. South southeast wind 7 to 15 mph, with gusts as high as 26 mph. Chance of precipitation is 30%.",
+     "wind": "7 to 15 mph"
     },
     {
      "name": "Tuesday",
-     "temp": 38,
+     "temp": 23,
      "unit": "F",
-     "short": "Snow Showers",
-     "detailed": "Snow showers after 8am. Mostly cloudy, with a high near 38. Southwest wind around 13 mph, with gusts as high as 25 mph. Chance of precipitation is 100%. New snow accumulation of around one inch possible.",
-     "wind": "13 mph"
+     "short": "Chance Light Snow",
+     "detailed": "A chance of snow before 5pm. Partly sunny, with a high near 23. West wind 5 to 9 mph. Chance of precipitation is 30%.",
+     "wind": "5 to 9 mph"
     },
     {
      "name": "Tuesday Night",
-     "temp": 17,
+     "temp": 5,
      "unit": "F",
-     "short": "Chance Snow Showers then Partly Cloudy",
-     "detailed": "A chance of snow showers before 11pm. Partly cloudy, with a low around 17. West southwest wind 6 to 13 mph, with gusts as high as 23 mph. Chance of precipitation is 30%. New snow accumulation of less than half an inch possible.",
-     "wind": "6 to 13 mph"
+     "short": "Mostly Cloudy",
+     "detailed": "Mostly cloudy, with a low around 5. West wind around 6 mph.",
+     "wind": "6 mph"
     },
     {
      "name": "Wednesday",
-     "temp": 30,
+     "temp": 21,
      "unit": "F",
      "short": "Mostly Sunny",
-     "detailed": "Mostly sunny, with a high near 30. South wind around 7 mph.",
-     "wind": "7 mph"
+     "detailed": "Mostly sunny, with a high near 21. Southwest wind 2 to 6 mph.",
+     "wind": "2 to 6 mph"
     },
     {
      "name": "Wednesday Night",
-     "temp": 16,
+     "temp": 6,
      "unit": "F",
      "short": "Partly Cloudy",
-     "detailed": "Partly cloudy, with a low around 16. South wind around 10 mph.",
-     "wind": "10 mph"
+     "detailed": "Partly cloudy, with a low around 6. South southwest wind around 8 mph.",
+     "wind": "8 mph"
     },
     {
      "name": "Thursday",
-     "temp": 36,
+     "temp": 26,
      "unit": "F",
-     "short": "Partly Sunny",
-     "detailed": "Partly sunny, with a high near 36. South southwest wind 2 to 7 mph.",
-     "wind": "2 to 7 mph"
+     "short": "Partly Sunny then Slight Chance Snow Showers",
+     "detailed": "A slight chance of snow showers after 5pm. Partly sunny, with a high near 26. South wind 7 to 13 mph, with gusts as high as 22 mph. Chance of precipitation is 20%.",
+     "wind": "7 to 13 mph"
     },
     {
      "name": "Thursday Night",
-     "temp": 20,
+     "temp": 19,
      "unit": "F",
-     "short": "Partly Cloudy",
-     "detailed": "Partly cloudy, with a low around 20.",
-     "wind": "6 to 10 mph"
+     "short": "Chance Snow Showers",
+     "detailed": "A chance of snow showers. Mostly cloudy, with a low around 19. Chance of precipitation is 50%. New snow accumulation of less than half an inch possible.",
+     "wind": "9 to 14 mph"
     },
     {
-     "name": "Friday",
-     "temp": 36,
+     "name": "Christmas Day",
+     "temp": 34,
      "unit": "F",
-     "short": "Partly Sunny then Slight Chance Snow Showers",
-     "detailed": "A slight chance of snow showers after 5pm. Partly sunny, with a high near 36. Chance of precipitation is 20%.",
-     "wind": "8 to 14 mph"
+     "short": "Chance Snow Showers",
+     "detailed": "A chance of snow showers. Mostly cloudy, with a high near 34. Chance of precipitation is 50%. New snow accumulation of less than half an inch possible.",
+     "wind": "5 to 9 mph"
     },
     {
      "name": "Friday Night",
-     "temp": 29,
+     "temp": 21,
      "unit": "F",
-     "short": "Snow Showers Likely",
-     "detailed": "Snow showers likely. Mostly cloudy, with a low around 29. New snow accumulation of less than half an inch possible.",
-     "wind": "16 mph"
+     "short": "Chance Snow Showers then Mostly Cloudy",
+     "detailed": "A chance of snow showers before 11pm. Mostly cloudy, with a low around 21. New snow accumulation of less than half an inch possible.",
+     "wind": "6 mph"
     },
     {
      "name": "Saturday",
-     "temp": 41,
+     "temp": 36,
      "unit": "F",
-     "short": "Snow Showers Likely",
-     "detailed": "Snow showers likely. Mostly cloudy, with a high near 41. New snow accumulation of less than half an inch possible.",
-     "wind": "16 mph"
+     "short": "Partly Sunny then Slight Chance Snow Showers",
+     "detailed": "A slight chance of snow showers after 5pm. Partly sunny, with a high near 36.",
+     "wind": "8 mph"
     },
     {
      "name": "Saturday Night",
-     "temp": 30,
+     "temp": 24,
      "unit": "F",
-     "short": "Snow Showers Likely",
-     "detailed": "Snow showers likely. Mostly cloudy, with a low around 30. New snow accumulation of less than one inch possible.",
-     "wind": "16 mph"
+     "short": "Chance Snow Showers",
+     "detailed": "A chance of snow showers. Mostly cloudy, with a low around 24.",
+     "wind": "10 mph"
     },
     {
      "name": "Sunday",
-     "temp": 42,
+     "temp": 38,
      "unit": "F",
-     "short": "Snow Showers Likely",
-     "detailed": "Snow showers likely. Mostly cloudy, with a high near 42. New snow accumulation of less than one inch possible.",
-     "wind": "14 mph"
+     "short": "Chance Snow Showers",
+     "detailed": "A chance of snow showers. Mostly cloudy, with a high near 38.",
+     "wind": "6 to 9 mph"
     },
     {
      "name": "Sunday Night",
-     "temp": 25,
+     "temp": 22,
      "unit": "F",
-     "short": "Snow Showers Likely",
-     "detailed": "Snow showers likely. Mostly cloudy, with a low around 25. New snow accumulation of around one inch possible.",
-     "wind": "8 to 14 mph"
+     "short": "Slight Chance Snow Showers then Mostly Cloudy",
+     "detailed": "A slight chance of snow showers before 11pm. Mostly cloudy, with a low around 22.",
+     "wind": "6 mph"
     }
    ],
    "alerts": []
@@ -781,119 +767,119 @@
    "lon": -110.005,
    "forecast_url": "https://api.weather.gov/gridpoints/RIW/75,206/forecast",
    "forecast_page": "https://forecast.weather.gov/MapClick.php?lat=45.004&lon=-110.005",
-   "generated": "2026-12-14T17:01:51+00:00",
+   "generated": "2026-12-21T16:57:55+00:00",
    "periods": [
     {
      "name": "Today",
-     "temp": 26,
+     "temp": 30,
      "unit": "F",
-     "short": "Snow Showers Likely",
-     "detailed": "Snow showers likely before 4pm. Mostly cloudy. High near 26, with temperatures falling to around 22 in the afternoon. West wind around 10 mph. Chance of precipitation is 70%. New snow accumulation of 1 to 2 inches possible.",
-     "wind": "10 mph"
+     "short": "Chance Light Snow And Patchy Blowing Snow",
+     "detailed": "A chance of snow and patchy blowing snow before 1pm, then a chance of snow and patchy blowing snow. Mostly cloudy. High near 30, with temperatures falling to around 14 in the afternoon. Wind chill values as low as -2. West southwest wind 16 to 21 mph, with gusts as high as 45 mph. Chance of precipitation is 50%. New snow accumulation of 2 to 4 inches possible.",
+     "wind": "16 to 21 mph"
     },
     {
      "name": "Tonight",
-     "temp": 19,
+     "temp": 4,
      "unit": "F",
-     "short": "Chance Snow Showers then Mostly Cloudy",
-     "detailed": "A chance of snow showers between 8pm and 10pm. Mostly cloudy. Low around 19, with temperatures rising to around 25 overnight. West southwest wind 5 to 9 mph, with gusts as high as 23 mph. Chance of precipitation is 40%. New snow accumulation of 1 to 2 inches possible.",
-     "wind": "5 to 9 mph"
+     "short": "Chance Light Snow",
+     "detailed": "A chance of snow. Mostly cloudy. Low around 4, with temperatures rising to around 9 overnight. Wind chill values as low as -6. West southwest wind 7 to 16 mph, with gusts as high as 41 mph. Chance of precipitation is 50%. New snow accumulation of less than one inch possible.",
+     "wind": "7 to 16 mph"
     },
     {
      "name": "Tuesday",
-     "temp": 31,
+     "temp": 15,
      "unit": "F",
-     "short": "Snow Showers",
-     "detailed": "Snow showers after 8am. Mostly cloudy, with a high near 31. West southwest wind around 10 mph, with gusts as high as 31 mph. Chance of precipitation is 100%. New snow accumulation of 3 to 7 inches possible.",
-     "wind": "10 mph"
+     "short": "Chance Light Snow",
+     "detailed": "A chance of snow before 5pm. Partly sunny, with a high near 15. Wind chill values as low as -4. West wind around 7 mph, with gusts as high as 21 mph. Chance of precipitation is 40%. New snow accumulation of less than half an inch possible.",
+     "wind": "7 mph"
     },
     {
      "name": "Tuesday Night",
-     "temp": 10,
+     "temp": -8,
      "unit": "F",
-     "short": "Snow Showers Likely then Mostly Cloudy",
-     "detailed": "Snow showers likely before 11pm. Mostly cloudy, with a low around 10. West wind 5 to 10 mph, with gusts as high as 30 mph. Chance of precipitation is 60%. New snow accumulation of around one inch possible.",
-     "wind": "5 to 10 mph"
+     "short": "Mostly Cloudy",
+     "detailed": "Mostly cloudy, with a low around -8. Wind chill values as low as -10. West northwest wind 1 to 6 mph.",
+     "wind": "1 to 6 mph"
     },
     {
      "name": "Wednesday",
-     "temp": 22,
+     "temp": 11,
      "unit": "F",
      "short": "Mostly Sunny",
-     "detailed": "Mostly sunny, with a high near 22. West southwest wind around 6 mph. Little or no snow accumulation expected.",
-     "wind": "6 mph"
+     "detailed": "Mostly sunny, with a high near 11. West wind 1 to 6 mph.",
+     "wind": "1 to 6 mph"
     },
     {
      "name": "Wednesday Night",
-     "temp": 8,
+     "temp": -6,
      "unit": "F",
-     "short": "Partly Cloudy then Slight Chance Snow Showers",
-     "detailed": "A slight chance of snow showers after 5am. Partly cloudy, with a low around 8. West southwest wind around 2 mph. Chance of precipitation is 20%.",
-     "wind": "2 mph"
-    },
-    {
-     "name": "Thursday",
-     "temp": 29,
-     "unit": "F",
-     "short": "Slight Chance Snow Showers then Mostly Sunny",
-     "detailed": "A slight chance of snow showers before 11am. Mostly sunny, with a high near 29. West southwest wind 1 to 5 mph. Chance of precipitation is 20%.",
+     "short": "Partly Cloudy",
+     "detailed": "Partly cloudy, with a low around -6. West southwest wind 1 to 5 mph. Little or no snow accumulation expected.",
      "wind": "1 to 5 mph"
     },
     {
-     "name": "Thursday Night",
-     "temp": 12,
+     "name": "Thursday",
+     "temp": 19,
      "unit": "F",
-     "short": "Slight Chance Snow Showers",
-     "detailed": "A slight chance of snow showers between 11pm and 5am. Partly cloudy, with a low around 12. Chance of precipitation is 20%. New snow accumulation of less than half an inch possible.",
-     "wind": "3 mph"
+     "short": "Partly Sunny then Chance Snow Showers",
+     "detailed": "A chance of snow showers after 5pm. Partly sunny, with a high near 19. Southwest wind 1 to 8 mph, with gusts as high as 24 mph. Chance of precipitation is 30%.",
+     "wind": "1 to 8 mph"
     },
     {
-     "name": "Friday",
-     "temp": 30,
+     "name": "Thursday Night",
+     "temp": 10,
      "unit": "F",
-     "short": "Chance Snow Showers",
-     "detailed": "A chance of snow showers after 11am. Partly sunny, with a high near 30. Chance of precipitation is 50%. New snow accumulation of less than one inch possible.",
-     "wind": "3 to 10 mph"
+     "short": "Snow Showers Likely",
+     "detailed": "Snow showers likely. Mostly cloudy, with a low around 10. Chance of precipitation is 70%. New snow accumulation of around one inch possible.",
+     "wind": "8 mph"
+    },
+    {
+     "name": "Christmas Day",
+     "temp": 26,
+     "unit": "F",
+     "short": "Snow Showers Likely",
+     "detailed": "Snow showers likely. Mostly cloudy, with a high near 26. Chance of precipitation is 70%. New snow accumulation of 1 to 3 inches possible.",
+     "wind": "6 mph"
     },
     {
      "name": "Friday Night",
-     "temp": 20,
+     "temp": 13,
      "unit": "F",
-     "short": "Snow Showers",
-     "detailed": "Snow showers. Mostly cloudy, with a low around 20. New snow accumulation of 2 to 4 inches possible.",
-     "wind": "10 to 14 mph"
+     "short": "Chance Snow Showers",
+     "detailed": "A chance of snow showers. Mostly cloudy, with a low around 13. New snow accumulation of less than one inch possible.",
+     "wind": "5 mph"
     },
     {
      "name": "Saturday",
-     "temp": 35,
+     "temp": 28,
      "unit": "F",
-     "short": "Snow Showers",
-     "detailed": "Snow showers. Mostly cloudy, with a high near 35. New snow accumulation of 3 to 7 inches possible.",
-     "wind": "14 mph"
+     "short": "Slight Chance Snow Showers",
+     "detailed": "A slight chance of snow showers. Partly sunny, with a high near 28.",
+     "wind": "5 mph"
     },
     {
      "name": "Saturday Night",
-     "temp": 21,
+     "temp": 15,
      "unit": "F",
-     "short": "Snow Showers",
-     "detailed": "Snow showers. Mostly cloudy, with a low around 21. New snow accumulation of 3 to 7 inches possible.",
-     "wind": "12 to 15 mph"
+     "short": "Chance Snow Showers",
+     "detailed": "A chance of snow showers. Mostly cloudy, with a low around 15.",
+     "wind": "2 mph"
     },
     {
      "name": "Sunday",
-     "temp": 36,
+     "temp": 31,
      "unit": "F",
-     "short": "Snow Showers",
-     "detailed": "Snow showers. Mostly cloudy, with a high near 36. New snow accumulation of 3 to 7 inches possible.",
-     "wind": "12 mph"
+     "short": "Snow Showers Likely",
+     "detailed": "Snow showers likely. Partly sunny, with a high near 31. New snow accumulation of less than half an inch possible.",
+     "wind": "2 to 7 mph"
     },
     {
      "name": "Sunday Night",
-     "temp": 16,
+     "temp": 14,
      "unit": "F",
-     "short": "Snow Showers Likely",
-     "detailed": "Snow showers likely. Mostly cloudy, with a low around 16. New snow accumulation of 3 to 7 inches possible.",
-     "wind": "5 to 9 mph"
+     "short": "Chance Snow Showers",
+     "detailed": "A chance of snow showers before 5am. Mostly cloudy, with a low around 14. New snow accumulation of less than half an inch possible.",
+     "wind": "1 to 6 mph"
     }
    ],
    "alerts": []
@@ -903,119 +889,119 @@
    "lon": -119.73,
    "forecast_url": "https://api.weather.gov/gridpoints/HNX/62,141/forecast",
    "forecast_page": "https://forecast.weather.gov/MapClick.php?lat=37.687&lon=-119.73",
-   "generated": "2026-12-14T17:01:54+00:00",
+   "generated": "2026-12-21T16:57:57+00:00",
    "periods": [
     {
      "name": "Today",
-     "temp": 57,
+     "temp": 34,
      "unit": "F",
-     "short": "Sunny",
-     "detailed": "Sunny. High near 57, with temperatures falling to around 48 in the afternoon. South southeast wind 0 to 5 mph.",
+     "short": "Light Snow",
+     "detailed": "Snow. Mostly cloudy. High near 34, with temperatures falling to around 28 in the afternoon. Wind chill values as low as 24. West southwest wind 0 to 5 mph. Chance of precipitation is 100%. New snow accumulation of 1 to 3 inches possible.",
      "wind": "0 to 5 mph"
     },
     {
      "name": "Tonight",
-     "temp": 42,
+     "temp": 19,
      "unit": "F",
-     "short": "Mostly Clear",
-     "detailed": "Mostly clear, with a low around 42. East northeast wind 0 to 5 mph.",
-     "wind": "0 to 5 mph"
+     "short": "Chance Light Snow then Mostly Clear",
+     "detailed": "A chance of snow before 10pm. Mostly clear, with a low around 19. Wind chill values as low as 12. East wind around 5 mph. Chance of precipitation is 40%. Little or no snow accumulation expected.",
+     "wind": "5 mph"
     },
     {
      "name": "Tuesday",
-     "temp": 57,
+     "temp": 34,
      "unit": "F",
-     "short": "Mostly Sunny",
-     "detailed": "Mostly sunny. High near 57, with temperatures falling to around 48 in the afternoon. North wind 0 to 5 mph.",
-     "wind": "0 to 5 mph"
+     "short": "Sunny",
+     "detailed": "Sunny. High near 34, with temperatures falling to around 29 in the afternoon. Wind chill values as low as 12. North wind around 5 mph.",
+     "wind": "5 mph"
     },
     {
      "name": "Tuesday Night",
-     "temp": 41,
+     "temp": 22,
      "unit": "F",
      "short": "Mostly Clear",
-     "detailed": "Mostly clear, with a low around 41. Northeast wind 5 to 10 mph.",
+     "detailed": "Mostly clear, with a low around 22. Wind chill values as low as 14. Northeast wind 5 to 10 mph.",
      "wind": "5 to 10 mph"
     },
     {
      "name": "Wednesday",
-     "temp": 57,
+     "temp": 41,
      "unit": "F",
-     "short": "Mostly Sunny",
-     "detailed": "Mostly sunny, with a high near 57. Southeast wind 0 to 5 mph.",
+     "short": "Sunny",
+     "detailed": "Sunny, with a high near 41. Northeast wind 0 to 5 mph.",
      "wind": "0 to 5 mph"
     },
     {
      "name": "Wednesday Night",
-     "temp": 40,
+     "temp": 32,
      "unit": "F",
-     "short": "Mostly Clear",
-     "detailed": "Mostly clear, with a low around 40. Northeast wind 0 to 5 mph.",
+     "short": "Partly Cloudy",
+     "detailed": "Partly cloudy, with a low around 32. Northeast wind 0 to 5 mph.",
      "wind": "0 to 5 mph"
     },
     {
      "name": "Thursday",
-     "temp": 54,
+     "temp": 44,
      "unit": "F",
-     "short": "Sunny",
-     "detailed": "Sunny, with a high near 54. West northwest wind 0 to 5 mph.",
+     "short": "Partly Sunny then Chance Light Snow",
+     "detailed": "A chance of snow after 4pm. Partly sunny, with a high near 44. Southeast wind 0 to 5 mph. Chance of precipitation is 30%. New rainfall amounts less than a tenth of an inch possible.",
      "wind": "0 to 5 mph"
     },
     {
      "name": "Thursday Night",
-     "temp": 42,
+     "temp": 38,
      "unit": "F",
-     "short": "Mostly Clear",
-     "detailed": "Mostly clear, with a low around 42. North wind 0 to 5 mph.",
-     "wind": "0 to 5 mph"
+     "short": "Light Snow Likely",
+     "detailed": "Snow likely before 1am, then rain and snow likely. Mostly cloudy, with a low around 38. Southeast wind 5 to 10 mph. Chance of precipitation is 70%. New snow accumulation of less than half an inch possible.",
+     "wind": "5 to 10 mph"
     },
     {
-     "name": "Friday",
-     "temp": 58,
+     "name": "Christmas Day",
+     "temp": 43,
      "unit": "F",
-     "short": "Mostly Sunny",
-     "detailed": "Mostly sunny, with a high near 58. West northwest wind 0 to 5 mph.",
+     "short": "Rain And Snow Likely then Chance Rain And Snow",
+     "detailed": "Rain and snow likely before 10am, then a chance of rain and snow. Partly sunny, with a high near 43. South southeast wind 0 to 5 mph. Chance of precipitation is 70%. Little or no snow accumulation expected.",
      "wind": "0 to 5 mph"
     },
     {
      "name": "Friday Night",
-     "temp": 45,
+     "temp": 38,
      "unit": "F",
-     "short": "Partly Cloudy",
-     "detailed": "Partly cloudy, with a low around 45. North northeast wind 0 to 5 mph.",
-     "wind": "0 to 5 mph"
+     "short": "Chance Light Rain",
+     "detailed": "A chance of rain. Partly cloudy, with a low around 38. East southeast wind 0 to 10 mph. Chance of precipitation is 30%. New rainfall amounts less than a tenth of an inch possible.",
+     "wind": "0 to 10 mph"
     },
     {
      "name": "Saturday",
-     "temp": 60,
+     "temp": 47,
      "unit": "F",
-     "short": "Mostly Sunny",
-     "detailed": "Mostly sunny, with a high near 60. West northwest wind 0 to 5 mph.",
-     "wind": "0 to 5 mph"
+     "short": "Light Rain Likely",
+     "detailed": "Rain likely. Partly sunny, with a high near 47. Southeast wind 5 to 15 mph, with gusts as high as 25 mph. Chance of precipitation is 70%. New rainfall amounts between a tenth and quarter of an inch possible.",
+     "wind": "5 to 15 mph"
     },
     {
      "name": "Saturday Night",
-     "temp": 45,
+     "temp": 39,
      "unit": "F",
-     "short": "Partly Cloudy",
-     "detailed": "Partly cloudy, with a low around 45. North northeast wind 0 to 5 mph.",
-     "wind": "0 to 5 mph"
+     "short": "Light Rain Likely then Rain And Snow Likely",
+     "detailed": "Rain likely before 1am, then rain and snow likely. Mostly cloudy, with a low around 39. East southeast wind 5 to 15 mph, with gusts as high as 25 mph. Chance of precipitation is 70%. New rainfall amounts between a quarter and half of an inch possible.",
+     "wind": "5 to 15 mph"
     },
     {
      "name": "Sunday",
-     "temp": 56,
+     "temp": 47,
      "unit": "F",
-     "short": "Mostly Sunny then Chance Light Rain",
-     "detailed": "A chance of rain after 4pm. Mostly sunny, with a high near 56. Southeast wind 5 to 10 mph. Chance of precipitation is 40%. New rainfall amounts less than a tenth of an inch possible.",
-     "wind": "5 to 10 mph"
+     "short": "Chance Rain And Snow then Partly Sunny",
+     "detailed": "A chance of rain and snow before 10am. Partly sunny, with a high near 47. East southeast wind 0 to 5 mph. Chance of precipitation is 30%. New rainfall amounts less than a tenth of an inch possible.",
+     "wind": "0 to 5 mph"
     },
     {
      "name": "Sunday Night",
-     "temp": 38,
+     "temp": 37,
      "unit": "F",
-     "short": "Chance Light Rain then Chance Rain And Snow",
-     "detailed": "A chance of rain before 1am, then a chance of rain and snow. Mostly cloudy, with a low around 38. South wind 5 to 10 mph. Chance of precipitation is 50%. New rainfall amounts between a tenth and quarter of an inch possible.",
-     "wind": "5 to 10 mph"
+     "short": "Partly Cloudy",
+     "detailed": "Partly cloudy, with a low around 37. East wind 0 to 10 mph.",
+     "wind": "0 to 10 mph"
     }
    ],
    "alerts": []
@@ -1025,485 +1011,503 @@
    "lon": -119.874,
    "forecast_url": "https://api.weather.gov/gridpoints/STO/91,23/forecast",
    "forecast_page": "https://forecast.weather.gov/MapClick.php?lat=37.8&lon=-119.874",
-   "generated": "2026-12-14T17:01:56+00:00",
+   "generated": "2026-12-21T16:57:58+00:00",
    "periods": [
     {
      "name": "Today",
-     "temp": 59,
+     "temp": 35,
      "unit": "F",
-     "short": "Areas Of Frost then Sunny",
-     "detailed": "Areas of frost before 10am. Sunny. High near 59, with temperatures falling to around 46 in the afternoon. South southeast wind 0 to 5 mph.",
-     "wind": "0 to 5 mph"
-    },
-    {
-     "name": "Tonight",
-     "temp": 31,
-     "unit": "F",
-     "short": "Widespread Frost",
-     "detailed": "Widespread frost after 10pm. Clear. Low around 31, with temperatures rising to around 34 overnight. Wind chill values as low as 28. East northeast wind around 5 mph.",
+     "short": "Widespread Freezing Fog then Light Snow",
+     "detailed": "Widespread freezing fog and snow likely before 9am, then snow and patchy fog. Mostly cloudy. High near 35, with temperatures falling to around 25 in the afternoon. Wind chill values as low as 18. West southwest wind around 5 mph. Chance of precipitation is 80%. New snow accumulation of 2 to 4 inches possible.",
      "wind": "5 mph"
     },
     {
-     "name": "Tuesday",
-     "temp": 60,
+     "name": "Tonight",
+     "temp": 8,
      "unit": "F",
-     "short": "Widespread Frost then Mostly Sunny",
-     "detailed": "Widespread frost before 9am. Mostly sunny. High near 60, with temperatures falling to around 46 in the afternoon. North wind 0 to 5 mph.",
-     "wind": "0 to 5 mph"
+     "short": "Widespread Frost",
+     "detailed": "Widespread frost before 9pm, then widespread frost and patchy fog between 9pm and 11pm, then widespread frost and widespread freezing fog between 11pm and 5am. Mostly clear. Low around 8, with temperatures rising to around 10 overnight. Wind chill values as low as -3. East northeast wind 5 to 10 mph. New snow accumulation of less than half an inch possible.",
+     "wind": "5 to 10 mph"
+    },
+    {
+     "name": "Tuesday",
+     "temp": 38,
+     "unit": "F",
+     "short": "Widespread Frost",
+     "detailed": "Widespread frost after 7am. Sunny. High near 38, with temperatures falling to around 25 in the afternoon. Wind chill values as low as -4. North wind 5 to 10 mph.",
+     "wind": "5 to 10 mph"
     },
     {
      "name": "Tuesday Night",
-     "temp": 32,
+     "temp": 10,
      "unit": "F",
-     "short": "Mostly Clear",
-     "detailed": "Mostly clear, with a low around 32. Wind chill values as low as 26. Northeast wind 5 to 10 mph.",
+     "short": "Widespread Frost",
+     "detailed": "Widespread frost. Mostly clear, with a low around 10. Wind chill values as low as 2. Northeast wind 5 to 10 mph, with gusts as high as 20 mph.",
      "wind": "5 to 10 mph"
     },
     {
      "name": "Wednesday",
-     "temp": 60,
+     "temp": 41,
      "unit": "F",
-     "short": "Sunny",
-     "detailed": "Sunny, with a high near 60. Southeast wind 0 to 10 mph.",
+     "short": "Widespread Frost",
+     "detailed": "Widespread frost. Sunny, with a high near 41. Northeast wind 0 to 10 mph.",
      "wind": "0 to 10 mph"
     },
     {
      "name": "Wednesday Night",
-     "temp": 31,
+     "temp": 20,
      "unit": "F",
-     "short": "Mostly Clear",
-     "detailed": "Mostly clear, with a low around 31. North northeast wind 0 to 5 mph.",
+     "short": "Widespread Frost",
+     "detailed": "Widespread frost before 3am. Partly cloudy, with a low around 20. North northwest wind 0 to 5 mph.",
      "wind": "0 to 5 mph"
     },
     {
      "name": "Thursday",
-     "temp": 56,
+     "temp": 46,
      "unit": "F",
-     "short": "Sunny",
-     "detailed": "Sunny, with a high near 56. Northwest wind 0 to 5 mph.",
+     "short": "Widespread Frost then Chance Light Snow",
+     "detailed": "Widespread frost between 10am and noon, then a chance of snow. Partly sunny, with a high near 46. Southeast wind 0 to 5 mph. Chance of precipitation is 30%. New rainfall amounts less than a tenth of an inch possible.",
      "wind": "0 to 5 mph"
     },
     {
      "name": "Thursday Night",
-     "temp": 32,
+     "temp": 26,
      "unit": "F",
-     "short": "Mostly Clear",
-     "detailed": "Mostly clear, with a low around 32. Northeast wind 0 to 5 mph.",
-     "wind": "0 to 5 mph"
+     "short": "Light Snow Likely",
+     "detailed": "Snow likely before 4am, then rain and snow likely. Mostly cloudy, with a low around 26. East southeast wind 5 to 10 mph. Chance of precipitation is 70%. New snow accumulation of 1 to 2 inches possible.",
+     "wind": "5 to 10 mph"
     },
     {
-     "name": "Friday",
-     "temp": 61,
+     "name": "Christmas Day",
+     "temp": 45,
      "unit": "F",
-     "short": "Sunny",
-     "detailed": "Sunny, with a high near 61. West wind 0 to 5 mph.",
+     "short": "Rain And Snow Likely",
+     "detailed": "Rain and snow likely. Partly sunny, with a high near 45. Southeast wind 0 to 5 mph. Chance of precipitation is 70%. New snow accumulation of around one inch possible.",
      "wind": "0 to 5 mph"
     },
     {
      "name": "Friday Night",
-     "temp": 35,
+     "temp": 27,
      "unit": "F",
-     "short": "Partly Cloudy",
-     "detailed": "Partly cloudy, with a low around 35. North northeast wind 0 to 5 mph.",
-     "wind": "0 to 5 mph"
+     "short": "Chance Light Rain then Slight Chance Rain And Snow",
+     "detailed": "A chance of rain before 10pm, then a slight chance of rain and snow. Partly cloudy, with a low around 27. East southeast wind 0 to 10 mph, with gusts as high as 20 mph. Chance of precipitation is 30%. New rainfall amounts less than a tenth of an inch possible.",
+     "wind": "0 to 10 mph"
     },
     {
      "name": "Saturday",
-     "temp": 64,
+     "temp": 50,
      "unit": "F",
-     "short": "Mostly Sunny",
-     "detailed": "Mostly sunny, with a high near 64. Northwest wind 0 to 5 mph.",
-     "wind": "0 to 5 mph"
+     "short": "Chance Rain And Snow",
+     "detailed": "A chance of rain and snow before 4pm, then rain and snow likely. Partly sunny, with a high near 50. Southeast wind 10 to 15 mph, with gusts as high as 35 mph. Chance of precipitation is 70%. Little or no snow accumulation expected.",
+     "wind": "10 to 15 mph"
     },
     {
      "name": "Saturday Night",
-     "temp": 36,
+     "temp": 28,
      "unit": "F",
-     "short": "Partly Cloudy",
-     "detailed": "Partly cloudy, with a low around 36. North northeast wind 0 to 5 mph.",
-     "wind": "0 to 5 mph"
+     "short": "Rain And Snow Likely",
+     "detailed": "Rain and snow likely. Mostly cloudy, with a low around 28. East southeast wind 10 to 15 mph, with gusts as high as 35 mph. Chance of precipitation is 70%. New snow accumulation of less than one inch possible.",
+     "wind": "10 to 15 mph"
     },
     {
      "name": "Sunday",
-     "temp": 59,
+     "temp": 50,
      "unit": "F",
-     "short": "Chance Light Rain",
-     "detailed": "A chance of rain after 10am. Mostly sunny, with a high near 59. Southeast wind 5 to 10 mph. Chance of precipitation is 40%. New rainfall amounts less than a tenth of an inch possible.",
-     "wind": "5 to 10 mph"
+     "short": "Chance Rain And Snow then Partly Sunny",
+     "detailed": "A chance of rain and snow before 10am. Partly sunny, with a high near 50. East northeast wind 0 to 10 mph. Chance of precipitation is 30%. Little or no snow accumulation expected.",
+     "wind": "0 to 10 mph"
     },
     {
      "name": "Sunday Night",
-     "temp": 29,
+     "temp": 25,
      "unit": "F",
-     "short": "Chance Rain And Snow",
-     "detailed": "A chance of rain before 7pm, then a chance of rain and snow between 7pm and 10pm, then a chance of rain and snow. Mostly cloudy, with a low around 29. South wind around 5 mph. Chance of precipitation is 50%. New snow accumulation of less than half an inch possible.",
-     "wind": "5 mph"
+     "short": "Partly Cloudy",
+     "detailed": "Partly cloudy, with a low around 25. East wind 0 to 10 mph.",
+     "wind": "0 to 10 mph"
     }
    ],
-   "alerts": []
+   "alerts": [
+    {
+     "event": "Winter Storm Warning",
+     "headline": "Winter Storm Warning issued December 20 at 11:02AM PST until December 21 at 4:00PM PST by NWS Sacramento CA",
+     "ends": "2026-12-21T16:00:00-08:00"
+    }
+   ]
   },
   "yose-south": {
    "lat": 37.507,
    "lon": -119.632,
    "forecast_url": "https://api.weather.gov/gridpoints/HNX/64,132/forecast",
    "forecast_page": "https://forecast.weather.gov/MapClick.php?lat=37.507&lon=-119.632",
-   "generated": "2026-12-14T17:01:57+00:00",
+   "generated": "2026-12-21T16:57:59+00:00",
    "periods": [
     {
      "name": "Today",
-     "temp": 54,
+     "temp": 29,
      "unit": "F",
-     "short": "Sunny",
-     "detailed": "Sunny. High near 54, with temperatures falling to around 44 in the afternoon. Southwest wind around 0 mph.",
-     "wind": "0 mph"
+     "short": "Light Snow",
+     "detailed": "Snow. Mostly cloudy. High near 29, with temperatures falling to around 24 in the afternoon. Wind chill values as low as 23. West wind 0 to 5 mph. Chance of precipitation is 100%. New snow accumulation of 1 to 3 inches possible.",
+     "wind": "0 to 5 mph"
     },
     {
      "name": "Tonight",
-     "temp": 34,
+     "temp": 11,
      "unit": "F",
-     "short": "Mostly Clear",
-     "detailed": "Mostly clear, with a low around 34. Northeast wind around 0 mph.",
+     "short": "Chance Light Snow then Mostly Clear",
+     "detailed": "A chance of snow before 10pm. Mostly clear. Low around 11, with temperatures rising to around 13 overnight. Wind chill values as low as 13. North northwest wind around 0 mph. Chance of precipitation is 30%. Little or no snow accumulation expected.",
      "wind": "0 mph"
     },
     {
      "name": "Tuesday",
-     "temp": 53,
+     "temp": 32,
      "unit": "F",
-     "short": "Mostly Sunny",
-     "detailed": "Mostly sunny. High near 53, with temperatures falling to around 43 in the afternoon. North wind around 0 mph.",
-     "wind": "0 mph"
+     "short": "Sunny",
+     "detailed": "Sunny. High near 32, with temperatures falling to around 25 in the afternoon. Wind chill values as low as 13. North northwest wind 0 to 5 mph.",
+     "wind": "0 to 5 mph"
     },
     {
      "name": "Tuesday Night",
-     "temp": 35,
+     "temp": 16,
      "unit": "F",
      "short": "Mostly Clear",
-     "detailed": "Mostly clear, with a low around 35. Northeast wind 0 to 5 mph.",
+     "detailed": "Mostly clear, with a low around 16. Wind chill values as low as 13. Northeast wind 0 to 5 mph.",
      "wind": "0 to 5 mph"
     },
     {
      "name": "Wednesday",
-     "temp": 54,
+     "temp": 37,
      "unit": "F",
-     "short": "Mostly Sunny",
-     "detailed": "Mostly sunny, with a high near 54. North northeast wind around 0 mph.",
+     "short": "Sunny",
+     "detailed": "Sunny, with a high near 37. North northeast wind around 0 mph.",
      "wind": "0 mph"
     },
     {
      "name": "Wednesday Night",
-     "temp": 34,
+     "temp": 24,
      "unit": "F",
-     "short": "Mostly Clear",
-     "detailed": "Mostly clear, with a low around 34. North northeast wind around 0 mph.",
+     "short": "Partly Cloudy",
+     "detailed": "Partly cloudy, with a low around 24. Northeast wind around 0 mph.",
      "wind": "0 mph"
     },
     {
      "name": "Thursday",
-     "temp": 51,
+     "temp": 42,
      "unit": "F",
-     "short": "Sunny",
-     "detailed": "Sunny, with a high near 51. North northwest wind around 0 mph.",
+     "short": "Partly Sunny then Slight Chance Light Snow",
+     "detailed": "A slight chance of snow after 4pm. Partly sunny, with a high near 42. South southeast wind around 0 mph. Chance of precipitation is 20%.",
      "wind": "0 mph"
     },
     {
      "name": "Thursday Night",
-     "temp": 35,
+     "temp": 28,
      "unit": "F",
-     "short": "Mostly Clear",
-     "detailed": "Mostly clear, with a low around 35. North northeast wind around 0 mph.",
-     "wind": "0 mph"
+     "short": "Light Snow Likely",
+     "detailed": "Snow likely. Mostly cloudy, with a low around 28. East southeast wind 0 to 5 mph. Chance of precipitation is 70%. New snow accumulation of 1 to 3 inches possible.",
+     "wind": "0 to 5 mph"
     },
     {
-     "name": "Friday",
-     "temp": 55,
+     "name": "Christmas Day",
+     "temp": 41,
      "unit": "F",
-     "short": "Mostly Sunny",
-     "detailed": "Mostly sunny, with a high near 55. North northeast wind around 0 mph.",
+     "short": "Light Snow Likely",
+     "detailed": "Snow likely before 10am, then a chance of rain and snow. Partly sunny, with a high near 41. Southeast wind around 0 mph. Chance of precipitation is 70%. New snow accumulation of 1 to 2 inches possible.",
      "wind": "0 mph"
     },
     {
      "name": "Friday Night",
-     "temp": 38,
+     "temp": 30,
      "unit": "F",
-     "short": "Partly Cloudy",
-     "detailed": "Partly cloudy, with a low around 38. North northeast wind around 0 mph.",
-     "wind": "0 mph"
-    },
-    {
-     "name": "Saturday",
-     "temp": 57,
-     "unit": "F",
-     "short": "Mostly Sunny",
-     "detailed": "Mostly sunny, with a high near 57. North wind around 0 mph.",
-     "wind": "0 mph"
-    },
-    {
-     "name": "Saturday Night",
-     "temp": 38,
-     "unit": "F",
-     "short": "Partly Cloudy",
-     "detailed": "Partly cloudy, with a low around 38. North northeast wind around 0 mph.",
-     "wind": "0 mph"
-    },
-    {
-     "name": "Sunday",
-     "temp": 54,
-     "unit": "F",
-     "short": "Mostly Sunny then Chance Light Rain",
-     "detailed": "A chance of rain after 4pm. Mostly sunny, with a high near 54. West northwest wind 0 to 5 mph. Chance of precipitation is 40%. New rainfall amounts less than a tenth of an inch possible.",
+     "short": "Chance Light Rain",
+     "detailed": "A chance of rain. Partly cloudy, with a low around 30. Southeast wind 0 to 5 mph. Chance of precipitation is 30%. New rainfall amounts less than a tenth of an inch possible.",
      "wind": "0 to 5 mph"
     },
     {
-     "name": "Sunday Night",
-     "temp": 31,
+     "name": "Saturday",
+     "temp": 46,
      "unit": "F",
-     "short": "Chance Rain And Snow",
-     "detailed": "A chance of rain before 10pm, then a chance of rain and snow. Mostly cloudy, with a low around 31. South wind around 0 mph. Chance of precipitation is 50%. New snow accumulation of less than half an inch possible.",
+     "short": "Chance Light Rain then Rain And Snow Likely",
+     "detailed": "A chance of rain before 1pm, then rain and snow likely. Partly sunny, with a high near 46. East southeast wind around 5 mph, with gusts as high as 25 mph. Chance of precipitation is 60%. Little or no snow accumulation expected.",
+     "wind": "5 mph"
+    },
+    {
+     "name": "Saturday Night",
+     "temp": 30,
+     "unit": "F",
+     "short": "Light Snow Likely",
+     "detailed": "Snow likely before 7pm, then rain and snow likely. Mostly cloudy, with a low around 30. East wind 0 to 5 mph, with gusts as high as 20 mph. Chance of precipitation is 60%. New snow accumulation of less than one inch possible.",
+     "wind": "0 to 5 mph"
+    },
+    {
+     "name": "Sunday",
+     "temp": 45,
+     "unit": "F",
+     "short": "Chance Rain And Snow then Partly Sunny",
+     "detailed": "A chance of rain and snow before 10am. Partly sunny, with a high near 45. East wind around 0 mph. Chance of precipitation is 30%. Little or no snow accumulation expected.",
      "wind": "0 mph"
+    },
+    {
+     "name": "Sunday Night",
+     "temp": 30,
+     "unit": "F",
+     "short": "Partly Cloudy",
+     "detailed": "Partly cloudy, with a low around 30. East wind 0 to 5 mph.",
+     "wind": "0 to 5 mph"
     }
    ],
-   "alerts": []
+   "alerts": [
+    {
+     "event": "Winter Storm Warning",
+     "headline": "Winter Storm Warning issued December 21 at 3:58AM PST until December 21 at 4:00PM PST by NWS Hanford CA",
+     "ends": "2026-12-21T16:00:00-08:00"
+    }
+   ]
   },
   "yose-hetch-hetchy": {
    "lat": 37.886,
    "lon": -119.841,
    "forecast_url": "https://api.weather.gov/gridpoints/STO/92,27/forecast",
    "forecast_page": "https://forecast.weather.gov/MapClick.php?lat=37.886&lon=-119.841",
-   "generated": "2026-12-14T17:02:05+00:00",
+   "generated": "2026-12-21T16:58:02+00:00",
    "periods": [
     {
      "name": "Today",
-     "temp": 64,
+     "temp": 37,
      "unit": "F",
-     "short": "Sunny",
-     "detailed": "Sunny. High near 64, with temperatures falling to around 51 in the afternoon. South southeast wind 0 to 5 mph.",
+     "short": "Light Snow",
+     "detailed": "Snow and patchy fog. Mostly cloudy. High near 37, with temperatures falling to around 29 in the afternoon. Wind chill values as low as 18. West southwest wind 0 to 5 mph. Chance of precipitation is 80%. New snow accumulation of 1 to 3 inches possible.",
      "wind": "0 to 5 mph"
     },
     {
      "name": "Tonight",
-     "temp": 34,
+     "temp": 9,
      "unit": "F",
-     "short": "Clear then Areas Of Frost",
-     "detailed": "Areas of frost after 5am. Clear. Low around 34, with temperatures rising to around 37 overnight. Northeast wind around 5 mph.",
+     "short": "Widespread Frost",
+     "detailed": "Widespread frost before 9pm, then widespread frost and patchy fog between 9pm and midnight, then widespread frost and widespread freezing fog. Mostly clear. Low around 9, with temperatures rising to around 11 overnight. Wind chill values as low as 0. Northeast wind around 5 mph. Little or no snow accumulation expected.",
      "wind": "5 mph"
     },
     {
      "name": "Tuesday",
-     "temp": 63,
+     "temp": 40,
      "unit": "F",
-     "short": "Areas Of Frost then Sunny",
-     "detailed": "Areas of frost before 9am. Sunny. High near 63, with temperatures falling to around 49 in the afternoon. North northeast wind 0 to 5 mph.",
-     "wind": "0 to 5 mph"
+     "short": "Widespread Frost",
+     "detailed": "Widespread frost. Sunny. High near 40, with temperatures falling to around 28 in the afternoon. Wind chill values as low as -1. North wind around 5 mph.",
+     "wind": "5 mph"
     },
     {
      "name": "Tuesday Night",
-     "temp": 35,
+     "temp": 13,
      "unit": "F",
-     "short": "Mostly Clear",
-     "detailed": "Mostly clear, with a low around 35. Wind chill values as low as 31. Northeast wind 5 to 10 mph, with gusts as high as 20 mph.",
+     "short": "Widespread Frost",
+     "detailed": "Widespread frost. Mostly clear, with a low around 13. Wind chill values as low as 6. Northeast wind 5 to 10 mph, with gusts as high as 20 mph.",
      "wind": "5 to 10 mph"
     },
     {
      "name": "Wednesday",
-     "temp": 63,
+     "temp": 46,
      "unit": "F",
-     "short": "Sunny",
-     "detailed": "Sunny, with a high near 63. East wind 0 to 5 mph.",
+     "short": "Widespread Frost",
+     "detailed": "Widespread frost. Sunny, with a high near 46. East wind 0 to 5 mph.",
      "wind": "0 to 5 mph"
     },
     {
      "name": "Wednesday Night",
-     "temp": 33,
+     "temp": 22,
      "unit": "F",
-     "short": "Mostly Clear",
-     "detailed": "Mostly clear, with a low around 33. North northwest wind 0 to 5 mph.",
+     "short": "Widespread Frost",
+     "detailed": "Widespread frost before 2am. Partly cloudy, with a low around 22. East northeast wind 0 to 5 mph.",
      "wind": "0 to 5 mph"
     },
     {
      "name": "Thursday",
-     "temp": 59,
+     "temp": 48,
      "unit": "F",
-     "short": "Sunny",
-     "detailed": "Sunny, with a high near 59. North wind 0 to 5 mph.",
-     "wind": "0 to 5 mph"
+     "short": "Partly Sunny then Chance Rain And Snow",
+     "detailed": "A chance of rain and snow after 4pm. Partly sunny, with a high near 48. East southeast wind around 5 mph. Chance of precipitation is 30%. New rainfall amounts less than a tenth of an inch possible.",
+     "wind": "5 mph"
     },
     {
      "name": "Thursday Night",
-     "temp": 36,
+     "temp": 27,
      "unit": "F",
-     "short": "Mostly Clear",
-     "detailed": "Mostly clear, with a low around 36. North wind 0 to 10 mph.",
-     "wind": "0 to 10 mph"
+     "short": "Rain And Snow",
+     "detailed": "Rain and snow. Mostly cloudy, with a low around 27. East southeast wind around 5 mph. Chance of precipitation is 80%. New snow accumulation of less than one inch possible.",
+     "wind": "5 mph"
     },
     {
-     "name": "Friday",
-     "temp": 65,
+     "name": "Christmas Day",
+     "temp": 48,
      "unit": "F",
-     "short": "Sunny",
-     "detailed": "Sunny, with a high near 65. North wind 0 to 5 mph.",
+     "short": "Rain And Snow",
+     "detailed": "Rain and snow before 7am, then rain and snow. Partly sunny, with a high near 48. Southeast wind 0 to 5 mph. Chance of precipitation is 80%. New snow accumulation of less than half an inch possible.",
      "wind": "0 to 5 mph"
     },
     {
      "name": "Friday Night",
-     "temp": 38,
+     "temp": 29,
      "unit": "F",
-     "short": "Partly Cloudy",
-     "detailed": "Partly cloudy, with a low around 38. North wind 0 to 10 mph.",
+     "short": "Chance Light Rain",
+     "detailed": "A chance of rain. Partly cloudy, with a low around 29. East wind 0 to 10 mph. Chance of precipitation is 30%. New rainfall amounts less than a tenth of an inch possible.",
      "wind": "0 to 10 mph"
     },
     {
      "name": "Saturday",
-     "temp": 67,
+     "temp": 52,
      "unit": "F",
-     "short": "Mostly Sunny",
-     "detailed": "Mostly sunny, with a high near 67. North northwest wind 0 to 5 mph.",
-     "wind": "0 to 5 mph"
-    },
-    {
-     "name": "Saturday Night",
-     "temp": 38,
-     "unit": "F",
-     "short": "Partly Cloudy",
-     "detailed": "Partly cloudy, with a low around 38. Northeast wind 0 to 5 mph.",
-     "wind": "0 to 5 mph"
-    },
-    {
-     "name": "Sunday",
-     "temp": 62,
-     "unit": "F",
-     "short": "Chance Light Rain",
-     "detailed": "A chance of rain after 10am. Mostly sunny, with a high near 62. South southeast wind 5 to 10 mph. Chance of precipitation is 50%. New rainfall amounts less than a tenth of an inch possible.",
+     "short": "Rain And Snow Likely",
+     "detailed": "A chance of rain before 4pm, then rain and snow likely. Partly sunny, with a high near 52. Southeast wind 5 to 10 mph, with gusts as high as 30 mph. Chance of precipitation is 70%. New rainfall amounts between a quarter and half of an inch possible.",
      "wind": "5 to 10 mph"
     },
     {
-     "name": "Sunday Night",
-     "temp": 30,
+     "name": "Saturday Night",
+     "temp": 29,
      "unit": "F",
-     "short": "Chance Light Rain then Chance Rain And Snow",
-     "detailed": "A chance of rain before 1am, then a chance of rain and snow. Mostly cloudy, with a low around 30. South wind around 5 mph. Chance of precipitation is 50%. Little or no snow accumulation expected.",
-     "wind": "5 mph"
+     "short": "Rain And Snow Likely",
+     "detailed": "Rain and snow likely before 4am, then a chance of rain and snow. Mostly cloudy, with a low around 29. East southeast wind 5 to 10 mph, with gusts as high as 30 mph. Chance of precipitation is 70%. Little or no snow accumulation expected.",
+     "wind": "5 to 10 mph"
+    },
+    {
+     "name": "Sunday",
+     "temp": 52,
+     "unit": "F",
+     "short": "Chance Rain And Snow then Partly Sunny",
+     "detailed": "A chance of rain and snow before 10am. Partly sunny, with a high near 52. East northeast wind 0 to 5 mph. Chance of precipitation is 40%. Little or no snow accumulation expected.",
+     "wind": "0 to 5 mph"
+    },
+    {
+     "name": "Sunday Night",
+     "temp": 27,
+     "unit": "F",
+     "short": "Partly Cloudy",
+     "detailed": "Partly cloudy, with a low around 27. East northeast wind 0 to 10 mph.",
+     "wind": "0 to 10 mph"
     }
    ],
-   "alerts": []
+   "alerts": [
+    {
+     "event": "Winter Storm Warning",
+     "headline": "Winter Storm Warning issued December 20 at 11:02AM PST until December 21 at 4:00PM PST by NWS Sacramento CA",
+     "ends": "2026-12-21T16:00:00-08:00"
+    }
+   ]
   },
   "yose-valley": {
    "lat": 37.7456,
    "lon": -119.5936,
    "forecast_url": "https://api.weather.gov/gridpoints/HNX/67,143/forecast",
    "forecast_page": "https://forecast.weather.gov/MapClick.php?lat=37.7456&lon=-119.5936",
-   "generated": "2026-12-14T17:02:07+00:00",
+   "generated": "2026-12-21T16:58:03+00:00",
    "periods": [
     {
      "name": "Today",
-     "temp": 60,
+     "temp": 30,
      "unit": "F",
-     "short": "Sunny",
-     "detailed": "Sunny. High near 60, with temperatures falling to around 50 in the afternoon. East southeast wind 0 to 5 mph.",
-     "wind": "0 to 5 mph"
+     "short": "Light Snow",
+     "detailed": "Snow. Mostly cloudy. High near 30, with temperatures falling to around 24 in the afternoon. Wind chill values as low as 15. West southwest wind 5 to 10 mph. Chance of precipitation is 100%. New snow accumulation of 2 to 4 inches possible.",
+     "wind": "5 to 10 mph"
     },
     {
      "name": "Tonight",
-     "temp": 35,
+     "temp": 10,
      "unit": "F",
-     "short": "Clear",
-     "detailed": "Clear. Low around 35, with temperatures rising to around 37 overnight. Northeast wind around 5 mph.",
+     "short": "Chance Light Snow then Mostly Clear",
+     "detailed": "A chance of snow before 10pm. Mostly clear. Low around 10, with temperatures rising to around 12 overnight. Wind chill values as low as 4. North wind around 5 mph. Chance of precipitation is 40%. Little or no snow accumulation expected.",
      "wind": "5 mph"
     },
     {
      "name": "Tuesday",
-     "temp": 59,
+     "temp": 33,
      "unit": "F",
      "short": "Sunny",
-     "detailed": "Sunny. High near 59, with temperatures falling to around 49 in the afternoon. North northeast wind 0 to 5 mph.",
-     "wind": "0 to 5 mph"
+     "detailed": "Sunny. High near 33, with temperatures falling to around 25 in the afternoon. Wind chill values as low as 2. North wind around 5 mph.",
+     "wind": "5 mph"
     },
     {
      "name": "Tuesday Night",
-     "temp": 34,
+     "temp": 15,
      "unit": "F",
      "short": "Mostly Clear",
-     "detailed": "Mostly clear, with a low around 34. Wind chill values as low as 31. East northeast wind 5 to 10 mph.",
+     "detailed": "Mostly clear, with a low around 15. Wind chill values as low as 5. East northeast wind 5 to 10 mph.",
      "wind": "5 to 10 mph"
     },
     {
      "name": "Wednesday",
-     "temp": 59,
+     "temp": 43,
      "unit": "F",
      "short": "Sunny",
-     "detailed": "Sunny, with a high near 59. South southeast wind 0 to 5 mph.",
+     "detailed": "Sunny, with a high near 43. North wind 0 to 5 mph.",
      "wind": "0 to 5 mph"
     },
     {
      "name": "Wednesday Night",
-     "temp": 33,
+     "temp": 26,
      "unit": "F",
-     "short": "Mostly Clear",
-     "detailed": "Mostly clear, with a low around 33. North northeast wind 0 to 5 mph.",
+     "short": "Partly Cloudy",
+     "detailed": "Partly cloudy, with a low around 26. Northeast wind 0 to 5 mph.",
      "wind": "0 to 5 mph"
     },
     {
      "name": "Thursday",
-     "temp": 56,
+     "temp": 45,
      "unit": "F",
-     "short": "Sunny",
-     "detailed": "Sunny, with a high near 56. North northwest wind 0 to 5 mph.",
-     "wind": "0 to 5 mph"
+     "short": "Partly Sunny then Chance Light Snow",
+     "detailed": "A chance of snow after 4pm. Partly sunny, with a high near 45. Southeast wind 5 to 10 mph. Chance of precipitation is 30%. Little or no snow accumulation expected.",
+     "wind": "5 to 10 mph"
     },
     {
      "name": "Thursday Night",
-     "temp": 35,
+     "temp": 30,
      "unit": "F",
-     "short": "Mostly Clear",
-     "detailed": "Mostly clear, with a low around 35. Northeast wind 0 to 10 mph.",
-     "wind": "0 to 10 mph"
+     "short": "Light Snow",
+     "detailed": "Snow. Mostly cloudy, with a low around 30. South southeast wind 5 to 10 mph. Chance of precipitation is 80%. New snow accumulation of 3 to 5 inches possible.",
+     "wind": "5 to 10 mph"
     },
     {
-     "name": "Friday",
-     "temp": 62,
+     "name": "Christmas Day",
+     "temp": 43,
      "unit": "F",
-     "short": "Mostly Sunny",
-     "detailed": "Mostly sunny, with a high near 62. North northeast wind 0 to 5 mph.",
-     "wind": "0 to 5 mph"
+     "short": "Light Snow",
+     "detailed": "Snow before 4pm, then a chance of rain and snow. Mostly cloudy, with a high near 43. South southwest wind around 5 mph. Chance of precipitation is 80%. New snow accumulation of 2 to 4 inches possible.",
+     "wind": "5 mph"
     },
     {
      "name": "Friday Night",
-     "temp": 38,
-     "unit": "F",
-     "short": "Partly Cloudy",
-     "detailed": "Partly cloudy, with a low around 38. Northeast wind 0 to 10 mph.",
-     "wind": "0 to 10 mph"
-    },
-    {
-     "name": "Saturday",
-     "temp": 62,
-     "unit": "F",
-     "short": "Mostly Sunny",
-     "detailed": "Mostly sunny, with a high near 62. Northwest wind 0 to 5 mph.",
-     "wind": "0 to 5 mph"
-    },
-    {
-     "name": "Saturday Night",
-     "temp": 38,
-     "unit": "F",
-     "short": "Partly Cloudy",
-     "detailed": "Partly cloudy, with a low around 38. North northeast wind 0 to 5 mph.",
-     "wind": "0 to 5 mph"
-    },
-    {
-     "name": "Sunday",
-     "temp": 57,
-     "unit": "F",
-     "short": "Mostly Sunny then Chance Light Rain",
-     "detailed": "A chance of rain after 4pm. Mostly sunny, with a high near 57. South southeast wind 5 to 15 mph. Chance of precipitation is 40%. New rainfall amounts less than a tenth of an inch possible.",
-     "wind": "5 to 15 mph"
-    },
-    {
-     "name": "Sunday Night",
      "temp": 31,
      "unit": "F",
      "short": "Chance Rain And Snow",
-     "detailed": "A chance of rain before 10pm, then a chance of rain and snow. Mostly cloudy, with a low around 31. South southwest wind 5 to 15 mph. Chance of precipitation is 50%. New snow accumulation of less than one inch possible.",
+     "detailed": "A chance of rain and snow. Partly cloudy, with a low around 31. South southeast wind 5 to 10 mph. Chance of precipitation is 30%. New rainfall amounts less than a tenth of an inch possible.",
+     "wind": "5 to 10 mph"
+    },
+    {
+     "name": "Saturday",
+     "temp": 47,
+     "unit": "F",
+     "short": "Chance Light Rain then Rain And Snow Likely",
+     "detailed": "A chance of rain before 1pm, then rain and snow likely. Partly sunny, with a high near 47. Southeast wind 5 to 15 mph, with gusts as high as 30 mph. Chance of precipitation is 60%. New rainfall amounts between a tenth and quarter of an inch possible.",
      "wind": "5 to 15 mph"
+    },
+    {
+     "name": "Saturday Night",
+     "temp": 31,
+     "unit": "F",
+     "short": "Rain And Snow Likely",
+     "detailed": "Rain and snow likely. Mostly cloudy, with a low around 31. Southeast wind 5 to 15 mph, with gusts as high as 30 mph. Chance of precipitation is 70%. New snow accumulation of around one inch possible.",
+     "wind": "5 to 15 mph"
+    },
+    {
+     "name": "Sunday",
+     "temp": 48,
+     "unit": "F",
+     "short": "Chance Rain And Snow then Mostly Sunny",
+     "detailed": "A chance of rain and snow before 10am. Mostly sunny, with a high near 48. Southeast wind around 5 mph. Chance of precipitation is 30%. New snow accumulation of less than half an inch possible.",
+     "wind": "5 mph"
+    },
+    {
+     "name": "Sunday Night",
+     "temp": 29,
+     "unit": "F",
+     "short": "Partly Cloudy",
+     "detailed": "Partly cloudy, with a low around 29. East southeast wind 5 to 10 mph.",
+     "wind": "5 to 10 mph"
     }
    ],
    "alerts": []
@@ -1513,484 +1517,507 @@
    "lon": -112.121,
    "forecast_url": "https://api.weather.gov/gridpoints/FGZ/61,126/forecast",
    "forecast_page": "https://forecast.weather.gov/MapClick.php?lat=35.993&lon=-112.121",
-   "generated": "2026-12-14T17:02:08+00:00",
+   "generated": "2026-12-21T16:58:06+00:00",
    "periods": [
     {
      "name": "Today",
-     "temp": 41,
+     "temp": 48,
      "unit": "F",
-     "short": "Sunny",
-     "detailed": "Sunny. High near 41, with temperatures falling to around 34 in the afternoon. North wind around 6 mph.",
-     "wind": "6 mph"
+     "short": "Mostly Sunny then Rain And Snow Showers Likely",
+     "detailed": "Rain and snow showers likely after 2pm. Mostly sunny. High near 48, with temperatures falling to around 37 in the afternoon. Southwest wind 20 to 25 mph, with gusts as high as 45 mph. Chance of precipitation is 70%. New snow accumulation of less than half an inch possible.",
+     "wind": "20 to 25 mph"
     },
     {
      "name": "Tonight",
-     "temp": 14,
+     "temp": 16,
      "unit": "F",
-     "short": "Mostly Clear",
-     "detailed": "Mostly clear, with a low around 14. North wind around 3 mph.",
-     "wind": "3 mph"
+     "short": "Rain And Snow Showers Likely",
+     "detailed": "Rain and snow showers likely before 2am. Partly cloudy. Low around 16, with temperatures rising to around 19 overnight. West wind 5 to 20 mph, with gusts as high as 33 mph. Chance of precipitation is 70%. New snow accumulation of less than one inch possible.",
+     "wind": "5 to 20 mph"
     },
     {
      "name": "Tuesday",
-     "temp": 46,
+     "temp": 29,
      "unit": "F",
      "short": "Sunny",
-     "detailed": "Sunny. High near 46, with temperatures falling to around 40 in the afternoon. Northwest wind 1 to 6 mph.",
-     "wind": "1 to 6 mph"
+     "detailed": "Sunny. High near 29, with temperatures falling to around 26 in the afternoon. Northwest wind around 8 mph.",
+     "wind": "8 mph"
     },
     {
      "name": "Tuesday Night",
-     "temp": 16,
+     "temp": 6,
      "unit": "F",
-     "short": "Clear",
-     "detailed": "Clear, with a low around 16. West wind around 5 mph.",
-     "wind": "5 mph"
+     "short": "Mostly Clear",
+     "detailed": "Mostly clear, with a low around 6. Wind chill values as low as -3. Northwest wind 2 to 7 mph.",
+     "wind": "2 to 7 mph"
     },
     {
      "name": "Wednesday",
-     "temp": 46,
+     "temp": 28,
      "unit": "F",
      "short": "Sunny",
-     "detailed": "Sunny, with a high near 46. Northeast wind around 6 mph.",
-     "wind": "6 mph"
+     "detailed": "Sunny, with a high near 28. North wind around 8 mph.",
+     "wind": "8 mph"
     },
     {
      "name": "Wednesday Night",
-     "temp": 16,
+     "temp": 7,
      "unit": "F",
-     "short": "Mostly Clear",
-     "detailed": "Mostly clear, with a low around 16. East wind around 2 mph.",
-     "wind": "2 mph"
+     "short": "Clear",
+     "detailed": "Clear, with a low around 7. West wind 3 to 8 mph.",
+     "wind": "3 to 8 mph"
     },
     {
      "name": "Thursday",
-     "temp": 47,
+     "temp": 37,
      "unit": "F",
      "short": "Sunny",
-     "detailed": "Sunny, with a high near 47. South wind around 3 mph.",
-     "wind": "3 mph"
-    },
-    {
-     "name": "Thursday Night",
-     "temp": 19,
-     "unit": "F",
-     "short": "Mostly Clear",
-     "detailed": "Mostly clear, with a low around 19. North wind around 2 mph.",
-     "wind": "2 mph"
-    },
-    {
-     "name": "Friday",
-     "temp": 46,
-     "unit": "F",
-     "short": "Sunny",
-     "detailed": "Sunny, with a high near 46. Northeast wind 1 to 6 mph.",
-     "wind": "1 to 6 mph"
-    },
-    {
-     "name": "Friday Night",
-     "temp": 21,
-     "unit": "F",
-     "short": "Mostly Clear",
-     "detailed": "Mostly clear, with a low around 21. Wind around 0 mph.",
-     "wind": "0 mph"
-    },
-    {
-     "name": "Saturday",
-     "temp": 51,
-     "unit": "F",
-     "short": "Sunny",
-     "detailed": "Sunny, with a high near 51. Northeast wind 0 to 3 mph.",
+     "detailed": "Sunny, with a high near 37. West wind 0 to 3 mph.",
      "wind": "0 to 3 mph"
     },
     {
-     "name": "Saturday Night",
-     "temp": 25,
+     "name": "Thursday Night",
+     "temp": 14,
+     "unit": "F",
+     "short": "Partly Cloudy",
+     "detailed": "Partly cloudy, with a low around 14. Southwest wind around 2 mph.",
+     "wind": "2 mph"
+    },
+    {
+     "name": "Christmas Day",
+     "temp": 44,
+     "unit": "F",
+     "short": "Mostly Sunny",
+     "detailed": "Mostly sunny, with a high near 44. Southwest wind 3 to 8 mph.",
+     "wind": "3 to 8 mph"
+    },
+    {
+     "name": "Friday Night",
+     "temp": 17,
      "unit": "F",
      "short": "Mostly Clear",
-     "detailed": "Mostly clear, with a low around 25. East wind around 1 mph.",
-     "wind": "1 mph"
+     "detailed": "Mostly clear, with a low around 17. Southwest wind around 2 mph.",
+     "wind": "2 mph"
+    },
+    {
+     "name": "Saturday",
+     "temp": 47,
+     "unit": "F",
+     "short": "Sunny",
+     "detailed": "Sunny, with a high near 47. East wind 2 to 8 mph.",
+     "wind": "2 to 8 mph"
+    },
+    {
+     "name": "Saturday Night",
+     "temp": 20,
+     "unit": "F",
+     "short": "Mostly Clear",
+     "detailed": "Mostly clear, with a low around 20. East wind around 5 mph.",
+     "wind": "5 mph"
     },
     {
      "name": "Sunday",
-     "temp": 56,
+     "temp": 49,
      "unit": "F",
      "short": "Sunny",
-     "detailed": "Sunny, with a high near 56. South wind 1 to 9 mph.",
-     "wind": "1 to 9 mph"
+     "detailed": "Sunny, with a high near 49. Southeast wind 3 to 8 mph.",
+     "wind": "3 to 8 mph"
     },
     {
      "name": "Sunday Night",
-     "temp": 27,
+     "temp": 19,
      "unit": "F",
      "short": "Mostly Clear",
-     "detailed": "Mostly clear, with a low around 27. Southwest wind 8 to 12 mph.",
-     "wind": "8 to 12 mph"
+     "detailed": "Mostly clear, with a low around 19. East wind 1 to 5 mph.",
+     "wind": "1 to 5 mph"
     }
    ],
-   "alerts": []
+   "alerts": [
+    {
+     "event": "Wind Advisory",
+     "headline": "Wind Advisory issued December 21 at 6:24AM MST until December 21 at 8:00PM MST by NWS Flagstaff AZ",
+     "ends": "2026-12-21T20:00:00-07:00"
+    }
+   ]
   },
   "grca-desert-view": {
    "lat": 36.039,
    "lon": -111.827,
    "forecast_url": "https://api.weather.gov/gridpoints/FGZ/72,127/forecast",
    "forecast_page": "https://forecast.weather.gov/MapClick.php?lat=36.039&lon=-111.827",
-   "generated": "2026-12-14T17:02:10+00:00",
+   "generated": "2026-12-21T16:58:08+00:00",
    "periods": [
     {
      "name": "Today",
-     "temp": 37,
+     "temp": 44,
      "unit": "F",
-     "short": "Sunny",
-     "detailed": "Sunny. High near 37, with temperatures falling to around 30 in the afternoon. Northeast wind 6 to 9 mph.",
-     "wind": "6 to 9 mph"
+     "short": "Mostly Sunny then Snow Showers Likely",
+     "detailed": "Snow showers likely after 2pm. Mostly sunny. High near 44, with temperatures falling to around 37 in the afternoon. Southwest wind 21 to 25 mph, with gusts as high as 41 mph. Chance of precipitation is 70%. New snow accumulation of less than half an inch possible.",
+     "wind": "21 to 25 mph"
     },
     {
      "name": "Tonight",
-     "temp": 21,
-     "unit": "F",
-     "short": "Mostly Clear",
-     "detailed": "Mostly clear, with a low around 21. East wind around 5 mph.",
-     "wind": "5 mph"
-    },
-    {
-     "name": "Tuesday",
-     "temp": 40,
-     "unit": "F",
-     "short": "Sunny",
-     "detailed": "Sunny. High near 40, with temperatures falling to around 33 in the afternoon. North wind 2 to 7 mph.",
-     "wind": "2 to 7 mph"
-    },
-    {
-     "name": "Tuesday Night",
      "temp": 22,
      "unit": "F",
-     "short": "Clear",
-     "detailed": "Clear, with a low around 22. West wind 5 to 8 mph.",
-     "wind": "5 to 8 mph"
-    },
-    {
-     "name": "Wednesday",
-     "temp": 39,
-     "unit": "F",
-     "short": "Sunny",
-     "detailed": "Sunny, with a high near 39. Northeast wind 5 to 8 mph.",
-     "wind": "5 to 8 mph"
-    },
-    {
-     "name": "Wednesday Night",
-     "temp": 24,
-     "unit": "F",
-     "short": "Mostly Clear",
-     "detailed": "Mostly clear, with a low around 24. East wind around 6 mph.",
-     "wind": "6 mph"
-    },
-    {
-     "name": "Thursday",
-     "temp": 39,
-     "unit": "F",
-     "short": "Sunny",
-     "detailed": "Sunny, with a high near 39. South wind around 5 mph.",
-     "wind": "5 mph"
-    },
-    {
-     "name": "Thursday Night",
-     "temp": 27,
-     "unit": "F",
-     "short": "Mostly Clear",
-     "detailed": "Mostly clear, with a low around 27. Northwest wind around 5 mph.",
-     "wind": "5 mph"
-    },
-    {
-     "name": "Friday",
-     "temp": 40,
-     "unit": "F",
-     "short": "Sunny",
-     "detailed": "Sunny, with a high near 40. North wind around 5 mph.",
-     "wind": "5 mph"
-    },
-    {
-     "name": "Friday Night",
-     "temp": 28,
-     "unit": "F",
-     "short": "Mostly Clear",
-     "detailed": "Mostly clear, with a low around 28. East wind around 3 mph.",
-     "wind": "3 mph"
-    },
-    {
-     "name": "Saturday",
-     "temp": 43,
-     "unit": "F",
-     "short": "Sunny",
-     "detailed": "Sunny, with a high near 43. East wind around 5 mph.",
-     "wind": "5 mph"
-    },
-    {
-     "name": "Saturday Night",
-     "temp": 31,
-     "unit": "F",
-     "short": "Mostly Clear",
-     "detailed": "Mostly clear, with a low around 31. Southeast wind around 5 mph.",
-     "wind": "5 mph"
-    },
-    {
-     "name": "Sunday",
-     "temp": 48,
-     "unit": "F",
-     "short": "Sunny",
-     "detailed": "Sunny, with a high near 48. South wind around 7 mph.",
-     "wind": "7 mph"
-    },
-    {
-     "name": "Sunday Night",
-     "temp": 33,
-     "unit": "F",
-     "short": "Mostly Clear",
-     "detailed": "Mostly clear, with a low around 33. Southwest wind 8 to 26 mph, with gusts as high as 32 mph.",
-     "wind": "8 to 26 mph"
-    }
-   ],
-   "alerts": []
-  },
-  "grca-north-rim": {
-   "lat": 36.336,
-   "lon": -112.117,
-   "forecast_url": "https://api.weather.gov/gridpoints/FGZ/64,141/forecast",
-   "forecast_page": "https://forecast.weather.gov/MapClick.php?lat=36.336&lon=-112.117",
-   "generated": "2026-12-14T17:02:13+00:00",
-   "periods": [
-    {
-     "name": "Today",
-     "temp": 33,
-     "unit": "F",
-     "short": "Sunny",
-     "detailed": "Sunny. High near 33, with temperatures falling to around 23 in the afternoon. North wind 6 to 20 mph, with gusts as high as 30 mph.",
-     "wind": "6 to 20 mph"
-    },
-    {
-     "name": "Tonight",
-     "temp": 15,
-     "unit": "F",
-     "short": "Mostly Clear",
-     "detailed": "Mostly clear, with a low around 15. Northeast wind 2 to 9 mph.",
-     "wind": "2 to 9 mph"
+     "short": "Snow Showers Likely",
+     "detailed": "Snow showers likely before 2am. Partly cloudy. Low around 22, with temperatures rising to around 25 overnight. West wind 12 to 21 mph, with gusts as high as 35 mph. Chance of precipitation is 70%. New snow accumulation of less than one inch possible.",
+     "wind": "12 to 21 mph"
     },
     {
      "name": "Tuesday",
-     "temp": 40,
+     "temp": 26,
      "unit": "F",
-     "short": "Sunny",
-     "detailed": "Sunny. High near 40, with temperatures falling to around 29 in the afternoon. West wind 3 to 9 mph.",
-     "wind": "3 to 9 mph"
+     "short": "Mostly Sunny",
+     "detailed": "Mostly sunny, with a high near 26. Northwest wind 9 to 14 mph, with gusts as high as 24 mph.",
+     "wind": "9 to 14 mph"
     },
     {
      "name": "Tuesday Night",
-     "temp": 17,
+     "temp": 14,
      "unit": "F",
-     "short": "Clear",
-     "detailed": "Clear, with a low around 17. Northwest wind 10 to 16 mph, with gusts as high as 24 mph.",
-     "wind": "10 to 16 mph"
+     "short": "Mostly Clear",
+     "detailed": "Mostly clear, with a low around 14. Northwest wind 8 to 13 mph, with gusts as high as 18 mph.",
+     "wind": "8 to 13 mph"
     },
     {
      "name": "Wednesday",
-     "temp": 40,
+     "temp": 23,
      "unit": "F",
      "short": "Sunny",
-     "detailed": "Sunny, with a high near 40. East wind 5 to 10 mph, with gusts as high as 16 mph.",
-     "wind": "5 to 10 mph"
+     "detailed": "Sunny, with a high near 23. Northwest wind 8 to 12 mph.",
+     "wind": "8 to 12 mph"
     },
     {
      "name": "Wednesday Night",
-     "temp": 18,
+     "temp": 14,
      "unit": "F",
-     "short": "Partly Cloudy",
-     "detailed": "Partly cloudy, with a low around 18. North wind around 3 mph.",
-     "wind": "3 mph"
+     "short": "Clear",
+     "detailed": "Clear, with a low around 14. West wind 7 to 10 mph.",
+     "wind": "7 to 10 mph"
     },
     {
      "name": "Thursday",
-     "temp": 41,
+     "temp": 30,
      "unit": "F",
      "short": "Sunny",
-     "detailed": "Sunny, with a high near 41. West wind 2 to 6 mph.",
-     "wind": "2 to 6 mph"
+     "detailed": "Sunny, with a high near 30. Southwest wind around 6 mph.",
+     "wind": "6 mph"
     },
     {
      "name": "Thursday Night",
      "temp": 20,
      "unit": "F",
-     "short": "Mostly Clear",
-     "detailed": "Mostly clear, with a low around 20. Northwest wind around 7 mph.",
-     "wind": "7 mph"
+     "short": "Partly Cloudy",
+     "detailed": "Partly cloudy, with a low around 20. Southwest wind around 5 mph.",
+     "wind": "5 mph"
     },
     {
-     "name": "Friday",
-     "temp": 40,
+     "name": "Christmas Day",
+     "temp": 37,
      "unit": "F",
-     "short": "Sunny",
-     "detailed": "Sunny, with a high near 40. North wind around 6 mph.",
+     "short": "Mostly Sunny",
+     "detailed": "Mostly sunny, with a high near 37. Southwest wind around 6 mph.",
      "wind": "6 mph"
     },
     {
      "name": "Friday Night",
-     "temp": 22,
+     "temp": 24,
      "unit": "F",
      "short": "Mostly Clear",
-     "detailed": "Mostly clear, with a low around 22. Northwest wind around 5 mph.",
-     "wind": "5 mph"
+     "detailed": "Mostly clear, with a low around 24. Southwest wind 3 to 7 mph.",
+     "wind": "3 to 7 mph"
     },
     {
      "name": "Saturday",
-     "temp": 46,
+     "temp": 39,
      "unit": "F",
      "short": "Sunny",
-     "detailed": "Sunny, with a high near 46. Northwest wind around 5 mph.",
-     "wind": "5 mph"
+     "detailed": "Sunny, with a high near 39. Southeast wind around 6 mph.",
+     "wind": "6 mph"
     },
     {
      "name": "Saturday Night",
      "temp": 25,
      "unit": "F",
      "short": "Mostly Clear",
-     "detailed": "Mostly clear, with a low around 25. Northwest wind 3 to 7 mph.",
-     "wind": "3 to 7 mph"
+     "detailed": "Mostly clear, with a low around 25. Southeast wind around 7 mph.",
+     "wind": "7 mph"
     },
     {
      "name": "Sunday",
-     "temp": 50,
+     "temp": 41,
      "unit": "F",
      "short": "Sunny",
-     "detailed": "Sunny, with a high near 50. West wind 7 to 12 mph, with gusts as high as 18 mph.",
-     "wind": "7 to 12 mph"
+     "detailed": "Sunny, with a high near 41. Southeast wind around 7 mph.",
+     "wind": "7 mph"
     },
     {
      "name": "Sunday Night",
-     "temp": 26,
+     "temp": 25,
      "unit": "F",
      "short": "Mostly Clear",
-     "detailed": "Mostly clear, with a low around 26. Southwest wind 12 to 29 mph, with gusts as high as 44 mph.",
-     "wind": "12 to 29 mph"
+     "detailed": "Mostly clear, with a low around 25. Northeast wind around 6 mph.",
+     "wind": "6 mph"
     }
    ],
-   "alerts": []
+   "alerts": [
+    {
+     "event": "Wind Advisory",
+     "headline": "Wind Advisory issued December 21 at 6:24AM MST until December 21 at 8:00PM MST by NWS Flagstaff AZ",
+     "ends": "2026-12-21T20:00:00-07:00"
+    }
+   ]
+  },
+  "grca-north-rim": {
+   "lat": 36.336,
+   "lon": -112.117,
+   "forecast_url": "https://api.weather.gov/gridpoints/FGZ/64,141/forecast",
+   "forecast_page": "https://forecast.weather.gov/MapClick.php?lat=36.336&lon=-112.117",
+   "generated": "2026-12-21T16:58:11+00:00",
+   "periods": [
+    {
+     "name": "Today",
+     "temp": 39,
+     "unit": "F",
+     "short": "Partly Sunny then Snow Showers And Blowing Snow",
+     "detailed": "Snow showers likely between 2pm and 4pm, then snow showers and blowing snow. Partly sunny. High near 39, with temperatures falling to around 28 in the afternoon. Southwest wind 22 to 25 mph, with gusts as high as 47 mph. Chance of precipitation is 90%. New snow accumulation of 3 to 7 inches possible.",
+     "wind": "22 to 25 mph"
+    },
+    {
+     "name": "Tonight",
+     "temp": 12,
+     "unit": "F",
+     "short": "Snow Showers And Blowing Snow",
+     "detailed": "Snow showers and blowing snow before 2am. Partly cloudy. Low around 12, with temperatures rising to around 15 overnight. Wind chill values as low as -1. West wind 9 to 21 mph, with gusts as high as 36 mph. Chance of precipitation is 90%. New snow accumulation of 3 to 5 inches possible.",
+     "wind": "9 to 21 mph"
+    },
+    {
+     "name": "Tuesday",
+     "temp": 23,
+     "unit": "F",
+     "short": "Sunny",
+     "detailed": "Sunny. High near 23, with temperatures falling to around 15 in the afternoon. Wind chill values as low as -3. Northwest wind around 17 mph, with gusts as high as 28 mph.",
+     "wind": "17 mph"
+    },
+    {
+     "name": "Tuesday Night",
+     "temp": 4,
+     "unit": "F",
+     "short": "Mostly Clear",
+     "detailed": "Mostly clear, with a low around 4. Wind chill values as low as -13. Northwest wind 15 to 18 mph, with gusts as high as 31 mph.",
+     "wind": "15 to 18 mph"
+    },
+    {
+     "name": "Wednesday",
+     "temp": 23,
+     "unit": "F",
+     "short": "Sunny",
+     "detailed": "Sunny, with a high near 23. Northwest wind 13 to 18 mph, with gusts as high as 31 mph.",
+     "wind": "13 to 18 mph"
+    },
+    {
+     "name": "Wednesday Night",
+     "temp": 8,
+     "unit": "F",
+     "short": "Clear",
+     "detailed": "Clear, with a low around 8. Northwest wind 10 to 15 mph, with gusts as high as 21 mph.",
+     "wind": "10 to 15 mph"
+    },
+    {
+     "name": "Thursday",
+     "temp": 32,
+     "unit": "F",
+     "short": "Sunny",
+     "detailed": "Sunny, with a high near 32. West wind 5 to 9 mph.",
+     "wind": "5 to 9 mph"
+    },
+    {
+     "name": "Thursday Night",
+     "temp": 16,
+     "unit": "F",
+     "short": "Partly Cloudy",
+     "detailed": "Partly cloudy, with a low around 16. West wind 5 to 9 mph, with gusts as high as 16 mph.",
+     "wind": "5 to 9 mph"
+    },
+    {
+     "name": "Christmas Day",
+     "temp": 37,
+     "unit": "F",
+     "short": "Mostly Sunny",
+     "detailed": "Mostly sunny, with a high near 37. West wind 6 to 12 mph, with gusts as high as 18 mph.",
+     "wind": "6 to 12 mph"
+    },
+    {
+     "name": "Friday Night",
+     "temp": 17,
+     "unit": "F",
+     "short": "Mostly Clear",
+     "detailed": "Mostly clear, with a low around 17. West wind around 7 mph.",
+     "wind": "7 mph"
+    },
+    {
+     "name": "Saturday",
+     "temp": 41,
+     "unit": "F",
+     "short": "Sunny",
+     "detailed": "Sunny, with a high near 41. South wind 5 to 8 mph.",
+     "wind": "5 to 8 mph"
+    },
+    {
+     "name": "Saturday Night",
+     "temp": 20,
+     "unit": "F",
+     "short": "Mostly Clear",
+     "detailed": "Mostly clear, with a low around 20. Northeast wind 7 to 12 mph, with gusts as high as 21 mph.",
+     "wind": "7 to 12 mph"
+    },
+    {
+     "name": "Sunday",
+     "temp": 43,
+     "unit": "F",
+     "short": "Sunny",
+     "detailed": "Sunny, with a high near 43. West wind 6 to 12 mph, with gusts as high as 21 mph.",
+     "wind": "6 to 12 mph"
+    },
+    {
+     "name": "Sunday Night",
+     "temp": 18,
+     "unit": "F",
+     "short": "Mostly Clear",
+     "detailed": "Mostly clear, with a low around 18. North wind around 7 mph.",
+     "wind": "7 mph"
+    }
+   ],
+   "alerts": [
+    {
+     "event": "Wind Advisory",
+     "headline": "Wind Advisory issued December 21 at 6:24AM MST until December 21 at 8:00PM MST by NWS Flagstaff AZ",
+     "ends": "2026-12-21T20:00:00-07:00"
+    },
+    {
+     "event": "Winter Weather Advisory",
+     "headline": "Winter Weather Advisory issued December 20 at 12:33PM MST until December 22 at 5:00AM MST by NWS Flagstaff AZ",
+     "ends": "2026-12-22T05:00:00-07:00"
+    }
+   ]
   },
   "grsm-gatlinburg": {
    "lat": 35.685,
    "lon": -83.537,
    "forecast_url": "https://api.weather.gov/gridpoints/MRX/86,40/forecast",
    "forecast_page": "https://forecast.weather.gov/MapClick.php?lat=35.685&lon=-83.537",
-   "generated": "2026-12-14T13:51:38+00:00",
+   "generated": "2026-12-21T16:58:14+00:00",
    "periods": [
     {
      "name": "Today",
-     "temp": 66,
+     "temp": 59,
      "unit": "F",
-     "short": "Rain Showers Likely",
-     "detailed": "Rain showers likely before 2pm. Mostly cloudy, with a high near 66. South wind 5 to 10 mph, with gusts as high as 20 mph. Chance of precipitation is 60%. New rainfall amounts between a tenth and quarter of an inch possible.",
-     "wind": "5 to 10 mph"
+     "short": "Sunny",
+     "detailed": "Sunny. High near 59, with temperatures falling to around 55 in the afternoon. West wind 0 to 5 mph.",
+     "wind": "0 to 5 mph"
     },
     {
      "name": "Tonight",
-     "temp": 38,
+     "temp": 40,
      "unit": "F",
-     "short": "Rain Showers Likely then Light Rain",
-     "detailed": "Rain showers likely between 7pm and 1am, then rain between 1am and 4am, then a slight chance of rain showers. Mostly cloudy. Low around 38, with temperatures rising to around 45 overnight. Southwest wind 5 to 10 mph, with gusts as high as 25 mph. Chance of precipitation is 90%. New rainfall amounts less than a tenth of an inch possible.",
-     "wind": "5 to 10 mph"
+     "short": "Mostly Clear",
+     "detailed": "Mostly clear, with a low around 40. South wind 0 to 5 mph.",
+     "wind": "0 to 5 mph"
     },
     {
      "name": "Tuesday",
-     "temp": 45,
+     "temp": 63,
      "unit": "F",
-     "short": "Chance Light Rain",
-     "detailed": "A slight chance of rain before 7am, then a slight chance of rain showers between 7am and 11am, then a chance of rain. Mostly cloudy. High near 45, with temperatures falling to around 39 in the afternoon. West wind 5 to 10 mph. Chance of precipitation is 40%. New rainfall amounts less than a tenth of an inch possible.",
-     "wind": "5 to 10 mph"
+     "short": "Sunny",
+     "detailed": "Sunny. High near 63, with temperatures falling to around 58 in the afternoon. South wind around 5 mph.",
+     "wind": "5 mph"
     },
     {
      "name": "Tuesday Night",
-     "temp": 27,
+     "temp": 50,
      "unit": "F",
-     "short": "Chance Rain And Snow",
-     "detailed": "A chance of rain between 7pm and 8pm, then a chance of rain and snow. Mostly cloudy, with a low around 27. West wind 5 to 10 mph. Chance of precipitation is 50%. New snow accumulation of less than half an inch possible.",
-     "wind": "5 to 10 mph"
+     "short": "Mostly Cloudy then Rain Showers",
+     "detailed": "Rain showers after 1am. Mostly cloudy, with a low around 50. Southeast wind 10 to 15 mph, with gusts as high as 35 mph. Chance of precipitation is 90%.",
+     "wind": "10 to 15 mph"
     },
     {
      "name": "Wednesday",
-     "temp": 41,
+     "temp": 65,
      "unit": "F",
-     "short": "Chance Light Snow then Sunny",
-     "detailed": "A chance of snow before 7am. Sunny, with a high near 41. West wind 0 to 5 mph. Chance of precipitation is 50%. New snow accumulation of less than half an inch possible.",
-     "wind": "0 to 5 mph"
+     "short": "Rain Showers",
+     "detailed": "Rain showers. Mostly cloudy, with a high near 65. Southeast wind 10 to 15 mph, with gusts as high as 35 mph. Chance of precipitation is 100%.",
+     "wind": "10 to 15 mph"
     },
     {
      "name": "Wednesday Night",
-     "temp": 29,
+     "temp": 41,
      "unit": "F",
-     "short": "Clear",
-     "detailed": "Clear, with a low around 29. South wind 0 to 5 mph.",
-     "wind": "0 to 5 mph"
+     "short": "Showers And Thunderstorms",
+     "detailed": "Rain showers before 7pm, then showers and thunderstorms. Mostly cloudy, with a low around 41. South wind 10 to 15 mph, with gusts as high as 25 mph. Chance of precipitation is 100%.",
+     "wind": "10 to 15 mph"
     },
     {
      "name": "Thursday",
-     "temp": 46,
+     "temp": 47,
      "unit": "F",
-     "short": "Mostly Sunny then Chance Rain Showers",
-     "detailed": "A chance of rain showers after 1pm. Mostly sunny, with a high near 46. South wind 5 to 10 mph. Chance of precipitation is 50%.",
-     "wind": "5 to 10 mph"
+     "short": "Chance Rain Showers then Slight Chance Rain And Snow Showers",
+     "detailed": "A chance of rain showers before 7am, then a slight chance of rain and snow showers. Mostly cloudy, with a high near 47. West wind 10 to 15 mph, with gusts as high as 25 mph. Chance of precipitation is 50%.",
+     "wind": "10 to 15 mph"
     },
     {
      "name": "Thursday Night",
-     "temp": 32,
+     "temp": 28,
      "unit": "F",
-     "short": "Chance Rain And Snow Showers",
-     "detailed": "A chance of rain showers before 7pm, then a chance of rain and snow showers. Mostly cloudy, with a low around 32. Chance of precipitation is 50%. Little or no snow accumulation expected.",
-     "wind": "0 to 10 mph"
+     "short": "Slight Chance Rain And Snow Showers then Mostly Cloudy",
+     "detailed": "A slight chance of rain and snow showers before 7pm. Mostly cloudy, with a low around 28. Chance of precipitation is 20%.",
+     "wind": "10 to 15 mph"
     },
     {
-     "name": "Friday",
-     "temp": 44,
+     "name": "Christmas Day",
+     "temp": 40,
      "unit": "F",
-     "short": "Slight Chance Snow Showers then Mostly Sunny",
-     "detailed": "A slight chance of snow showers before 7am. Mostly sunny, with a high near 44. Chance of precipitation is 20%. Little or no snow accumulation expected.",
-     "wind": "0 to 5 mph"
+     "short": "Mostly Sunny",
+     "detailed": "Mostly sunny, with a high near 40.",
+     "wind": "10 to 15 mph"
     },
     {
      "name": "Friday Night",
-     "temp": 29,
+     "temp": 30,
      "unit": "F",
      "short": "Mostly Clear",
-     "detailed": "Mostly clear, with a low around 29.",
-     "wind": "0 mph"
+     "detailed": "Mostly clear, with a low around 30.",
+     "wind": "5 to 10 mph"
     },
     {
      "name": "Saturday",
-     "temp": 46,
+     "temp": 50,
      "unit": "F",
-     "short": "Slight Chance Snow Showers",
-     "detailed": "A slight chance of snow showers between 7am and 1pm. Mostly sunny, with a high near 46. Chance of precipitation is 20%. Little or no snow accumulation expected.",
-     "wind": "0 mph"
+     "short": "Sunny",
+     "detailed": "Sunny, with a high near 50.",
+     "wind": "0 to 5 mph"
     },
     {
      "name": "Saturday Night",
-     "temp": 32,
+     "temp": 34,
      "unit": "F",
-     "short": "Partly Cloudy",
-     "detailed": "Partly cloudy, with a low around 32.",
+     "short": "Slight Chance Snow Showers",
+     "detailed": "A slight chance of snow showers after 7pm. Mostly cloudy, with a low around 34. Chance of precipitation is 20%.",
      "wind": "0 mph"
     },
     {
      "name": "Sunday",
-     "temp": 51,
+     "temp": 47,
      "unit": "F",
-     "short": "Mostly Sunny",
-     "detailed": "Mostly sunny, with a high near 51.",
+     "short": "Slight Chance Snow Showers",
+     "detailed": "A slight chance of snow showers before 10am, then a slight chance of rain and snow showers. Partly sunny, with a high near 47. Chance of precipitation is 20%.",
      "wind": "0 to 5 mph"
     },
     {
      "name": "Sunday Night",
-     "temp": 35,
+     "temp": 30,
      "unit": "F",
-     "short": "Partly Cloudy",
-     "detailed": "Partly cloudy, with a low around 35.",
+     "short": "Slight Chance Snow Showers",
+     "detailed": "A slight chance of snow showers before 1am. Partly cloudy, with a low around 30.",
      "wind": "0 to 5 mph"
     }
    ],
@@ -2001,79 +2028,79 @@
    "lon": -83.711,
    "forecast_url": "https://api.weather.gov/gridpoints/MRX/79,38/forecast",
    "forecast_page": "https://forecast.weather.gov/MapClick.php?lat=35.659&lon=-83.711",
-   "generated": "2026-12-14T17:02:16+00:00",
+   "generated": "2026-12-21T16:58:16+00:00",
    "periods": [
     {
-     "name": "This Afternoon",
-     "temp": 66,
+     "name": "Today",
+     "temp": 57,
      "unit": "F",
-     "short": "Slight Chance Rain Showers",
-     "detailed": "A slight chance of rain showers before 2pm. Mostly cloudy. High near 66, with temperatures falling to around 62 in the afternoon. Southwest wind around 10 mph, with gusts as high as 20 mph. Chance of precipitation is 20%. New rainfall amounts between a tenth and quarter of an inch possible.",
-     "wind": "10 mph"
+     "short": "Sunny",
+     "detailed": "Sunny. High near 57, with temperatures falling to around 52 in the afternoon. West wind 0 to 5 mph.",
+     "wind": "0 to 5 mph"
     },
     {
      "name": "Tonight",
-     "temp": 36,
+     "temp": 35,
      "unit": "F",
-     "short": "Showers And Thunderstorms",
-     "detailed": "A slight chance of rain showers between 7pm and 9pm, then showers and thunderstorms between 9pm and 1am, then rain between 1am and 5am, then a slight chance of rain showers. Mostly cloudy. Low around 36, with temperatures rising to around 41 overnight. Southwest wind 5 to 15 mph, with gusts as high as 25 mph. Chance of precipitation is 90%. New rainfall amounts less than a tenth of an inch possible.",
-     "wind": "5 to 15 mph"
+     "short": "Clear",
+     "detailed": "Clear, with a low around 35. Southeast wind around 0 mph.",
+     "wind": "0 mph"
     },
     {
      "name": "Tuesday",
-     "temp": 43,
+     "temp": 63,
      "unit": "F",
-     "short": "Chance Light Rain then Slight Chance Rain And Snow",
-     "detailed": "A slight chance of rain showers between 7am and 8am, then a chance of rain between 10am and 5pm, then a slight chance of rain and snow. Cloudy. High near 43, with temperatures falling to around 35 in the afternoon. West wind 5 to 10 mph. Chance of precipitation is 40%. New rainfall amounts less than a tenth of an inch possible.",
-     "wind": "5 to 10 mph"
+     "short": "Sunny",
+     "detailed": "Sunny. High near 63, with temperatures falling to around 55 in the afternoon. South wind around 5 mph.",
+     "wind": "5 mph"
     },
     {
      "name": "Tuesday Night",
-     "temp": 25,
+     "temp": 48,
      "unit": "F",
-     "short": "Chance Rain And Snow",
-     "detailed": "A chance of rain and snow. Mostly cloudy, with a low around 25. West wind 5 to 10 mph. Chance of precipitation is 50%. New snow accumulation of less than half an inch possible.",
-     "wind": "5 to 10 mph"
+     "short": "Mostly Cloudy then Rain Showers",
+     "detailed": "Rain showers after 1am. Mostly cloudy, with a low around 48. Southeast wind 10 to 20 mph, with gusts as high as 35 mph. Chance of precipitation is 90%.",
+     "wind": "10 to 20 mph"
     },
     {
      "name": "Wednesday",
-     "temp": 40,
+     "temp": 64,
      "unit": "F",
-     "short": "Chance Light Snow then Sunny",
-     "detailed": "A chance of snow before 7am. Sunny, with a high near 40. West wind 0 to 5 mph. Chance of precipitation is 50%. New snow accumulation of less than half an inch possible.",
-     "wind": "0 to 5 mph"
+     "short": "Showers And Thunderstorms",
+     "detailed": "Rain showers before 10am, then showers and thunderstorms. Cloudy, with a high near 64. Southeast wind 15 to 20 mph, with gusts as high as 35 mph. Chance of precipitation is 100%.",
+     "wind": "15 to 20 mph"
     },
     {
      "name": "Wednesday Night",
-     "temp": 25,
+     "temp": 38,
      "unit": "F",
-     "short": "Mostly Clear",
-     "detailed": "Mostly clear, with a low around 25. South wind 0 to 5 mph.",
-     "wind": "0 to 5 mph"
+     "short": "Showers And Thunderstorms",
+     "detailed": "Showers and thunderstorms. Mostly cloudy, with a low around 38. South wind 10 to 15 mph, with gusts as high as 25 mph. Chance of precipitation is 100%.",
+     "wind": "10 to 15 mph"
     },
     {
      "name": "Thursday",
-     "temp": 45,
+     "temp": 44,
      "unit": "F",
-     "short": "Mostly Sunny then Chance Rain And Snow Showers",
-     "detailed": "A chance of rain and snow showers after 1pm. Mostly sunny, with a high near 45. South wind 5 to 10 mph, with gusts as high as 20 mph. Chance of precipitation is 50%.",
-     "wind": "5 to 10 mph"
+     "short": "Chance Rain Showers then Slight Chance Rain And Snow Showers",
+     "detailed": "A chance of rain showers before 7am, then a slight chance of rain and snow showers. Mostly cloudy, with a high near 44. West wind 10 to 15 mph, with gusts as high as 25 mph. Chance of precipitation is 50%.",
+     "wind": "10 to 15 mph"
     },
     {
      "name": "Thursday Night",
-     "temp": 28,
+     "temp": 25,
      "unit": "F",
-     "short": "Chance Rain And Snow Showers",
-     "detailed": "A chance of rain and snow showers. Mostly cloudy, with a low around 28. Chance of precipitation is 50%. New snow accumulation of less than half an inch possible.",
-     "wind": "0 to 10 mph"
+     "short": "Slight Chance Rain And Snow Showers then Mostly Cloudy",
+     "detailed": "A slight chance of rain and snow showers before 7pm. Mostly cloudy, with a low around 25. Chance of precipitation is 20%.",
+     "wind": "10 mph"
     },
     {
-     "name": "Friday",
-     "temp": 44,
+     "name": "Christmas Day",
+     "temp": 38,
      "unit": "F",
-     "short": "Slight Chance Snow Showers then Mostly Sunny",
-     "detailed": "A slight chance of snow showers before 7am. Mostly sunny, with a high near 44. Chance of precipitation is 20%. Little or no snow accumulation expected.",
-     "wind": "0 to 5 mph"
+     "short": "Mostly Sunny",
+     "detailed": "Mostly sunny, with a high near 38.",
+     "wind": "10 to 15 mph"
     },
     {
      "name": "Friday Night",
@@ -2081,38 +2108,38 @@
      "unit": "F",
      "short": "Mostly Clear",
      "detailed": "Mostly clear, with a low around 26.",
-     "wind": "0 mph"
+     "wind": "0 to 10 mph"
     },
     {
      "name": "Saturday",
-     "temp": 46,
+     "temp": 48,
      "unit": "F",
-     "short": "Slight Chance Snow Showers",
-     "detailed": "A slight chance of snow showers between 7am and 1pm. Mostly sunny, with a high near 46. Chance of precipitation is 20%. Little or no snow accumulation expected.",
-     "wind": "0 mph"
+     "short": "Sunny",
+     "detailed": "Sunny, with a high near 48.",
+     "wind": "0 to 5 mph"
     },
     {
      "name": "Saturday Night",
-     "temp": 28,
+     "temp": 30,
      "unit": "F",
-     "short": "Partly Cloudy",
-     "detailed": "Partly cloudy, with a low around 28.",
+     "short": "Slight Chance Rain And Snow Showers",
+     "detailed": "A slight chance of rain showers between 7pm and 10pm, then a slight chance of rain and snow showers. Mostly cloudy, with a low around 30. Chance of precipitation is 20%.",
      "wind": "0 mph"
     },
     {
      "name": "Sunday",
-     "temp": 51,
+     "temp": 45,
      "unit": "F",
-     "short": "Mostly Sunny",
-     "detailed": "Mostly sunny, with a high near 51.",
+     "short": "Slight Chance Snow Showers",
+     "detailed": "A slight chance of snow showers before 10am, then a slight chance of rain and snow showers. Partly sunny, with a high near 45. Chance of precipitation is 20%.",
      "wind": "0 to 5 mph"
     },
     {
      "name": "Sunday Night",
-     "temp": 32,
+     "temp": 27,
      "unit": "F",
-     "short": "Partly Cloudy",
-     "detailed": "Partly cloudy, with a low around 32.",
+     "short": "Slight Chance Rain And Snow Showers",
+     "detailed": "A slight chance of rain and snow showers before 1am. Partly cloudy, with a low around 27.",
      "wind": "0 to 5 mph"
     }
    ],
@@ -2123,79 +2150,79 @@
    "lon": -83.306,
    "forecast_url": "https://api.weather.gov/gridpoints/GSP/29,69/forecast",
    "forecast_page": "https://forecast.weather.gov/MapClick.php?lat=35.513&lon=-83.306",
-   "generated": "2026-12-14T17:02:18+00:00",
+   "generated": "2026-12-21T16:58:18+00:00",
    "periods": [
     {
-     "name": "This Afternoon",
-     "temp": 65,
+     "name": "Today",
+     "temp": 61,
      "unit": "F",
-     "short": "Chance Light Rain",
-     "detailed": "A chance of rain and patchy fog. Mostly cloudy, with a high near 65. East southeast wind around 5 mph. Chance of precipitation is 30%. New rainfall amounts between a quarter and half of an inch possible.",
-     "wind": "5 mph"
+     "short": "Sunny",
+     "detailed": "Sunny. High near 61, with temperatures falling to around 55 in the afternoon. West wind around 2 mph.",
+     "wind": "2 mph"
     },
     {
      "name": "Tonight",
-     "temp": 41,
-     "unit": "F",
-     "short": "Light Rain Likely",
-     "detailed": "A chance of rain between 7pm and 9pm, then rain likely and patchy fog. Cloudy, with a low around 41. South wind around 5 mph, with gusts as high as 18 mph. Chance of precipitation is 70%. New rainfall amounts less than a tenth of an inch possible.",
-     "wind": "5 mph"
-    },
-    {
-     "name": "Tuesday",
-     "temp": 51,
-     "unit": "F",
-     "short": "Partly Sunny then Slight Chance Light Snow",
-     "detailed": "A slight chance of rain between 3pm and 4pm, then a slight chance of snow. Partly sunny. High near 51, with temperatures falling to around 39 in the afternoon. West wind around 5 mph. Chance of precipitation is 20%. New rainfall amounts less than a tenth of an inch possible.",
-     "wind": "5 mph"
-    },
-    {
-     "name": "Tuesday Night",
-     "temp": 23,
-     "unit": "F",
-     "short": "Chance Light Snow",
-     "detailed": "A chance of snow after 9pm. Mostly cloudy, with a low around 23. Northwest wind around 5 mph. Chance of precipitation is 30%.",
-     "wind": "5 mph"
-    },
-    {
-     "name": "Wednesday",
-     "temp": 43,
-     "unit": "F",
-     "short": "Slight Chance Light Snow then Sunny",
-     "detailed": "A slight chance of snow before 7am. Sunny, with a high near 43. Northwest wind around 3 mph. Chance of precipitation is 20%.",
-     "wind": "3 mph"
-    },
-    {
-     "name": "Wednesday Night",
-     "temp": 26,
+     "temp": 38,
      "unit": "F",
      "short": "Clear",
-     "detailed": "Clear, with a low around 26.",
+     "detailed": "Clear, with a low around 38. East northeast wind around 1 mph.",
      "wind": "1 mph"
     },
     {
-     "name": "Thursday",
+     "name": "Tuesday",
+     "temp": 62,
+     "unit": "F",
+     "short": "Sunny",
+     "detailed": "Sunny. High near 62, with temperatures falling to around 56 in the afternoon. South southeast wind 1 to 5 mph.",
+     "wind": "1 to 5 mph"
+    },
+    {
+     "name": "Tuesday Night",
      "temp": 46,
      "unit": "F",
-     "short": "Mostly Sunny then Chance Rain And Snow",
-     "detailed": "A chance of rain between 1pm and 5pm, then a chance of rain and snow. Mostly sunny, with a high near 46. Chance of precipitation is 50%.",
+     "short": "Light Rain",
+     "detailed": "Rain after 9pm. Mostly cloudy, with a low around 46. South southeast wind 3 to 8 mph, with gusts as high as 24 mph. Chance of precipitation is 90%. New rainfall amounts between a quarter and half of an inch possible.",
+     "wind": "3 to 8 mph"
+    },
+    {
+     "name": "Wednesday",
+     "temp": 63,
+     "unit": "F",
+     "short": "Rain",
+     "detailed": "Rain before 1pm, then rain and a slight chance of thunderstorms. Cloudy, with a high near 63. South southeast wind 5 to 8 mph, with gusts as high as 25 mph. Chance of precipitation is 100%.",
+     "wind": "5 to 8 mph"
+    },
+    {
+     "name": "Wednesday Night",
+     "temp": 42,
+     "unit": "F",
+     "short": "Rain",
+     "detailed": "Rain and a slight chance of thunderstorms. Cloudy, with a low around 42. Chance of precipitation is 100%.",
+     "wind": "5 mph"
+    },
+    {
+     "name": "Thursday",
+     "temp": 49,
+     "unit": "F",
+     "short": "Chance Light Rain then Slight Chance Light Snow",
+     "detailed": "A chance of rain before 5pm, then a slight chance of snow. Partly sunny, with a high near 49. Chance of precipitation is 40%.",
      "wind": "5 mph"
     },
     {
      "name": "Thursday Night",
-     "temp": 27,
+     "temp": 22,
      "unit": "F",
-     "short": "Chance Rain And Snow",
-     "detailed": "A chance of rain and snow before 1am. Mostly cloudy, with a low around 27. Chance of precipitation is 50%.",
-     "wind": "2 mph"
+     "short": "Slight Chance Light Snow then Mostly Cloudy",
+     "detailed": "A slight chance of snow before 7pm. Mostly cloudy, with a low around 22.",
+     "wind": "5 mph"
     },
     {
-     "name": "Friday",
-     "temp": 47,
+     "name": "Christmas Day",
+     "temp": 39,
      "unit": "F",
      "short": "Mostly Sunny",
-     "detailed": "Mostly sunny, with a high near 47.",
-     "wind": "2 mph"
+     "detailed": "Mostly sunny, with a high near 39.",
+     "wind": "7 mph"
     },
     {
      "name": "Friday Night",
@@ -2203,39 +2230,39 @@
      "unit": "F",
      "short": "Mostly Clear",
      "detailed": "Mostly clear, with a low around 25.",
-     "wind": "1 mph"
+     "wind": "0 to 3 mph"
     },
     {
      "name": "Saturday",
-     "temp": 48,
+     "temp": 51,
      "unit": "F",
-     "short": "Slight Chance Light Snow",
-     "detailed": "A slight chance of snow between 7am and 1pm. Sunny, with a high near 48.",
-     "wind": "1 mph"
+     "short": "Sunny",
+     "detailed": "Sunny, with a high near 51.",
+     "wind": "2 mph"
     },
     {
      "name": "Saturday Night",
-     "temp": 27,
+     "temp": 30,
      "unit": "F",
-     "short": "Partly Cloudy",
-     "detailed": "Partly cloudy, with a low around 27.",
+     "short": "Partly Cloudy then Slight Chance Light Snow",
+     "detailed": "A slight chance of snow after 1am. Partly cloudy, with a low around 30.",
      "wind": "0 mph"
     },
     {
      "name": "Sunday",
-     "temp": 53,
+     "temp": 47,
      "unit": "F",
-     "short": "Mostly Sunny",
-     "detailed": "Mostly sunny, with a high near 53.",
-     "wind": "1 mph"
+     "short": "Slight Chance Light Snow",
+     "detailed": "A slight chance of snow. Partly sunny, with a high near 47.",
+     "wind": "0 to 3 mph"
     },
     {
      "name": "Sunday Night",
-     "temp": 32,
+     "temp": 26,
      "unit": "F",
-     "short": "Partly Cloudy",
-     "detailed": "Partly cloudy, with a low around 32.",
-     "wind": "1 mph"
+     "short": "Slight Chance Light Snow",
+     "detailed": "A slight chance of snow before 1am. Partly cloudy, with a low around 26.",
+     "wind": "2 mph"
     }
    ],
    "alerts": []
@@ -2245,119 +2272,119 @@
    "lon": -83.425,
    "forecast_url": "https://api.weather.gov/gridpoints/GSP/24,73/forecast",
    "forecast_page": "https://forecast.weather.gov/MapClick.php?lat=35.611&lon=-83.425",
-   "generated": "2026-12-14T17:02:19+00:00",
+   "generated": "2026-12-21T16:58:19+00:00",
    "periods": [
     {
-     "name": "This Afternoon",
-     "temp": 54,
+     "name": "Today",
+     "temp": 48,
      "unit": "F",
-     "short": "Chance Light Rain",
-     "detailed": "A chance of rain and patchy fog before 3pm, then patchy fog and a slight chance of rain. Cloudy, with a high near 54. South wind 10 to 15 mph, with gusts as high as 30 mph. Chance of precipitation is 40%. New rainfall amounts between a quarter and half of an inch possible.",
-     "wind": "10 to 15 mph"
+     "short": "Sunny",
+     "detailed": "Sunny. High near 48, with temperatures falling to around 42 in the afternoon. West wind 0 to 5 mph.",
+     "wind": "0 to 5 mph"
     },
     {
      "name": "Tonight",
-     "temp": 29,
+     "temp": 34,
      "unit": "F",
-     "short": "Light Rain",
-     "detailed": "Patchy fog before 7pm, then a chance of rain and patchy fog between 7pm and 10pm, then patchy fog and a slight chance of rain between 10pm and 11pm, then rain and patchy fog. Cloudy. Low around 29, with temperatures rising to around 39 overnight. Southwest wind 10 to 20 mph, with gusts as high as 35 mph. Chance of precipitation is 80%. New rainfall amounts less than a tenth of an inch possible.",
-     "wind": "10 to 20 mph"
+     "short": "Mostly Clear",
+     "detailed": "Mostly clear, with a low around 34. South wind 0 to 10 mph.",
+     "wind": "0 to 10 mph"
     },
     {
      "name": "Tuesday",
-     "temp": 36,
+     "temp": 51,
      "unit": "F",
-     "short": "Patchy Fog then Chance Light Snow",
-     "detailed": "Patchy fog before 2pm, then a chance of snow. Partly sunny. High near 36, with temperatures falling to around 23 in the afternoon. West wind 10 to 15 mph, with gusts as high as 25 mph. Chance of precipitation is 40%. New rainfall amounts less than a tenth of an inch possible.",
+     "short": "Sunny",
+     "detailed": "Sunny. High near 51, with temperatures falling to around 44 in the afternoon. South wind 10 to 15 mph, with gusts as high as 30 mph.",
      "wind": "10 to 15 mph"
     },
     {
      "name": "Tuesday Night",
-     "temp": 17,
+     "temp": 41,
      "unit": "F",
-     "short": "Chance Light Snow",
-     "detailed": "A chance of snow after 7pm. Mostly cloudy, with a low around 17. Northwest wind around 15 mph, with gusts as high as 30 mph. Chance of precipitation is 50%. New snow accumulation of less than half an inch possible.",
-     "wind": "15 mph"
+     "short": "Light Rain",
+     "detailed": "Rain after 10pm. Mostly cloudy, with a low around 41. Southeast wind 20 to 25 mph, with gusts as high as 50 mph. Chance of precipitation is 90%.",
+     "wind": "20 to 25 mph"
     },
     {
      "name": "Wednesday",
-     "temp": 29,
+     "temp": 53,
      "unit": "F",
-     "short": "Chance Light Snow then Sunny",
-     "detailed": "A chance of snow before 7am. Sunny, with a high near 29. Northwest wind 0 to 15 mph, with gusts as high as 30 mph. Chance of precipitation is 40%. New snow accumulation of less than half an inch possible.",
-     "wind": "0 to 15 mph"
+     "short": "Rain",
+     "detailed": "Rain before 4pm, then rain and a slight chance of thunderstorms. Cloudy, with a high near 53. Southeast wind 15 to 30 mph, with gusts as high as 50 mph. Chance of precipitation is 100%.",
+     "wind": "15 to 30 mph"
     },
     {
      "name": "Wednesday Night",
-     "temp": 22,
+     "temp": 30,
      "unit": "F",
-     "short": "Mostly Clear",
-     "detailed": "Mostly clear, with a low around 22. Southeast wind 0 to 10 mph.",
-     "wind": "0 to 10 mph"
+     "short": "Rain",
+     "detailed": "Rain and a slight chance of thunderstorms. Cloudy, with a low around 30. South wind 15 to 20 mph, with gusts as high as 40 mph. Chance of precipitation is 100%.",
+     "wind": "15 to 20 mph"
     },
     {
      "name": "Thursday",
-     "temp": 34,
+     "temp": 36,
      "unit": "F",
-     "short": "Mostly Sunny then Chance Light Snow",
-     "detailed": "A chance of snow after 1pm. Mostly sunny, with a high near 34. South wind 10 to 15 mph, with gusts as high as 30 mph. Chance of precipitation is 50%. New snow accumulation of less than one inch possible.",
+     "short": "Chance Light Rain then Slight Chance Light Snow",
+     "detailed": "A chance of rain before 7am, then a slight chance of snow. Partly sunny, with a high near 36. West wind 10 to 15 mph, with gusts as high as 30 mph. Chance of precipitation is 30%.",
      "wind": "10 to 15 mph"
     },
     {
      "name": "Thursday Night",
-     "temp": 24,
+     "temp": 17,
      "unit": "F",
-     "short": "Chance Light Snow",
-     "detailed": "A chance of snow. Mostly cloudy, with a low around 24. Chance of precipitation is 50%. New snow accumulation of less than one inch possible.",
-     "wind": "5 to 10 mph"
+     "short": "Slight Chance Light Snow then Mostly Cloudy",
+     "detailed": "A slight chance of snow before 7pm. Mostly cloudy, with a low around 17. Chance of precipitation is 20%.",
+     "wind": "10 to 20 mph"
     },
     {
-     "name": "Friday",
-     "temp": 33,
+     "name": "Christmas Day",
+     "temp": 26,
      "unit": "F",
-     "short": "Slight Chance Light Snow then Mostly Sunny",
-     "detailed": "A slight chance of snow before 7am. Mostly sunny, with a high near 33. Chance of precipitation is 20%.",
-     "wind": "5 mph"
+     "short": "Mostly Sunny",
+     "detailed": "Mostly sunny, with a high near 26.",
+     "wind": "15 to 20 mph"
     },
     {
      "name": "Friday Night",
-     "temp": 22,
+     "temp": 21,
      "unit": "F",
      "short": "Mostly Clear",
-     "detailed": "Mostly clear, with a low around 22.",
-     "wind": "5 mph"
+     "detailed": "Mostly clear, with a low around 21.",
+     "wind": "5 to 15 mph"
     },
     {
      "name": "Saturday",
-     "temp": 35,
+     "temp": 39,
      "unit": "F",
-     "short": "Slight Chance Light Snow",
-     "detailed": "A slight chance of snow between 7am and 1pm. Mostly sunny, with a high near 35. Chance of precipitation is 20%.",
-     "wind": "0 to 5 mph"
+     "short": "Sunny",
+     "detailed": "Sunny, with a high near 39.",
+     "wind": "5 mph"
     },
     {
      "name": "Saturday Night",
-     "temp": 25,
+     "temp": 26,
      "unit": "F",
-     "short": "Partly Cloudy",
-     "detailed": "Partly cloudy, with a low around 25.",
-     "wind": "0 to 5 mph"
+     "short": "Mostly Cloudy then Slight Chance Light Snow",
+     "detailed": "A slight chance of snow after 1am. Mostly cloudy, with a low around 26. Chance of precipitation is 20%.",
+     "wind": "5 mph"
     },
     {
      "name": "Sunday",
-     "temp": 40,
+     "temp": 34,
      "unit": "F",
-     "short": "Mostly Sunny",
-     "detailed": "Mostly sunny, with a high near 40.",
-     "wind": "5 mph"
+     "short": "Slight Chance Light Snow",
+     "detailed": "A slight chance of snow. Partly sunny, with a high near 34. Chance of precipitation is 20%.",
+     "wind": "5 to 10 mph"
     },
     {
      "name": "Sunday Night",
-     "temp": 30,
+     "temp": 22,
      "unit": "F",
-     "short": "Partly Cloudy",
-     "detailed": "Partly cloudy, with a low around 30.",
-     "wind": "5 mph"
+     "short": "Slight Chance Light Snow",
+     "detailed": "A slight chance of snow before 1am. Partly cloudy, with a low around 22.",
+     "wind": "5 to 10 mph"
     }
    ],
    "alerts": []
@@ -2367,119 +2394,119 @@
    "lon": -112.987,
    "forecast_url": "https://api.weather.gov/gridpoints/SLC/42,21/forecast",
    "forecast_page": "https://forecast.weather.gov/MapClick.php?lat=37.2&lon=-112.987",
-   "generated": "2026-12-14T17:02:21+00:00",
+   "generated": "2026-12-21T16:58:21+00:00",
    "periods": [
     {
      "name": "Today",
-     "temp": 54,
+     "temp": 56,
      "unit": "F",
-     "short": "Mostly Sunny",
-     "detailed": "Mostly sunny. High near 54, with temperatures falling to around 46 in the afternoon. North northeast wind around 6 mph.",
-     "wind": "6 mph"
+     "short": "Light Snow Likely",
+     "detailed": "Snow likely after 11am. Mostly cloudy. High near 56, with temperatures falling to around 32 in the afternoon. West southwest wind 6 to 15 mph. Chance of precipitation is 60%. Little or no snow accumulation expected.",
+     "wind": "6 to 15 mph"
     },
     {
      "name": "Tonight",
-     "temp": 31,
+     "temp": 21,
      "unit": "F",
-     "short": "Mostly Clear",
-     "detailed": "Mostly clear. Low around 31, with temperatures rising to around 35 overnight. East northeast wind around 6 mph.",
-     "wind": "6 mph"
+     "short": "Light Snow Likely then Partly Cloudy",
+     "detailed": "Snow likely before 8pm. Partly cloudy. Low around 21, with temperatures rising to around 28 overnight. Northwest wind around 9 mph. Chance of precipitation is 60%. Little or no snow accumulation expected.",
+     "wind": "9 mph"
     },
     {
      "name": "Tuesday",
-     "temp": 58,
+     "temp": 43,
      "unit": "F",
      "short": "Sunny",
-     "detailed": "Sunny. High near 58, with temperatures falling to around 48 in the afternoon. West wind around 5 mph.",
-     "wind": "5 mph"
+     "detailed": "Sunny. High near 43, with temperatures falling to around 36 in the afternoon. Northwest wind 7 to 10 mph.",
+     "wind": "7 to 10 mph"
     },
     {
      "name": "Tuesday Night",
-     "temp": 30,
+     "temp": 19,
      "unit": "F",
-     "short": "Clear",
-     "detailed": "Clear, with a low around 30. North northwest wind 2 to 7 mph.",
-     "wind": "2 to 7 mph"
+     "short": "Mostly Clear",
+     "detailed": "Mostly clear, with a low around 19. North northwest wind 3 to 7 mph.",
+     "wind": "3 to 7 mph"
     },
     {
      "name": "Wednesday",
-     "temp": 59,
+     "temp": 41,
      "unit": "F",
      "short": "Sunny",
-     "detailed": "Sunny, with a high near 59. East northeast wind 0 to 7 mph.",
-     "wind": "0 to 7 mph"
+     "detailed": "Sunny, with a high near 41. Northwest wind around 7 mph.",
+     "wind": "7 mph"
     },
     {
      "name": "Wednesday Night",
-     "temp": 32,
+     "temp": 19,
      "unit": "F",
-     "short": "Partly Cloudy",
-     "detailed": "Partly cloudy, with a low around 32.",
-     "wind": "0 to 9 mph"
+     "short": "Mostly Clear",
+     "detailed": "Mostly clear, with a low around 19.",
+     "wind": "2 to 7 mph"
     },
     {
      "name": "Thursday",
-     "temp": 60,
+     "temp": 49,
      "unit": "F",
      "short": "Sunny",
-     "detailed": "Sunny, with a high near 60.",
-     "wind": "1 to 9 mph"
+     "detailed": "Sunny, with a high near 49.",
+     "wind": "0 to 3 mph"
     },
     {
      "name": "Thursday Night",
-     "temp": 32,
+     "temp": 25,
      "unit": "F",
-     "short": "Mostly Clear",
-     "detailed": "Mostly clear, with a low around 32.",
-     "wind": "1 to 9 mph"
-    },
-    {
-     "name": "Friday",
-     "temp": 61,
-     "unit": "F",
-     "short": "Sunny",
-     "detailed": "Sunny, with a high near 61.",
-     "wind": "0 to 9 mph"
-    },
-    {
-     "name": "Friday Night",
-     "temp": 36,
-     "unit": "F",
-     "short": "Mostly Clear",
-     "detailed": "Mostly clear, with a low around 36.",
+     "short": "Partly Cloudy",
+     "detailed": "Partly cloudy, with a low around 25.",
      "wind": "0 to 6 mph"
     },
     {
+     "name": "Christmas Day",
+     "temp": 54,
+     "unit": "F",
+     "short": "Mostly Sunny",
+     "detailed": "Mostly sunny, with a high near 54.",
+     "wind": "1 to 6 mph"
+    },
+    {
+     "name": "Friday Night",
+     "temp": 26,
+     "unit": "F",
+     "short": "Mostly Clear",
+     "detailed": "Mostly clear, with a low around 26.",
+     "wind": "1 to 9 mph"
+    },
+    {
      "name": "Saturday",
-     "temp": 64,
+     "temp": 58,
      "unit": "F",
      "short": "Sunny",
-     "detailed": "Sunny, with a high near 64.",
-     "wind": "0 to 5 mph"
+     "detailed": "Sunny, with a high near 58.",
+     "wind": "6 to 10 mph"
     },
     {
      "name": "Saturday Night",
-     "temp": 37,
+     "temp": 31,
      "unit": "F",
      "short": "Mostly Clear",
-     "detailed": "Mostly clear, with a low around 37.",
-     "wind": "0 to 7 mph"
+     "detailed": "Mostly clear, with a low around 31.",
+     "wind": "6 to 17 mph"
     },
     {
      "name": "Sunday",
-     "temp": 65,
+     "temp": 59,
      "unit": "F",
-     "short": "Mostly Sunny",
-     "detailed": "Mostly sunny, with a high near 65.",
-     "wind": "1 to 7 mph"
+     "short": "Sunny",
+     "detailed": "Sunny, with a high near 59.",
+     "wind": "2 to 15 mph"
     },
     {
      "name": "Sunday Night",
-     "temp": 38,
+     "temp": 30,
      "unit": "F",
-     "short": "Partly Cloudy",
-     "detailed": "Partly cloudy, with a low around 38.",
-     "wind": "1 to 9 mph"
+     "short": "Mostly Clear",
+     "detailed": "Mostly clear, with a low around 30.",
+     "wind": "2 to 15 mph"
     }
    ],
    "alerts": []
@@ -2489,119 +2516,119 @@
    "lon": -112.876,
    "forecast_url": "https://api.weather.gov/gridpoints/SLC/46,22/forecast",
    "forecast_page": "https://forecast.weather.gov/MapClick.php?lat=37.234&lon=-112.876",
-   "generated": "2026-12-14T17:02:22+00:00",
+   "generated": "2026-12-21T16:58:23+00:00",
    "periods": [
     {
      "name": "Today",
-     "temp": 42,
+     "temp": 43,
      "unit": "F",
-     "short": "Mostly Sunny",
-     "detailed": "Mostly sunny. High near 42, with temperatures falling to around 38 in the afternoon. North wind around 6 mph.",
-     "wind": "6 mph"
+     "short": "Light Snow Likely",
+     "detailed": "Snow likely after 11am. Mostly cloudy. High near 43, with temperatures falling to around 33 in the afternoon. West southwest wind 6 to 18 mph. Chance of precipitation is 70%. New snow accumulation of less than one inch possible.",
+     "wind": "6 to 18 mph"
     },
     {
      "name": "Tonight",
-     "temp": 23,
+     "temp": 17,
      "unit": "F",
-     "short": "Mostly Clear",
-     "detailed": "Mostly clear, with a low around 23. North northeast wind around 5 mph.",
-     "wind": "5 mph"
+     "short": "Light Snow Likely then Partly Cloudy",
+     "detailed": "Snow likely before 8pm. Partly cloudy. Low around 17, with temperatures rising to around 19 overnight. Wind chill values as low as 8. Northwest wind 7 to 10 mph. Chance of precipitation is 70%. New snow accumulation of less than half an inch possible.",
+     "wind": "7 to 10 mph"
     },
     {
      "name": "Tuesday",
-     "temp": 47,
+     "temp": 31,
      "unit": "F",
      "short": "Sunny",
-     "detailed": "Sunny. High near 47, with temperatures falling to around 41 in the afternoon. Northwest wind 2 to 6 mph.",
-     "wind": "2 to 6 mph"
+     "detailed": "Sunny. High near 31, with temperatures falling to around 27 in the afternoon. Wind chill values as low as 6. North northwest wind 8 to 12 mph.",
+     "wind": "8 to 12 mph"
     },
     {
      "name": "Tuesday Night",
-     "temp": 21,
+     "temp": 10,
      "unit": "F",
-     "short": "Clear",
-     "detailed": "Clear, with a low around 21. Northwest wind around 6 mph.",
-     "wind": "6 mph"
+     "short": "Mostly Clear",
+     "detailed": "Mostly clear, with a low around 10. Wind chill values as low as 3. Northwest wind around 8 mph.",
+     "wind": "8 mph"
     },
     {
      "name": "Wednesday",
-     "temp": 48,
+     "temp": 29,
      "unit": "F",
      "short": "Sunny",
-     "detailed": "Sunny, with a high near 48. East southeast wind 0 to 6 mph.",
-     "wind": "0 to 6 mph"
+     "detailed": "Sunny, with a high near 29. West northwest wind around 7 mph.",
+     "wind": "7 mph"
     },
     {
      "name": "Wednesday Night",
-     "temp": 23,
+     "temp": 10,
      "unit": "F",
-     "short": "Partly Cloudy",
-     "detailed": "Partly cloudy, with a low around 23.",
-     "wind": "0 to 7 mph"
+     "short": "Mostly Clear",
+     "detailed": "Mostly clear, with a low around 10.",
+     "wind": "1 to 6 mph"
     },
     {
      "name": "Thursday",
-     "temp": 49,
+     "temp": 37,
      "unit": "F",
      "short": "Sunny",
-     "detailed": "Sunny, with a high near 49.",
-     "wind": "2 to 6 mph"
+     "detailed": "Sunny, with a high near 37.",
+     "wind": "0 to 3 mph"
     },
     {
      "name": "Thursday Night",
+     "temp": 18,
+     "unit": "F",
+     "short": "Partly Cloudy",
+     "detailed": "Partly cloudy, with a low around 18.",
+     "wind": "3 mph"
+    },
+    {
+     "name": "Christmas Day",
+     "temp": 42,
+     "unit": "F",
+     "short": "Mostly Sunny",
+     "detailed": "Mostly sunny, with a high near 42.",
+     "wind": "1 to 5 mph"
+    },
+    {
+     "name": "Friday Night",
+     "temp": 19,
+     "unit": "F",
+     "short": "Mostly Clear",
+     "detailed": "Mostly clear, with a low around 19.",
+     "wind": "1 to 6 mph"
+    },
+    {
+     "name": "Saturday",
+     "temp": 46,
+     "unit": "F",
+     "short": "Sunny",
+     "detailed": "Sunny, with a high near 46.",
+     "wind": "7 mph"
+    },
+    {
+     "name": "Saturday Night",
      "temp": 23,
      "unit": "F",
      "short": "Mostly Clear",
      "detailed": "Mostly clear, with a low around 23.",
-     "wind": "2 to 7 mph"
-    },
-    {
-     "name": "Friday",
-     "temp": 50,
-     "unit": "F",
-     "short": "Sunny",
-     "detailed": "Sunny, with a high near 50.",
-     "wind": "0 to 7 mph"
-    },
-    {
-     "name": "Friday Night",
-     "temp": 27,
-     "unit": "F",
-     "short": "Mostly Clear",
-     "detailed": "Mostly clear, with a low around 27.",
-     "wind": "0 to 3 mph"
-    },
-    {
-     "name": "Saturday",
-     "temp": 53,
-     "unit": "F",
-     "short": "Sunny",
-     "detailed": "Sunny, with a high near 53.",
-     "wind": "2 mph"
-    },
-    {
-     "name": "Saturday Night",
-     "temp": 28,
-     "unit": "F",
-     "short": "Mostly Clear",
-     "detailed": "Mostly clear, with a low around 28.",
-     "wind": "0 to 3 mph"
+     "wind": "6 to 12 mph"
     },
     {
      "name": "Sunday",
-     "temp": 54,
+     "temp": 47,
      "unit": "F",
-     "short": "Mostly Sunny",
-     "detailed": "Mostly sunny, with a high near 54.",
-     "wind": "3 mph"
+     "short": "Sunny",
+     "detailed": "Sunny, with a high near 47.",
+     "wind": "2 to 9 mph"
     },
     {
      "name": "Sunday Night",
-     "temp": 30,
+     "temp": 22,
      "unit": "F",
-     "short": "Partly Cloudy",
-     "detailed": "Partly cloudy, with a low around 30.",
-     "wind": "1 to 5 mph"
+     "short": "Mostly Clear",
+     "detailed": "Mostly clear, with a low around 22.",
+     "wind": "2 to 10 mph"
     }
    ],
    "alerts": []
@@ -2611,119 +2638,119 @@
    "lon": -113.225,
    "forecast_url": "https://api.weather.gov/gridpoints/SLC/35,33/forecast",
    "forecast_page": "https://forecast.weather.gov/MapClick.php?lat=37.453&lon=-113.225",
-   "generated": "2026-12-14T17:02:23+00:00",
+   "generated": "2026-12-21T16:58:24+00:00",
    "periods": [
     {
      "name": "Today",
      "temp": 41,
      "unit": "F",
-     "short": "Mostly Sunny",
-     "detailed": "Mostly sunny. High near 41, with temperatures falling to around 39 in the afternoon. North northwest wind 13 to 16 mph.",
-     "wind": "13 to 16 mph"
+     "short": "Light Snow",
+     "detailed": "Snow after 11am. Mostly cloudy. High near 41, with temperatures falling to around 33 in the afternoon. South wind around 20 mph. Chance of precipitation is 80%. New snow accumulation of 1 to 3 inches possible.",
+     "wind": "20 mph"
     },
     {
      "name": "Tonight",
-     "temp": 27,
+     "temp": 19,
      "unit": "F",
-     "short": "Mostly Clear",
-     "detailed": "Mostly clear. Low around 27, with temperatures rising to around 29 overnight. North wind 8 to 16 mph.",
-     "wind": "8 to 16 mph"
+     "short": "Light Snow Likely",
+     "detailed": "Snow likely before 2am. Partly cloudy, with a low around 19. Wind chill values as low as 5. North wind around 20 mph, with gusts as high as 32 mph. Chance of precipitation is 70%. New snow accumulation of 1 to 3 inches possible.",
+     "wind": "20 mph"
     },
     {
      "name": "Tuesday",
-     "temp": 49,
+     "temp": 28,
      "unit": "F",
-     "short": "Sunny",
-     "detailed": "Sunny. High near 49, with temperatures falling to around 43 in the afternoon. West wind 3 to 8 mph.",
-     "wind": "3 to 8 mph"
+     "short": "Mostly Sunny",
+     "detailed": "Mostly sunny. High near 28, with temperatures falling to around 26 in the afternoon. Wind chill values as low as 4. North wind 10 to 18 mph. New snow accumulation of less than one inch possible.",
+     "wind": "10 to 18 mph"
     },
     {
      "name": "Tuesday Night",
-     "temp": 27,
+     "temp": 12,
      "unit": "F",
-     "short": "Mostly Clear",
-     "detailed": "Mostly clear, with a low around 27. North northwest wind 5 to 18 mph.",
-     "wind": "5 to 18 mph"
+     "short": "Partly Cloudy",
+     "detailed": "Partly cloudy, with a low around 12. Wind chill values as low as -1. North northwest wind 10 to 14 mph. Little or no snow accumulation expected.",
+     "wind": "10 to 14 mph"
     },
     {
      "name": "Wednesday",
-     "temp": 47,
+     "temp": 24,
      "unit": "F",
      "short": "Sunny",
-     "detailed": "Sunny, with a high near 47. North wind 3 to 17 mph.",
-     "wind": "3 to 17 mph"
+     "detailed": "Sunny, with a high near 24. North wind 14 to 20 mph, with gusts as high as 31 mph.",
+     "wind": "14 to 20 mph"
     },
     {
      "name": "Wednesday Night",
-     "temp": 29,
+     "temp": 13,
      "unit": "F",
-     "short": "Partly Cloudy",
-     "detailed": "Partly cloudy, with a low around 29.",
-     "wind": "2 to 6 mph"
+     "short": "Mostly Clear",
+     "detailed": "Mostly clear, with a low around 13.",
+     "wind": "7 to 14 mph"
     },
     {
      "name": "Thursday",
-     "temp": 50,
+     "temp": 37,
      "unit": "F",
      "short": "Sunny",
-     "detailed": "Sunny, with a high near 50.",
-     "wind": "5 mph"
+     "detailed": "Sunny, with a high near 37.",
+     "wind": "2 to 7 mph"
     },
     {
      "name": "Thursday Night",
-     "temp": 28,
+     "temp": 24,
      "unit": "F",
-     "short": "Mostly Clear",
-     "detailed": "Mostly clear, with a low around 28.",
-     "wind": "5 to 14 mph"
-    },
-    {
-     "name": "Friday",
-     "temp": 48,
-     "unit": "F",
-     "short": "Sunny",
-     "detailed": "Sunny, with a high near 48.",
-     "wind": "5 to 14 mph"
-    },
-    {
-     "name": "Friday Night",
-     "temp": 32,
-     "unit": "F",
-     "short": "Mostly Clear",
-     "detailed": "Mostly clear, with a low around 32.",
-     "wind": "3 to 7 mph"
-    },
-    {
-     "name": "Saturday",
-     "temp": 54,
-     "unit": "F",
-     "short": "Sunny",
-     "detailed": "Sunny, with a high near 54.",
-     "wind": "1 to 5 mph"
-    },
-    {
-     "name": "Saturday Night",
-     "temp": 35,
-     "unit": "F",
-     "short": "Mostly Clear",
-     "detailed": "Mostly clear, with a low around 35.",
+     "short": "Partly Cloudy",
+     "detailed": "Partly cloudy, with a low around 24.",
      "wind": "5 mph"
     },
     {
-     "name": "Sunday",
-     "temp": 54,
+     "name": "Christmas Day",
+     "temp": 41,
      "unit": "F",
      "short": "Mostly Sunny",
-     "detailed": "Mostly sunny, with a high near 54.",
-     "wind": "5 to 9 mph"
+     "detailed": "Mostly sunny, with a high near 41.",
+     "wind": "6 mph"
+    },
+    {
+     "name": "Friday Night",
+     "temp": 24,
+     "unit": "F",
+     "short": "Mostly Clear",
+     "detailed": "Mostly clear, with a low around 24.",
+     "wind": "6 mph"
+    },
+    {
+     "name": "Saturday",
+     "temp": 46,
+     "unit": "F",
+     "short": "Sunny",
+     "detailed": "Sunny, with a high near 46.",
+     "wind": "5 to 8 mph"
+    },
+    {
+     "name": "Saturday Night",
+     "temp": 29,
+     "unit": "F",
+     "short": "Mostly Clear",
+     "detailed": "Mostly clear, with a low around 29.",
+     "wind": "6 to 9 mph"
+    },
+    {
+     "name": "Sunday",
+     "temp": 47,
+     "unit": "F",
+     "short": "Mostly Sunny",
+     "detailed": "Mostly sunny, with a high near 47.",
+     "wind": "6 mph"
     },
     {
      "name": "Sunday Night",
-     "temp": 35,
+     "temp": 26,
      "unit": "F",
-     "short": "Partly Cloudy",
-     "detailed": "Partly cloudy, with a low around 35.",
-     "wind": "7 to 12 mph"
+     "short": "Mostly Clear",
+     "detailed": "Mostly clear, with a low around 26.",
+     "wind": "3 to 7 mph"
     }
    ],
    "alerts": []
@@ -2733,248 +2760,259 @@
    "lon": -113.987,
    "forecast_url": "https://api.weather.gov/gridpoints/MSO/116,208/forecast",
    "forecast_page": "https://forecast.weather.gov/MapClick.php?lat=48.502&lon=-113.987",
-   "generated": "2026-12-14T17:02:24+00:00",
+   "generated": "2026-12-21T16:58:25+00:00",
    "periods": [
     {
      "name": "Today",
-     "temp": 37,
+     "temp": 32,
      "unit": "F",
-     "short": "Chance Light Snow",
-     "detailed": "A chance of snow before 3pm, then patchy fog and a chance of rain and snow between 3pm and 5pm, then patchy fog and a slight chance of rain and snow. Cloudy, with a high near 37. Southwest wind around 2 mph. Chance of precipitation is 50%.",
-     "wind": "2 mph"
+     "short": "Snow",
+     "detailed": "Snow. Cloudy. High near 32, with temperatures falling to around 27 in the afternoon. Southwest wind 2 to 8 mph, with gusts as high as 20 mph. Chance of precipitation is 100%. New snow accumulation of 3 to 5 inches possible.",
+     "wind": "2 to 8 mph"
     },
     {
      "name": "Tonight",
-     "temp": 33,
+     "temp": 14,
      "unit": "F",
-     "short": "Patchy Fog",
-     "detailed": "Patchy fog and rain and snow. Cloudy, with a low around 33. South southwest wind 1 to 6 mph. Chance of precipitation is 80%. New rainfall amounts less than a tenth of an inch possible.",
-     "wind": "1 to 6 mph"
+     "short": "Chance Light Snow",
+     "detailed": "A chance of snow before 1am. Mostly cloudy, with a low around 14. North wind around 2 mph. Chance of precipitation is 40%. New snow accumulation of less than half an inch possible.",
+     "wind": "2 mph"
     },
     {
      "name": "Tuesday",
-     "temp": 39,
+     "temp": 23,
      "unit": "F",
-     "short": "Rain And Snow",
-     "detailed": "Rain and snow. Mostly cloudy. High near 39, with temperatures falling to around 34 in the afternoon. Southwest wind 3 to 8 mph, with gusts as high as 21 mph. Chance of precipitation is 100%. Little or no snow accumulation expected.",
-     "wind": "3 to 8 mph"
+     "short": "Partly Sunny",
+     "detailed": "Partly sunny, with a high near 23. Wind around 0 mph.",
+     "wind": "0 mph"
     },
     {
      "name": "Tuesday Night",
-     "temp": 28,
+     "temp": 11,
      "unit": "F",
-     "short": "Chance Light Snow then Patchy Fog",
-     "detailed": "A chance of snow before 11pm, then patchy fog between 4am and 5am. Mostly cloudy, with a low around 28. South southwest wind around 3 mph. Chance of precipitation is 30%. Little or no snow accumulation expected.",
-     "wind": "3 mph"
+     "short": "Mostly Cloudy",
+     "detailed": "Mostly cloudy, with a low around 11. Wind around 0 mph.",
+     "wind": "0 mph"
     },
     {
      "name": "Wednesday",
-     "temp": 34,
+     "temp": 20,
      "unit": "F",
-     "short": "Patchy Fog then Partly Sunny",
-     "detailed": "Patchy fog between 7am and 9am. Partly sunny, with a high near 34. South southwest wind around 1 mph.",
-     "wind": "1 mph"
+     "short": "Patchy Fog then Mostly Cloudy",
+     "detailed": "Patchy fog before 10am. Mostly cloudy, with a high near 20. South southwest wind around 2 mph.",
+     "wind": "2 mph"
     },
     {
      "name": "Wednesday Night",
-     "temp": 23,
+     "temp": 13,
      "unit": "F",
      "short": "Mostly Cloudy",
-     "detailed": "Mostly cloudy, with a low around 23.",
+     "detailed": "Mostly cloudy, with a low around 13.",
      "wind": "0 mph"
     },
     {
      "name": "Thursday",
-     "temp": 34,
+     "temp": 31,
      "unit": "F",
-     "short": "Partly Sunny then Chance Light Snow",
-     "detailed": "A chance of snow after 5pm. Partly sunny, with a high near 34. Little or no snow accumulation expected.",
-     "wind": "0 to 3 mph"
+     "short": "Light Snow Likely",
+     "detailed": "Patchy fog between 7am and 8am, then snow likely. Mostly cloudy, with a high near 31. Little or no snow accumulation expected.",
+     "wind": "2 mph"
     },
     {
      "name": "Thursday Night",
-     "temp": 29,
+     "temp": 25,
      "unit": "F",
      "short": "Light Snow Likely",
-     "detailed": "Snow likely. Mostly cloudy, with a low around 29. New snow accumulation of less than one inch possible.",
-     "wind": "3 to 13 mph"
-    },
-    {
-     "name": "Friday",
-     "temp": 38,
-     "unit": "F",
-     "short": "Light Snow",
-     "detailed": "Snow. Mostly cloudy, with a high near 38. New snow accumulation of less than half an inch possible.",
-     "wind": "8 to 13 mph"
-    },
-    {
-     "name": "Friday Night",
-     "temp": 31,
-     "unit": "F",
-     "short": "Light Snow",
-     "detailed": "Snow. Cloudy, with a low around 31. New snow accumulation of 1 to 2 inches possible.",
-     "wind": "8 to 13 mph"
-    },
-    {
-     "name": "Saturday",
-     "temp": 38,
-     "unit": "F",
-     "short": "Light Snow",
-     "detailed": "Snow. Cloudy, with a high near 38. New snow accumulation of 1 to 2 inches possible.",
-     "wind": "6 to 13 mph"
-    },
-    {
-     "name": "Saturday Night",
-     "temp": 28,
-     "unit": "F",
-     "short": "Light Snow Likely",
-     "detailed": "Snow likely. Mostly cloudy, with a low around 28. New snow accumulation of 1 to 2 inches possible.",
-     "wind": "7 mph"
-    },
-    {
-     "name": "Sunday",
-     "temp": 34,
-     "unit": "F",
-     "short": "Light Snow Likely",
-     "detailed": "Snow likely. Cloudy, with a high near 34. New snow accumulation of 1 to 3 inches possible.",
+     "detailed": "Snow likely. Cloudy, with a low around 25. New snow accumulation of less than half an inch possible.",
      "wind": "5 mph"
     },
     {
-     "name": "Sunday Night",
-     "temp": 23,
+     "name": "Christmas Day",
+     "temp": 35,
      "unit": "F",
      "short": "Light Snow Likely",
-     "detailed": "Snow likely. Mostly cloudy, with a low around 23. New snow accumulation of 1 to 3 inches possible.",
+     "detailed": "Snow likely. Mostly cloudy, with a high near 35. New snow accumulation of less than one inch possible.",
+     "wind": "5 mph"
+    },
+    {
+     "name": "Friday Night",
+     "temp": 25,
+     "unit": "F",
+     "short": "Chance Light Snow",
+     "detailed": "A chance of snow before 5am. Mostly cloudy, with a low around 25. New snow accumulation of less than half an inch possible.",
+     "wind": "5 mph"
+    },
+    {
+     "name": "Saturday",
+     "temp": 35,
+     "unit": "F",
+     "short": "Mostly Cloudy",
+     "detailed": "Mostly cloudy, with a high near 35.",
      "wind": "2 mph"
+    },
+    {
+     "name": "Saturday Night",
+     "temp": 24,
+     "unit": "F",
+     "short": "Light Snow Likely",
+     "detailed": "Snow likely after 11pm. Mostly cloudy, with a low around 24. Little or no snow accumulation expected.",
+     "wind": "2 mph"
+    },
+    {
+     "name": "Sunday",
+     "temp": 36,
+     "unit": "F",
+     "short": "Light Snow Likely",
+     "detailed": "Snow likely. Mostly cloudy, with a high near 36. Little or no snow accumulation expected.",
+     "wind": "3 mph"
+    },
+    {
+     "name": "Sunday Night",
+     "temp": 25,
+     "unit": "F",
+     "short": "Chance Light Snow",
+     "detailed": "A chance of snow before 5am. Mostly cloudy, with a low around 25.",
+     "wind": "3 mph"
     }
    ],
-   "alerts": []
+   "alerts": [
+    {
+     "event": "Winter Weather Advisory",
+     "headline": "Winter Weather Advisory issued December 21 at 8:44AM MST until December 22 at 8:00AM MST by NWS Missoula MT",
+     "ends": "2026-12-22T08:00:00-07:00"
+    },
+    {
+     "event": "Avalanche Watch",
+     "headline": "Avalanche Watch issued December 20 at 12:14PM MST by NWS Missoula MT",
+     "ends": "2026-12-21T12:00:00-07:00"
+    }
+   ]
   },
   "glac-st-mary": {
    "lat": 48.746,
    "lon": -113.437,
    "forecast_url": "https://api.weather.gov/gridpoints/TFX/38,212/forecast",
    "forecast_page": "https://forecast.weather.gov/MapClick.php?lat=48.746&lon=-113.437",
-   "generated": "2026-12-14T17:02:26+00:00",
+   "generated": "2026-12-21T16:58:28+00:00",
    "periods": [
     {
      "name": "Today",
-     "temp": 37,
+     "temp": 25,
      "unit": "F",
-     "short": "Partly Sunny",
-     "detailed": "Partly sunny, with a high near 37. Southwest wind around 18 mph, with gusts as high as 39 mph.",
-     "wind": "18 mph"
+     "short": "Snow",
+     "detailed": "Snow. Cloudy. High near 25, with temperatures falling to around 19 in the afternoon. West northwest wind 3 to 7 mph, with gusts as high as 20 mph. Chance of precipitation is 90%. New snow accumulation of 3 to 5 inches possible.",
+     "wind": "3 to 7 mph"
     },
     {
      "name": "Tonight",
-     "temp": 34,
+     "temp": 10,
      "unit": "F",
-     "short": "Rain And Snow Showers Likely",
-     "detailed": "A slight chance of snow showers between 11pm and midnight, then rain and snow showers likely. Mostly cloudy. Low around 34, with temperatures rising to around 39 overnight. South southwest wind 12 to 21 mph, with gusts as high as 49 mph. Chance of precipitation is 70%.",
-     "wind": "12 to 21 mph"
+     "short": "Light Snow Likely",
+     "detailed": "Snow likely before 5am. Mostly cloudy, with a low around 10. North wind around 5 mph. Chance of precipitation is 60%. New snow accumulation of less than half an inch possible.",
+     "wind": "5 mph"
     },
     {
      "name": "Tuesday",
-     "temp": 39,
+     "temp": 18,
      "unit": "F",
-     "short": "Rain And Snow Showers",
-     "detailed": "Rain and snow showers before 5pm. Mostly cloudy. High near 39, with temperatures falling to around 31 in the afternoon. West southwest wind 6 to 16 mph, with gusts as high as 39 mph. Chance of precipitation is 90%. New snow accumulation of 1 to 3 inches possible.",
-     "wind": "6 to 16 mph"
+     "short": "Partly Sunny",
+     "detailed": "Partly sunny. High near 18, with temperatures falling to around 13 in the afternoon. West northwest wind around 3 mph.",
+     "wind": "3 mph"
     },
     {
      "name": "Tuesday Night",
-     "temp": 24,
+     "temp": 9,
      "unit": "F",
-     "short": "Slight Chance Snow Showers then Partly Cloudy",
-     "detailed": "A slight chance of snow showers before 10pm. Partly cloudy, with a low around 24. West southwest wind 6 to 12 mph, with gusts as high as 31 mph. Chance of precipitation is 20%. New snow accumulation of less than half an inch possible.",
-     "wind": "6 to 12 mph"
+     "short": "Partly Cloudy",
+     "detailed": "Partly cloudy, with a low around 9. Wind chill values as low as 0. West southwest wind 3 to 9 mph, with gusts as high as 24 mph.",
+     "wind": "3 to 9 mph"
     },
     {
      "name": "Wednesday",
-     "temp": 30,
+     "temp": 19,
      "unit": "F",
      "short": "Mostly Sunny",
-     "detailed": "Mostly sunny, with a high near 30. Southwest wind 9 to 13 mph, with gusts as high as 31 mph.",
-     "wind": "9 to 13 mph"
+     "detailed": "Mostly sunny, with a high near 19. West southwest wind 9 to 14 mph, with gusts as high as 31 mph.",
+     "wind": "9 to 14 mph"
     },
     {
      "name": "Wednesday Night",
-     "temp": 25,
+     "temp": 14,
      "unit": "F",
      "short": "Mostly Cloudy",
-     "detailed": "Mostly cloudy, with a low around 25. Southwest wind 9 to 13 mph, with gusts as high as 32 mph.",
-     "wind": "9 to 13 mph"
+     "detailed": "Mostly cloudy, with a low around 14. West southwest wind 14 to 18 mph, with gusts as high as 44 mph.",
+     "wind": "14 to 18 mph"
     },
     {
      "name": "Thursday",
-     "temp": 33,
+     "temp": 31,
      "unit": "F",
-     "short": "Partly Sunny then Slight Chance Light Snow",
-     "detailed": "A slight chance of snow after 5pm. Partly sunny, with a high near 33. West southwest wind around 15 mph, with gusts as high as 37 mph. Little or no snow accumulation expected.",
-     "wind": "15 mph"
+     "short": "Chance Light Snow",
+     "detailed": "A chance of snow after 11am. Partly sunny, with a high near 31. West southwest wind 16 to 20 mph, with gusts as high as 44 mph.",
+     "wind": "16 to 20 mph"
     },
     {
      "name": "Thursday Night",
-     "temp": 29,
+     "temp": 27,
      "unit": "F",
-     "short": "Light Snow Likely",
-     "detailed": "Snow likely. Mostly cloudy, with a low around 29. West southwest wind 15 to 23 mph, with gusts as high as 59 mph. New snow accumulation of less than one inch possible.",
-     "wind": "15 to 23 mph"
+     "short": "Chance Light Snow",
+     "detailed": "A chance of snow. Mostly cloudy, with a low around 27. West southwest wind 13 to 16 mph, with gusts as high as 41 mph. New snow accumulation of less than half an inch possible.",
+     "wind": "13 to 16 mph"
     },
     {
-     "name": "Friday",
-     "temp": 38,
+     "name": "Christmas Day",
+     "temp": 32,
      "unit": "F",
-     "short": "Light Snow",
-     "detailed": "Snow. Mostly cloudy, with a high near 38. New snow accumulation of 1 to 3 inches possible.",
-     "wind": "14 to 23 mph"
+     "short": "Chance Light Snow",
+     "detailed": "A chance of snow. Partly sunny, with a high near 32. New snow accumulation of less than half an inch possible.",
+     "wind": "14 mph"
     },
     {
      "name": "Friday Night",
-     "temp": 30,
+     "temp": 24,
      "unit": "F",
-     "short": "Light Snow",
-     "detailed": "Snow. Cloudy, with a low around 30. New snow accumulation of 2 to 4 inches possible.",
-     "wind": "10 to 14 mph"
+     "short": "Slight Chance Light Snow then Mostly Cloudy",
+     "detailed": "A slight chance of snow before 11pm. Mostly cloudy, with a low around 24. Little or no snow accumulation expected.",
+     "wind": "13 mph"
     },
     {
      "name": "Saturday",
-     "temp": 35,
+     "temp": 34,
      "unit": "F",
-     "short": "Light Snow",
-     "detailed": "Snow. Mostly cloudy, with a high near 35. New snow accumulation of 1 to 3 inches possible.",
-     "wind": "12 mph"
+     "short": "Mostly Sunny",
+     "detailed": "Mostly sunny, with a high near 34.",
+     "wind": "5 to 10 mph"
     },
     {
      "name": "Saturday Night",
-     "temp": 24,
+     "temp": 26,
      "unit": "F",
-     "short": "Light Snow Likely",
-     "detailed": "Snow likely. Mostly cloudy, with a low around 24. New snow accumulation of 1 to 3 inches possible.",
-     "wind": "9 mph"
+     "short": "Chance Light Snow",
+     "detailed": "A chance of snow after 11pm. Mostly cloudy, with a low around 26.",
+     "wind": "5 to 8 mph"
     },
     {
      "name": "Sunday",
-     "temp": 29,
+     "temp": 34,
      "unit": "F",
-     "short": "Light Snow Likely",
-     "detailed": "Snow likely. Mostly cloudy, with a high near 29. New snow accumulation of 2 to 4 inches possible.",
-     "wind": "7 mph"
+     "short": "Chance Light Snow",
+     "detailed": "A chance of snow. Partly sunny, with a high near 34.",
+     "wind": "8 to 13 mph"
     },
     {
      "name": "Sunday Night",
-     "temp": 18,
+     "temp": 25,
      "unit": "F",
-     "short": "Light Snow Likely",
-     "detailed": "Snow likely. Mostly cloudy, with a low around 18. New snow accumulation of 1 to 3 inches possible.",
-     "wind": "5 mph"
+     "short": "Slight Chance Light Snow then Mostly Cloudy",
+     "detailed": "A slight chance of snow before 11pm. Mostly cloudy, with a low around 25.",
+     "wind": "8 to 13 mph"
     }
    ],
    "alerts": [
     {
-     "event": "High Wind Warning",
-     "headline": "High Wind Warning issued December 14 at 1:32AM MST until December 15 at 5:00PM MST by NWS Great Falls MT",
-     "ends": "2026-12-15T17:00:00-07:00"
+     "event": "Winter Storm Warning",
+     "headline": "Winter Storm Warning issued December 21 at 2:01AM MST until December 21 at 11:00AM MST by NWS Great Falls MT",
+     "ends": "2026-12-21T11:00:00-07:00"
     }
    ]
   }

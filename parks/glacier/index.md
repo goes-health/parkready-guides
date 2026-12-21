@@ -1,39 +1,39 @@
 # Glacier National Park this week
 
-> Week of Dec 14–20, 2026 · MT · Going-to-the-Sun Road is closed for the season at Avalanche Creek and Rising Sun; high winds on the east side, then a snowy weekend. Facts fetched Dec 14, 2026 from official NPS and NWS sources.
+> Week of Dec 21–27, 2026 · MT · Going-to-the-Sun Road is now closed at Lake McDonald Lodge (west) and Rising Sun (east); winter storm advisories and snow this week. Facts fetched Dec 21, 2026 from official NPS and NWS sources.
 
 HTML version: https://parks.goes.health/parks/glacier/
 
-Glacier is open 24 hours a day, 365 days a year, but it's in its winter, low-service season. Going-to-the-Sun Road is closed for the season at Avalanche Creek on the west side and, at Rising Sun on the east. The lower road from West Glacier to Lake McDonald Lodge is plowed year-round, weather permitting. NWS has a High Wind Warning around St. Mary until 5 pm Tuesday, Dec 15 (Mountain time), and forecasts snow on both sides of the park Friday through Sunday. There's no fuel inside the park and no in-park lodging this time of year. Entrance fees still apply; use the self-pay stations when entrances aren't staffed. Sources: [NPS Glacier alerts (NPS Data API, fetched Dec 14)](https://www.nps.gov/glac/planyourvisit/conditions.htm); [Glacier: visiting in winter](https://www.nps.gov/glac/planyourvisit/winter.htm); [Glacier directions, transportation & road status](https://www.nps.gov/glac/planyourvisit/directions.htm); [NPS Data API (parks, operating hours, fees)](https://www.nps.gov/subjects/developer/api-documentation.htm); [National Weather Service point forecasts (api.weather.gov, fetched Dec 14)](https://www.weather.gov/)
+Glacier is open 24 hours a day, 365 days a year, in its winter, low-service season. NPS has moved the west-side Going-to-the-Sun Road seasonal closure back to Lake McDonald Lodge (from Avalanche Creek), while the east side remains closed at Rising Sun. The lower road from West Glacier to Lake McDonald Lodge is plowed year-round, weather permitting. NWS has a Winter Weather Advisory (until 8 am Tuesday, Dec 22) and an Avalanche Watch on the west side, and a Winter Storm Warning until 11 am Monday around St. Mary, with more snow likely Thursday through the holiday weekend. There's no fuel inside the park and no in-park lodging this time of year. Entrance fees still apply; use the self-pay stations when entrances aren't staffed. Sources: [NPS Glacier alerts (NPS Data API, fetched Dec 21)](https://www.nps.gov/glac/planyourvisit/conditions.htm); [Glacier: visiting in winter](https://www.nps.gov/glac/planyourvisit/winter.htm); [Glacier directions, transportation & road status](https://www.nps.gov/glac/planyourvisit/directions.htm); [NPS Data API (parks, operating hours, fees)](https://www.nps.gov/subjects/developer/api-documentation.htm); [National Weather Service point forecasts (api.weather.gov, fetched Dec 21)](https://www.weather.gov/)
 
 ## Entrances open this week
 
-- [West Entrance](https://parks.goes.health/parks/glacier/west-entrance.md) (West Glacier, MT (US-2)): **Open — road to Avalanche Creek**. The West Entrance at West Glacier is the park's year-round front door to Apgar Village, Lake McDonald and the lower Going-to-the-Sun Road. It's about 33 miles from Kalispell.
+- [West Entrance](https://parks.goes.health/parks/glacier/west-entrance.md) (West Glacier, MT (US-2)): **Open — road to Lake McDonald Lodge**. The West Entrance at West Glacier is the park's year-round front door to Apgar Village, Lake McDonald and the lower Going-to-the-Sun Road. It's about 33 miles from Kalispell.
 - [St. Mary Entrance](https://parks.goes.health/parks/glacier/st-mary-entrance.md) (St. Mary, MT (US-89)): **Open — road to Rising Sun**. St. Mary is the east-side entrance to Going-to-the-Sun Road, along St. Mary Lake. It's about 125 miles from Great Falls via US-89 and Browning.
 
 ## Closed or limited this week
 
-- **Going-to-the-Sun Road alpine section (Logan Pass).** Closed for the season between Avalanche Creek (west) and Rising Sun (east). Open sections may change at any time due to winter weather. Sources: [NPS Glacier alerts (NPS Data API, fetched Dec 14)](https://www.nps.gov/glac/planyourvisit/conditions.htm)
+- **Going-to-the-Sun Road alpine section (Logan Pass).** Closed for the season between Lake McDonald Lodge (west) and Rising Sun (east). Open sections may change at any time due to winter weather. Sources: [NPS Glacier alerts (NPS Data API, fetched Dec 21)](https://www.nps.gov/glac/planyourvisit/conditions.htm)
 - **Many Glacier and Two Medicine.** No entrance pages this week. NPS says Many Glacier Road closes the third weekend in November (weather permitting) and Two Medicine Road closes once snow requires it. Confirm on the NPS road status map, or text GNPROADS to 333111. Sources: [Glacier operating hours & seasons](https://www.nps.gov/glac/planyourvisit/hours.htm); [Glacier directions, transportation & road status](https://www.nps.gov/glac/planyourvisit/directions.htm)
 
 **Entrance fee:** Private vehicle $35 (self-pay when stations are unstaffed). Non-US residents 16+ pay an additional $100 nonresident fee unless entering with an annual / America the Beautiful pass. Sources: [NPS Glacier fees & passes](https://www.nps.gov/glac/planyourvisit/fees.htm); [NPS Data API (parks, operating hours, fees)](https://www.nps.gov/subjects/developer/api-documentation.htm)
 
 ## What matters in Glacier right now
 
-- **Grizzly and black bears.** Glacier has habitat for nearly 1,000 bears of both species. Stay 100 yards from bears and wolves (25 yards from other wildlife), carry bear spray, make noise and hike in groups: Glacier has had no reported attacks on groups of four or more. In fall, bears forage hard before denning. Sources: [Glacier bear safety](https://www.nps.gov/glac/planyourvisit/bears.htm); [Glacier current conditions & safety](https://www.nps.gov/glac/planyourvisit/conditions.htm); [Glacier operating hours & seasons](https://www.nps.gov/glac/planyourvisit/hours.htm)
+- **Grizzly and black bears.** Glacier has habitat for nearly 1,000 bears of both species. Stay 100 yards from bears and wolves (25 yards from other wildlife), carry bear spray, make noise and hike in groups: Glacier has had no reported attacks on groups of four or more. Sources: [Glacier bear safety](https://www.nps.gov/glac/planyourvisit/bears.htm); [Glacier current conditions & safety](https://www.nps.gov/glac/planyourvisit/conditions.htm); [Glacier operating hours & seasons](https://www.nps.gov/glac/planyourvisit/hours.htm)
   - In GOES: Wildlife Encounters: location-specific risk indicators for bears and other dangerous animals
 - **Cold water.** Water is the number one cause of fatalities in Glacier. Use extreme caution near lakes and streams. Sources: [Glacier current conditions & safety](https://www.nps.gov/glac/planyourvisit/conditions.htm)
   - In GOES: Environmental Health: hypothermia and frostbite assessments
 - **Tularemia.** NPS confirmed tularemia in dead snowshoe hares in Many Glacier (Oct 15 release) and the St. Mary Lake area (Sept 17 release). Use insect repellent, check for ticks, don't touch carcasses, drink only treated or boiled water, and see a doctor if you get fever, chills or sores within two weeks of your visit. Sources: [News release: Tularemia detected in Many Glacier Valley (Oct 15, 2026)](https://www.nps.gov/glac/learn/news/tularemia-detected-in-glacier-national-park-s-many-glacier-valley.htm); [News release: Tularemia detected in St. Mary Lake area (Sep 17, 2026)](https://www.nps.gov/glac/learn/news/tularemia-detected-in-st-mary-lake-area-of-glacier-national-park.htm)
   - In GOES: Tick Risk: location- and season-specific tick activity
-- **Winter self-sufficiency.** Most businesses and services in and near the park are closed from early October to late May. Expect cold, blustery days and be entirely self-sufficient. Sources: [Glacier operating hours & seasons](https://www.nps.gov/glac/planyourvisit/hours.htm); [Glacier current conditions & safety](https://www.nps.gov/glac/planyourvisit/conditions.htm)
+- **Winter self-sufficiency.** Most businesses and services in and near the park are closed from early October to late May. Expect cold, snowy days and be entirely self-sufficient. Sources: [Glacier operating hours & seasons](https://www.nps.gov/glac/planyourvisit/hours.htm); [Glacier current conditions & safety](https://www.nps.gov/glac/planyourvisit/conditions.htm)
   - In GOES: Environmental Health: hypothermia and frostbite assessments
 
 ## Active Glacier NPS alerts
 
-From the NPS Data API, fetched Dec 14, 2026. Live: https://www.nps.gov/glac/planyourvisit/conditions.htm
+From the NPS Data API, fetched Dec 21, 2026. Live: https://www.nps.gov/glac/planyourvisit/conditions.htm
 
-- **[Park Closure] Going-to-the-Sun Road Seasonal Closure.** Going-to-the-Sun Road is closed for the season at Avalanche Creek on the west side of the park. On the east side, the closure is located at Rising Sun. Travel on open sections of the road may change at any time due to winter weather conditions. Visitors should check road conditions before their arrival and be prepared for winter weather. (https://www.nps.gov/glac/planyourvisit/directions.htm)
+- **[Park Closure] Going-to-the-Sun Road Seasonal Closure.** Going-to-the-Sun Road is closed for the season at Lake McDonald Lodge on the west side of the park. On the east side, the closure is located at Rising Sun. Travel on open sections of the road may change at any time due to winter weather conditions. Visitors should check road conditions before their arrival and be prepared for winter weather. (https://www.nps.gov/glac/planyourvisit/directions.htm)
 
 Follow official NPS rules, posted closures and ranger instructions. They override anything on this page.
 
@@ -51,11 +51,11 @@ Free to download. Premium features need a monthly or annual subscription after a
 
 ## Sources
 
-- [NPS Glacier alerts (NPS Data API, fetched Dec 14)](https://www.nps.gov/glac/planyourvisit/conditions.htm)
+- [NPS Glacier alerts (NPS Data API, fetched Dec 21)](https://www.nps.gov/glac/planyourvisit/conditions.htm)
 - [Glacier: visiting in winter](https://www.nps.gov/glac/planyourvisit/winter.htm)
 - [Glacier directions, transportation & road status](https://www.nps.gov/glac/planyourvisit/directions.htm)
 - [NPS Data API (parks, operating hours, fees)](https://www.nps.gov/subjects/developer/api-documentation.htm)
-- [National Weather Service point forecasts (api.weather.gov, fetched Dec 14)](https://www.weather.gov/)
+- [National Weather Service point forecasts (api.weather.gov, fetched Dec 21)](https://www.weather.gov/)
 - [NPS Glacier fees & passes](https://www.nps.gov/glac/planyourvisit/fees.htm)
 - [Glacier operating hours & seasons](https://www.nps.gov/glac/planyourvisit/hours.htm)
 - [Glacier bear safety](https://www.nps.gov/glac/planyourvisit/bears.htm)
@@ -68,4 +68,4 @@ Free to download. Premium features need a monthly or annual subscription after a
 
 *GOES provides guidance. It is not a substitute for professional medical care. ParkReady Guides is not affiliated with or endorsed by the National Park Service. Always follow official NPS rules, posted closures and ranger instructions. Conditions change quickly; check the linked NPS pages before you go. In an emergency, call 911.*
 
-ParkReady Guides by GOES Health · Week of Dec 14–20, 2026 · facts fetched Dec 14, 2026 from NPS and NWS. Agent overview: https://parks.goes.health/llms.txt · Conditions feed (JSON): https://parks.goes.health/conditions.json
+ParkReady Guides by GOES Health · Week of Dec 21–27, 2026 · facts fetched Dec 21, 2026 from NPS and NWS. Agent overview: https://parks.goes.health/llms.txt · Conditions feed (JSON): https://parks.goes.health/conditions.json

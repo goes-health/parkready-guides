@@ -1,6 +1,6 @@
 # What's open this week — and what to know before you go.
 
-> ParkReady Guides by GOES Health · Week of Dec 14–20, 2026. Weekly entrance briefings for 6 of America's busiest national parks (17 open entrances): which entrances are open, this week's official closures and weather, and what to prepare for at that entrance and season. Every fact links to the National Park Service or National Weather Service page it came from.
+> ParkReady Guides by GOES Health · Week of Dec 21–27, 2026. Weekly entrance briefings for 6 of America's busiest national parks (17 open entrances): which entrances are open, this week's official closures and weather, and what to prepare for at that entrance and season. Every fact links to the National Park Service or National Weather Service page it came from.
 
 HTML version: https://parks.goes.health/
 
@@ -10,7 +10,7 @@ Mid-November is shoulder season: many entrances and high roads are closed, servi
 
 ### [Yellowstone National Park](https://parks.goes.health/parks/yellowstone/index.md)
 
-WY · MT · ID · Winter season starts Tuesday, Dec 15: guided snowmobile and snowcoach tours roll in, and the North ↔ Northeast road stays open to cars.
+WY · MT · ID · Winter season is underway: guided snowmobiles and snowcoaches are rolling, and the North ↔ Northeast road stays open to cars.
 
 - [North Entrance](https://parks.goes.health/parks/yellowstone/north-entrance.md): Open to cars (year-round road)
 - [Northeast Entrance](https://parks.goes.health/parks/yellowstone/northeast-entrance.md): Open to cars, reached via Gardiner
@@ -18,46 +18,46 @@ WY · MT · ID · Winter season starts Tuesday, Dec 15: guided snowmobile and sn
 
 ### [Yosemite National Park](https://parks.goes.health/parks/yosemite/index.md)
 
-CA · Tioga and Glacier Point roads are closed for the season; sunshine through Saturday, with rain and snow possible Sunday night.
+CA · Winter Storm Warning Monday with snow across the approaches; clear and cold midweek, then more snow and rain for Christmas weekend.
 
 - [Arch Rock Entrance](https://parks.goes.health/parks/yosemite/arch-rock-entrance.md): Open — Hwy 140 / El Portal Road
-- [Big Oak Flat Entrance](https://parks.goes.health/parks/yosemite/big-oak-flat-entrance.md): Open — Hwy 120 west / Big Oak Flat Road
-- [South Entrance](https://parks.goes.health/parks/yosemite/south-entrance.md): Open — Hwy 41 / Wawona Road
+- [Big Oak Flat Entrance](https://parks.goes.health/parks/yosemite/big-oak-flat-entrance.md): Open — Winter Storm Warning Mon
+- [South Entrance](https://parks.goes.health/parks/yosemite/south-entrance.md): Open — Winter Storm Warning Mon
 - [Hetch Hetchy Entrance](https://parks.goes.health/parks/yosemite/hetch-hetchy-entrance.md): Daylight only — closes for snow
 - Closed / limited: Tioga Pass Entrance (Hwy 120 east, from Lee Vining); Glacier Point Road
 
 ### [Grand Canyon National Park](https://parks.goes.health/parks/grand-canyon/index.md)
 
-AZ · The South Rim is open 24/7 with lodging back and a sunny week ahead; Havasupai Gardens' boil water advisory is lifted.
+AZ · The South Rim is open 24/7 with lodging back; windy with rain and snow showers Monday, then cold and sunny through Christmas weekend.
 
-- [South Entrance](https://parks.goes.health/parks/grand-canyon/south-entrance.md): Open 24/7 — lodging reopened Nov 20
-- [Desert View (East) Entrance](https://parks.goes.health/parks/grand-canyon/desert-view-east-entrance.md): Open 24/7
+- [South Entrance](https://parks.goes.health/parks/grand-canyon/south-entrance.md): Open 24/7 — Wind Advisory Mon
+- [Desert View (East) Entrance](https://parks.goes.health/parks/grand-canyon/desert-view-east-entrance.md): Open 24/7 — Wind Advisory Mon
 - [North Rim Entrance](https://parks.goes.health/parks/grand-canyon/north-rim-entrance.md): Closed for winter (since Nov 30)
 - Closed / limited: North Rim Entrance (SR 67); Phantom Ranch, Bright Angel Campground, Black & Silver bridges, entire North Kaibab Trail
 
 ### [Great Smoky Mountains National Park](https://parks.goes.health/parks/great-smoky-mountains/index.md)
 
-TN · NC · Primary roads are open, with US-441 tree-work lane closures through Friday, Dec 18; rain Monday turns to chances of light snow up high midweek.
+TN · NC · Primary roads are open (US-441 tree work wrapped Dec 18); sunny and mild early, rain Wednesday, then a crisp Christmas Day.
 
-- [Gatlinburg Entrance (Sugarlands)](https://parks.goes.health/parks/great-smoky-mountains/gatlinburg-entrance.md): Open — US-441 lane closures through Dec 18
-- [Townsend Entrance](https://parks.goes.health/parks/great-smoky-mountains/townsend-entrance.md): Open — wet, cold midweek; sunny Sunday
+- [Gatlinburg Entrance (Sugarlands)](https://parks.goes.health/parks/great-smoky-mountains/gatlinburg-entrance.md): Open — primary roads clear
+- [Townsend Entrance](https://parks.goes.health/parks/great-smoky-mountains/townsend-entrance.md): Open — rain Wed, crisp Christmas
 - [Cherokee Entrance (Oconaluftee)](https://parks.goes.health/parks/great-smoky-mountains/cherokee-entrance.md): Open — elk area
 - Closed / limited: Seasonal secondary roads
 
 ### [Zion National Park](https://parks.goes.health/parks/zion/index.md)
 
-UT · Shuttles are off until Dec 26, so you can drive the Scenic Drive yourself; sunny all week, with Weeping Rock Trail closed for falling ice.
+UT · Drive the Scenic Drive through Christmas Day; shuttles resume Saturday, Dec 26. Light snow Monday, then sunny all week.
 
-- [South Entrance](https://parks.goes.health/parks/zion/south-entrance.md): Open — drive the Scenic Drive (no shuttle)
+- [South Entrance](https://parks.goes.health/parks/zion/south-entrance.md): Open — shuttles resume Sat Dec 26
 - [East Entrance](https://parks.goes.health/parks/zion/east-entrance.md): Open — Zion–Mt. Carmel Highway
 - [Kolob Canyons Entrance](https://parks.goes.health/parks/zion/kolob-canyons-entrance.md): Open — may close for snow or ice
-- Closed / limited: Lava Point and West Rim Trailhead road; Weeping Rock Trail; Watchman Trail; Hidden Canyon / Observation Point from Zion Canyon
+- Closed / limited: Lava Point and West Rim Trailhead road; Hidden Canyon / Observation Point from Zion Canyon
 
 ### [Glacier National Park](https://parks.goes.health/parks/glacier/index.md)
 
-MT · Going-to-the-Sun Road is closed for the season at Avalanche Creek and Rising Sun; high winds on the east side, then a snowy weekend.
+MT · Going-to-the-Sun Road is now closed at Lake McDonald Lodge (west) and Rising Sun (east); winter storm advisories and snow this week.
 
-- [West Entrance](https://parks.goes.health/parks/glacier/west-entrance.md): Open — road to Avalanche Creek
+- [West Entrance](https://parks.goes.health/parks/glacier/west-entrance.md): Open — road to Lake McDonald Lodge
 - [St. Mary Entrance](https://parks.goes.health/parks/glacier/st-mary-entrance.md): Open — road to Rising Sun
 - Closed / limited: Going-to-the-Sun Road alpine section (Logan Pass); Many Glacier and Two Medicine
 
@@ -88,4 +88,4 @@ Free to download. Premium features need a monthly or annual subscription after a
 
 *GOES provides guidance. It is not a substitute for professional medical care. ParkReady Guides is not affiliated with or endorsed by the National Park Service. Always follow official NPS rules, posted closures and ranger instructions. Conditions change quickly; check the linked NPS pages before you go. In an emergency, call 911.*
 
-ParkReady Guides by GOES Health · Week of Dec 14–20, 2026 · facts fetched Dec 14, 2026 from NPS and NWS. Agent overview: https://parks.goes.health/llms.txt · Conditions feed (JSON): https://parks.goes.health/conditions.json
+ParkReady Guides by GOES Health · Week of Dec 21–27, 2026 · facts fetched Dec 21, 2026 from NPS and NWS. Agent overview: https://parks.goes.health/llms.txt · Conditions feed (JSON): https://parks.goes.health/conditions.json

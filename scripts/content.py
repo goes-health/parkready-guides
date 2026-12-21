@@ -1,22 +1,22 @@
-"""ParkReady Guides — editorial content for the week of Dec 14 – Dec 20, 2026.
+"""ParkReady Guides — editorial content for the week of Dec 21 – Dec 27, 2026.
 Every 'this week' fact cites a source key from S. Facts were fetched on
-2026-12-14 (Pacific) from nps.gov, the NPS Data API, and api.weather.gov.
+2026-12-21 (Pacific) from nps.gov, the NPS Data API, and api.weather.gov.
 Weekly: run scripts/refresh.py, review/edit the park content files, rebuild.
 """
 import json, os, glob
 
-WEEK = {"label": "Week of Dec 14–20, 2026", "start": "2026-12-14", "end": "2026-12-20",
-        "fetched": "2026-12-14", "fetched_note": "Fetched Mon Dec 14, 2026, about 9 am Pacific."}
+WEEK = {"label": "Week of Dec 21–27, 2026", "start": "2026-12-21", "end": "2026-12-27",
+        "fetched": "2026-12-21", "fetched_note": "Fetched Mon Dec 21, 2026, about 9 am Pacific."}
 
 S = {}
 def src(key, label, url): S[key] = {"label": label, "url": url}
 
 for code, name in [("yell","Yellowstone"),("yose","Yosemite"),("grca","Grand Canyon"),("grsm","Great Smoky Mountains"),("zion","Zion"),("glac","Glacier")]:
-    src(f"{code}-alerts", f"NPS {name} alerts (NPS Data API, fetched Dec 14)", f"https://www.nps.gov/{code}/planyourvisit/conditions.htm")
+    src(f"{code}-alerts", f"NPS {name} alerts (NPS Data API, fetched Dec 21)", f"https://www.nps.gov/{code}/planyourvisit/conditions.htm")
     src(f"{code}-home", f"NPS {name} National Park", f"https://www.nps.gov/{code}/index.htm")
     src(f"{code}-fees", f"NPS {name} fees & passes", f"https://www.nps.gov/{code}/planyourvisit/fees.htm")
 src("nps-api", "NPS Data API (parks, operating hours, fees)", "https://www.nps.gov/subjects/developer/api-documentation.htm")
-src("nws", "National Weather Service point forecasts (api.weather.gov, fetched Dec 14)", "https://www.weather.gov/")
+src("nws", "National Weather Service point forecasts (api.weather.gov, fetched Dec 21)", "https://www.weather.gov/")
 src("airnow", "AirNow fire & smoke map", "https://fire.airnow.gov/")
 src("goes-app", "GOES app listing (App Store)", "https://apps.apple.com/us/app/goes-outdoor-health-safety/id1576527901")
 
