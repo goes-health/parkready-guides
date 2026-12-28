@@ -1,6 +1,6 @@
 # Great Smoky Mountains Townsend Entrance: this week
 
-> Week of Dec 21–27, 2026 · Great Smoky Mountains National Park · Townsend, TN (TN-73) · Status: **Open — rain Wed, crisp Christmas**. Facts fetched Dec 21, 2026 from official NPS and NWS sources.
+> Week of Dec 28, 2026 – Jan 3, 2027 · Great Smoky Mountains National Park · Townsend, TN (TN-73) · Status: **Open — Cades Cove & Little River**. Facts fetched Dec 28, 2026 from official NPS and NWS sources.
 
 HTML version: https://parks.goes.health/parks/great-smoky-mountains/townsend-entrance.html
 
@@ -9,26 +9,26 @@ The Townsend entrance on TN-73 is the 'quiet side' gateway to Little River Road,
 ## This week at the Townsend Entrance (official conditions)
 
 - **Open:** Little River Road and Laurel Creek Road: primary roads, open 24/7 year-round, weather permitting. Sources: [NPS Data API (parks, operating hours, fees)](https://www.nps.gov/subjects/developer/api-documentation.htm)
-- **Open:** Cades Cove Loop Road: open sunrise to sunset daily, weather permitting. Sources: [Smokies seasonal road schedule (2026 season)](https://www.nps.gov/grsm/planyourvisit/seasonalroads.htm)
-- **Closed:** Rich Mountain Road and Parson Branch Road (out of Cades Cove) are closed for the season. Forge Creek Road is open through Dec 31, subject to closures for snow, ice or mud. Sources: [NPS Great Smoky Mountains alerts (NPS Data API, fetched Dec 21)](https://www.nps.gov/grsm/planyourvisit/conditions.htm); [Smokies seasonal road schedule (2026 season)](https://www.nps.gov/grsm/planyourvisit/seasonalroads.htm)
-- **Info:** Parking tags are sold at The Great Smokies Welcome Center in Townsend, Cades Cove Visitor Center (closed Christmas Day), the Tremont Institute store, and online. Cades Cove Campground is open year-round. Sources: [NPS Great Smoky Mountains fees & passes](https://www.nps.gov/grsm/planyourvisit/fees.htm); [Smokies current conditions & trail closures](https://www.nps.gov/grsm/planyourvisit/conditions.htm)
+- **Open:** Cades Cove Loop Road: open sunrise to sunset daily, weather permitting. Sources: [Smokies seasonal road schedule (2027 season)](https://www.nps.gov/grsm/planyourvisit/seasonalroads.htm)
+- **Closed:** Rich Mountain Road and Parson Branch Road (out of Cades Cove) are closed for the season. Forge Creek Road closes Dec 31 (subject to earlier closures for snow, ice or mud) and is scheduled to reopen Mar 5, 2027. Sources: [NPS Great Smoky Mountains alerts (NPS Data API, fetched Dec 28)](https://www.nps.gov/grsm/planyourvisit/conditions.htm); [Smokies seasonal road schedule (2027 season)](https://www.nps.gov/grsm/planyourvisit/seasonalroads.htm)
+- **Info:** Parking tags are sold at The Great Smokies Welcome Center in Townsend, Cades Cove Visitor Center, the Tremont Institute store, and online. Cades Cove Campground is open year-round. Sources: [NPS Great Smoky Mountains fees & passes](https://www.nps.gov/grsm/planyourvisit/fees.htm); [Smokies current conditions & trail closures](https://www.nps.gov/grsm/planyourvisit/conditions.htm)
 
-**Entrance fee:** No entrance fee. A parking tag is required for any vehicle parked more than 15 minutes: daily $5, weekly $15, annual $40. America the Beautiful passes are not accepted in place of a tag. Sources: [NPS Great Smoky Mountains alerts (NPS Data API, fetched Dec 21)](https://www.nps.gov/grsm/planyourvisit/conditions.htm); [NPS Great Smoky Mountains fees & passes](https://www.nps.gov/grsm/planyourvisit/fees.htm)
+**Entrance fee:** No entrance fee. A parking tag is required for any vehicle parked more than 15 minutes: daily $5, weekly $15, annual $40. America the Beautiful passes are not accepted in place of a tag. Sources: [NPS Great Smoky Mountains alerts (NPS Data API, fetched Dec 28)](https://www.nps.gov/grsm/planyourvisit/conditions.htm); [NPS Great Smoky Mountains fees & passes](https://www.nps.gov/grsm/planyourvisit/fees.htm)
 
 ## Forecast near the Townsend Entrance
 
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 57°F | Sunny | 0 to 5 mph |
-| Tonight | 35°F | Clear | 0 mph |
-| Tuesday | 63°F | Sunny | 5 mph |
-| Tuesday Night | 48°F | Mostly Cloudy then Rain Showers | 10 to 20 mph |
-| Wednesday | 64°F | Showers And Thunderstorms | 15 to 20 mph |
-| Wednesday Night | 38°F | Showers And Thunderstorms | 10 to 15 mph |
-| Thursday | 44°F | Chance Rain Showers then Slight Chance Rain And Snow Showers | 10 to 15 mph |
-| Thursday Night | 25°F | Slight Chance Rain And Snow Showers then Mostly Cloudy | 10 mph |
+| This Afternoon | 43°F | Cloudy | 5 mph |
+| Tonight | 28°F | Mostly Cloudy | 0 to 5 mph |
+| Tuesday | 39°F | Rain And Snow Showers | 0 to 10 mph |
+| Tuesday Night | 26°F | Chance Snow Showers | 0 to 5 mph |
+| Wednesday | 44°F | Mostly Sunny | 0 to 5 mph |
+| Wednesday Night | 27°F | Partly Cloudy | 0 mph |
+| Thursday | 50°F | Sunny | 0 mph |
+| Thursday Night | 31°F | Mostly Clear then Slight Chance Rain And Snow Showers | 0 mph |
 
-Snapshot from the National Weather Service, fetched Dec 21, 2026. Live forecast: https://forecast.weather.gov/MapClick.php?lat=35.659&lon=-83.711
+Snapshot from the National Weather Service, fetched Dec 28, 2026. Live forecast: https://forecast.weather.gov/MapClick.php?lat=35.659&lon=-83.711
 
 ## What actually matters here this season
 
@@ -36,14 +36,14 @@ The goal is a good trip, not a scary one. These are the hazards NPS highlights f
 
 - **Bear jams in Cades Cove.** Cades Cove is one of the park's best places to see bears, and one of the easiest places to get too close. Approaching within 50 yards is illegal. Use pull-offs and don't stop in the road. Sources: [News release: View elk and black bears safely this fall (Sep 14, 2026)](https://www.nps.gov/grsm/learn/news/great-smoky-mountains-national-park-reminds-visitors-to-view-elk-and-black-bears-safely-this-fall.htm); [Smokies black bears](https://www.nps.gov/grsm/learn/nature/black-bears.htm)
   - In GOES: Wildlife Encounters: location-specific risk indicators for bears and other dangerous animals
-- **Wet midweek, freezing mornings in the cove.** NWS forecast for Townsend: sunny Monday–Tuesday (highs 57–63°F), showers and thunderstorms Tuesday night through Wednesday night, colder Thursday with a slight chance of rain and snow showers (low 25°F), then mostly sunny Christmas Day (high 38°F) and Saturday (48°F), with slight snow-shower chances Saturday night and Sunday. Sources: [National Weather Service point forecasts (api.weather.gov, fetched Dec 21)](https://www.weather.gov/)
+- **Early-week snow showers and freezing mornings.** NWS forecast for Townsend: cloudy Monday, rain and snow showers Tuesday (high 39°F, low 26°F Tuesday night), mostly sunny Wednesday and sunny Thursday, chances of rain and snow showers Friday and Saturday, then partly sunny Sunday (high 55°F). Sources: [National Weather Service point forecasts (api.weather.gov, fetched Dec 28)](https://www.weather.gov/)
   - In GOES: Environmental Health: hypothermia and frostbite assessments
 - **Little River's slick rocks.** Wet rocks and cold water make the Little River a fall and hypothermia risk. NPS links to USGS gauges for current flow. Sources: [Smokies current conditions & trail closures](https://www.nps.gov/grsm/planyourvisit/conditions.htm)
   - In GOES: Offline interactive health assessment + 50+ visual how-to guides
 
 ## Checklist for the Townsend Entrance
 
-- [ ] **Parking tag before Cades Cove** — Required for stops over 15 minutes; visitor centers are closed Christmas Day.
+- [ ] **Parking tag before Cades Cove** — Required for stops over 15 minutes; buy online or at a visitor center.
 - [ ] **Time Cades Cove for daylight** — The loop is open sunrise to sunset.
 - [ ] **Download GOES in Townsend** — Before you head up Little River Road.
 
@@ -55,15 +55,16 @@ Follow official NPS rules, posted closures and ranger instructions. They overrid
   - In GOES: Wildlife Encounters: location-specific risk indicators for bears and other dangerous animals
 - **Elk.** It's illegal to approach elk within 25 yards (75 ft). Give elk plenty of space around Oconaluftee and Cataloochee, and obey any posted closures. Sources: [News release: View elk and black bears safely this fall (Sep 14, 2026)](https://www.nps.gov/grsm/learn/news/great-smoky-mountains-national-park-reminds-visitors-to-view-elk-and-black-bears-safely-this-fall.htm); [News release: Approaching elk is dangerous and illegal (Oct 7, 2026)](https://www.nps.gov/grsm/learn/news/great-smoky-mountains-national-park-reminds-visitors-approaching-elk-is-both-dangerous-and-illegal.htm)
   - In GOES: Wildlife Encounters: location-specific risk indicators for dangerous animals
-- **Wet cold and fast-changing mountain weather.** Temperatures can vary 10–20°F between base and summit, and clear skies lower down don't guarantee the same up high. This week Newfound Gap is forecast with rain Tuesday night through Wednesday night (winds 15–30 mph), a sharp cooldown Thursday with slight chances of light snow and a low of 17°F Thursday night (high 26°F Christmas Day), and highs 26–53°F overall; wet clothes plus wind on a ridge can chill you fast. Sources: [NPS Data API (parks, operating hours, fees)](https://www.nps.gov/subjects/developer/api-documentation.htm); [National Weather Service point forecasts (api.weather.gov, fetched Dec 21)](https://www.weather.gov/)
+- **Wet cold and fast-changing mountain weather.** Temperatures can vary 10–20°F between base and summit, and clear skies lower down don't guarantee the same up high. This week Newfound Gap is forecast with patchy fog Monday night and Tuesday, a chance of light snow Tuesday (low 19°F Tuesday night), sunny weather Wednesday and Thursday, more chances of light snow Friday and Saturday, and highs 29–46°F overall; wet clothes plus wind on a ridge can chill you fast. Sources: [NPS Data API (parks, operating hours, fees)](https://www.nps.gov/subjects/developer/api-documentation.htm); [National Weather Service point forecasts (api.weather.gov, fetched Dec 28)](https://www.weather.gov/)
   - In GOES: Environmental Health: hypothermia and frostbite assessments
 - **GPS and no signal.** NPS warns that GPS units may send drivers the wrong way on one-way roads or to dead ends, and points mobile users to offline maps for areas without cell service. Sources: [Smokies directions & GPS warning](https://www.nps.gov/grsm/planyourvisit/directions.htm)
   - In GOES: 125+ extreme weather alerts
 
 ## All active Great Smoky Mountains NPS alerts
 
-From the NPS Data API, fetched Dec 21, 2026. Live: https://www.nps.gov/grsm/planyourvisit/conditions.htm
+From the NPS Data API, fetched Dec 28, 2026. Live: https://www.nps.gov/grsm/planyourvisit/conditions.htm
 
+- **[Park Closure] Temporary Road Closures.** US Hwy 441/Newfound Gap Road is closed due to snow and ice. (https://www.nps.gov/grsm/planyourvisit/conditions.htm)
 - **[Park Closure] Seasonal road closures.** Kuwohi Road, Roaring Fork Motor Nature Trail, Little Greenbrier Road, Heintooga Ridge Road, Parson Branch Road, and Rich Mountain Road are closed for the season. (https://www.nps.gov/grsm/planyourvisit/seasonalroads.htm)
 - **[Park Closure] Park Headquarters Road is closed.** Park Headquarters Road is closed due to rehabilitation work on the Sugarlands water and wastewater systems.
 - **[Park Closure] Straight Fork and the one-way section of Balsam Mountain Road closed..** Straight Fork and the one-way section of Balsam Mountain Road (Heintooga Round-Bottom Road) are closed. (https://www.nps.gov/grsm/planyourvisit/seasonalroads.htm)
@@ -73,7 +74,7 @@ From the NPS Data API, fetched Dec 21, 2026. Live: https://www.nps.gov/grsm/plan
 
 **When signal drops, GOES steps in.** Cades Cove bears, cold mornings and slick river rock. Download GOES in Townsend so its offline wildlife and cold-weather guidance travels with you.
 
-GOES — Outdoor Health & Safety is your outdoor safety companion: an offline interactive health assessment, 50+ visual how-to guides, 200+ prevention tips across 60+ medical topics, and location-specific risk indicators (wildlife, cold, heat, altitude, ticks, poisonous plants, UV, smoke). Built by wilderness medicine physicians: founded by wilderness medicine doctors; Chief Medical Officer Dr. Colin Little, MD, FAWM.
+GOES — Outdoor Health & Safety is your outdoor safety companion: an offline interactive health assessment, 50+ visual how-to guides, 200+ prevention tips across 60+ medical topics, and location-specific risk indicators (wildlife, cold, heat, altitude, ticks, poisonous plants, UV, smoke). Built by wilderness medicine physicians: founded by wilderness medicine doctors.
 
 - iOS (App Store): https://apps.apple.com/us/app/goes-outdoor-health-safety/id1576527901?ct=parkready_agent_feed&mt=8
 - Android (Google Play): https://play.google.com/store/apps/details?id=com.goes.mobile&referrer=utm_source%3Dagent_feed%26utm_medium%3Dagent%26utm_campaign%3Dparkready%26utm_content%3Dmarkdown
@@ -83,22 +84,23 @@ Free to download. Premium features need a monthly or annual subscription after a
 
 ## Other Great Smoky Mountains entrances
 
-- [Gatlinburg Entrance (Sugarlands)](https://parks.goes.health/parks/great-smoky-mountains/gatlinburg-entrance.md): Open — primary roads clear
-- [Cherokee Entrance (Oconaluftee)](https://parks.goes.health/parks/great-smoky-mountains/cherokee-entrance.md): Open — elk area
+- [Gatlinburg Entrance (Sugarlands)](https://parks.goes.health/parks/great-smoky-mountains/gatlinburg-entrance.md): Limited — US-441 closed for snow and ice
+- [Cherokee Entrance (Oconaluftee)](https://parks.goes.health/parks/great-smoky-mountains/cherokee-entrance.md): Limited — US-441 closed for snow and ice
 - [Great Smoky Mountains overview, closures and park-wide risks](https://parks.goes.health/parks/great-smoky-mountains/index.md)
 
 ## Sources
 
-Fetched Mon Dec 21, 2026, about 9 am Pacific. We don't publish wait times, wildlife sightings or conditions we can't source.
+Fetched Mon Dec 28, 2026, about 9 am Pacific. We don't publish wait times, wildlife sightings or conditions we can't source.
 
 - [NPS Data API (parks, operating hours, fees)](https://www.nps.gov/subjects/developer/api-documentation.htm)
-- [Smokies seasonal road schedule (2026 season)](https://www.nps.gov/grsm/planyourvisit/seasonalroads.htm)
-- [NPS Great Smoky Mountains alerts (NPS Data API, fetched Dec 21)](https://www.nps.gov/grsm/planyourvisit/conditions.htm)
+- [Smokies seasonal road schedule (2027 season)](https://www.nps.gov/grsm/planyourvisit/seasonalroads.htm)
+- [NPS Great Smoky Mountains alerts (NPS Data API, fetched Dec 28)](https://www.nps.gov/grsm/planyourvisit/conditions.htm)
 - [NPS Great Smoky Mountains fees & passes](https://www.nps.gov/grsm/planyourvisit/fees.htm)
 - [Smokies current conditions & trail closures](https://www.nps.gov/grsm/planyourvisit/conditions.htm)
 - [News release: View elk and black bears safely this fall (Sep 14, 2026)](https://www.nps.gov/grsm/learn/news/great-smoky-mountains-national-park-reminds-visitors-to-view-elk-and-black-bears-safely-this-fall.htm)
 - [Smokies black bears](https://www.nps.gov/grsm/learn/nature/black-bears.htm)
-- [National Weather Service point forecasts (api.weather.gov, fetched Dec 21)](https://www.weather.gov/)
+- [National Weather Service point forecasts (api.weather.gov, fetched Dec 28)](https://www.weather.gov/)
+- [Smokies operating hours & seasons](https://www.nps.gov/grsm/planyourvisit/hours.htm)
 - [News release: Bullhead Trail reopens (Nov 19, 2026)](https://www.nps.gov/grsm/learn/news/great-smoky-mountains-national-park-reopens-rehabilitated-bullhead-trail.htm)
 - [News release: Approaching elk is dangerous and illegal (Oct 7, 2026)](https://www.nps.gov/grsm/learn/news/great-smoky-mountains-national-park-reminds-visitors-approaching-elk-is-both-dangerous-and-illegal.htm)
 - [Smokies directions & GPS warning](https://www.nps.gov/grsm/planyourvisit/directions.htm)
@@ -108,4 +110,4 @@ Fetched Mon Dec 21, 2026, about 9 am Pacific. We don't publish wait times, wildl
 
 *GOES provides guidance. It is not a substitute for professional medical care. ParkReady Guides is not affiliated with or endorsed by the National Park Service. Always follow official NPS rules, posted closures and ranger instructions. Conditions change quickly; check the linked NPS pages before you go. In an emergency, call 911.*
 
-ParkReady Guides by GOES Health · Week of Dec 21–27, 2026 · facts fetched Dec 21, 2026 from NPS and NWS. Agent overview: https://parks.goes.health/llms.txt · Conditions feed (JSON): https://parks.goes.health/conditions.json
+ParkReady Guides by GOES Health · Week of Dec 28, 2026 – Jan 3, 2027 · facts fetched Dec 28, 2026 from NPS and NWS. Agent overview: https://parks.goes.health/llms.txt · Conditions feed (JSON): https://parks.goes.health/conditions.json

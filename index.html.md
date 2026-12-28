@@ -1,6 +1,6 @@
 # What's open this week — and what to know before you go.
 
-> ParkReady Guides by GOES Health · Week of Dec 21–27, 2026. Weekly entrance briefings for 6 of America's busiest national parks (17 open entrances): which entrances are open, this week's official closures and weather, and what to prepare for at that entrance and season. Every fact links to the National Park Service or National Weather Service page it came from.
+> ParkReady Guides by GOES Health · Week of Dec 28, 2026 – Jan 3, 2027. Weekly entrance briefings for 6 of America's busiest national parks (17 open entrances): which entrances are open, this week's official closures and weather, and what to prepare for at that entrance and season. Every fact links to the National Park Service or National Weather Service page it came from.
 
 HTML version: https://parks.goes.health/
 
@@ -18,44 +18,44 @@ WY · MT · ID · Winter season is underway: guided snowmobiles and snowcoaches 
 
 ### [Yosemite National Park](https://parks.goes.health/parks/yosemite/index.md)
 
-CA · Winter Storm Warning Monday with snow across the approaches; clear and cold midweek, then more snow and rain for Christmas weekend.
+CA · A wet, snowy week with a Flood Watch and a Winter Storm Watch; the three main west-side entrances are listed as open.
 
 - [Arch Rock Entrance](https://parks.goes.health/parks/yosemite/arch-rock-entrance.md): Open — Hwy 140 / El Portal Road
-- [Big Oak Flat Entrance](https://parks.goes.health/parks/yosemite/big-oak-flat-entrance.md): Open — Winter Storm Warning Mon
-- [South Entrance](https://parks.goes.health/parks/yosemite/south-entrance.md): Open — Winter Storm Warning Mon
+- [Big Oak Flat Entrance](https://parks.goes.health/parks/yosemite/big-oak-flat-entrance.md): Open — Flood Watch to Sat
+- [South Entrance](https://parks.goes.health/parks/yosemite/south-entrance.md): Open — Winter Storm Watch Tue–Fri
 - [Hetch Hetchy Entrance](https://parks.goes.health/parks/yosemite/hetch-hetchy-entrance.md): Daylight only — closes for snow
-- Closed / limited: Tioga Pass Entrance (Hwy 120 east, from Lee Vining); Glacier Point Road
+- Closed / limited: Tioga Pass Entrance (Hwy 120 east, from Lee Vining); Glacier Point Road beyond Badger Pass
 
 ### [Grand Canyon National Park](https://parks.goes.health/parks/grand-canyon/index.md)
 
-AZ · The South Rim is open 24/7 with lodging back; windy with rain and snow showers Monday, then cold and sunny through Christmas weekend.
+AZ · The South Rim is open 24/7 with lodging back; dry early in the week, then rain and snow showers for the New Year's weekend.
 
-- [South Entrance](https://parks.goes.health/parks/grand-canyon/south-entrance.md): Open 24/7 — Wind Advisory Mon
-- [Desert View (East) Entrance](https://parks.goes.health/parks/grand-canyon/desert-view-east-entrance.md): Open 24/7 — Wind Advisory Mon
+- [South Entrance](https://parks.goes.health/parks/grand-canyon/south-entrance.md): Open 24/7
+- [Desert View (East) Entrance](https://parks.goes.health/parks/grand-canyon/desert-view-east-entrance.md): Open 24/7
 - [North Rim Entrance](https://parks.goes.health/parks/grand-canyon/north-rim-entrance.md): Closed for winter (since Nov 30)
 - Closed / limited: North Rim Entrance (SR 67); Phantom Ranch, Bright Angel Campground, Black & Silver bridges, entire North Kaibab Trail
 
 ### [Great Smoky Mountains National Park](https://parks.goes.health/parks/great-smoky-mountains/index.md)
 
-TN · NC · Primary roads are open (US-441 tree work wrapped Dec 18); sunny and mild early, rain Wednesday, then a crisp Christmas Day.
+TN · NC · US-441/Newfound Gap Road is temporarily closed for snow and ice; Forge Creek Road closes for the season Dec 31.
 
-- [Gatlinburg Entrance (Sugarlands)](https://parks.goes.health/parks/great-smoky-mountains/gatlinburg-entrance.md): Open — primary roads clear
-- [Townsend Entrance](https://parks.goes.health/parks/great-smoky-mountains/townsend-entrance.md): Open — rain Wed, crisp Christmas
-- [Cherokee Entrance (Oconaluftee)](https://parks.goes.health/parks/great-smoky-mountains/cherokee-entrance.md): Open — elk area
-- Closed / limited: Seasonal secondary roads
+- [Gatlinburg Entrance (Sugarlands)](https://parks.goes.health/parks/great-smoky-mountains/gatlinburg-entrance.md): Limited — US-441 closed for snow and ice
+- [Townsend Entrance](https://parks.goes.health/parks/great-smoky-mountains/townsend-entrance.md): Open — Cades Cove & Little River
+- [Cherokee Entrance (Oconaluftee)](https://parks.goes.health/parks/great-smoky-mountains/cherokee-entrance.md): Limited — US-441 closed for snow and ice
+- Closed / limited: Newfound Gap Road (US-441); Seasonal secondary roads
 
 ### [Zion National Park](https://parks.goes.health/parks/zion/index.md)
 
-UT · Drive the Scenic Drive through Christmas Day; shuttles resume Saturday, Dec 26. Light snow Monday, then sunny all week.
+UT · Shuttles run through Saturday, Jan 2; drive the Scenic Drive on Sunday, Jan 3. Dry start, then rain and snow for the weekend.
 
-- [South Entrance](https://parks.goes.health/parks/zion/south-entrance.md): Open — shuttles resume Sat Dec 26
+- [South Entrance](https://parks.goes.health/parks/zion/south-entrance.md): Open — shuttles through Sat Jan 2
 - [East Entrance](https://parks.goes.health/parks/zion/east-entrance.md): Open — Zion–Mt. Carmel Highway
 - [Kolob Canyons Entrance](https://parks.goes.health/parks/zion/kolob-canyons-entrance.md): Open — may close for snow or ice
 - Closed / limited: Lava Point and West Rim Trailhead road; Hidden Canyon / Observation Point from Zion Canyon
 
 ### [Glacier National Park](https://parks.goes.health/parks/glacier/index.md)
 
-MT · Going-to-the-Sun Road is now closed at Lake McDonald Lodge (west) and Rising Sun (east); winter storm advisories and snow this week.
+MT · Going-to-the-Sun Road is closed for the season at Lake McDonald Lodge (west) and Rising Sun (east); frosty mornings and chances of snow this week.
 
 - [West Entrance](https://parks.goes.health/parks/glacier/west-entrance.md): Open — road to Lake McDonald Lodge
 - [St. Mary Entrance](https://parks.goes.health/parks/glacier/st-mary-entrance.md): Open — road to Rising Sun
@@ -76,7 +76,7 @@ Each week we pull official alerts and operating hours from the NPS Data API, rea
 
 **When signal drops, GOES steps in.** Many park entrances are the last reliable signal you'll have. Download GOES at the gate so its medical assessment, how-to guides and prevention tips work with zero bars.
 
-GOES — Outdoor Health & Safety is your outdoor safety companion: an offline interactive health assessment, 50+ visual how-to guides, 200+ prevention tips across 60+ medical topics, and location-specific risk indicators (wildlife, cold, heat, altitude, ticks, poisonous plants, UV, smoke). Built by wilderness medicine physicians: founded by wilderness medicine doctors; Chief Medical Officer Dr. Colin Little, MD, FAWM.
+GOES — Outdoor Health & Safety is your outdoor safety companion: an offline interactive health assessment, 50+ visual how-to guides, 200+ prevention tips across 60+ medical topics, and location-specific risk indicators (wildlife, cold, heat, altitude, ticks, poisonous plants, UV, smoke). Built by wilderness medicine physicians: founded by wilderness medicine doctors.
 
 - iOS (App Store): https://apps.apple.com/us/app/goes-outdoor-health-safety/id1576527901?ct=parkready_agent_feed&mt=8
 - Android (Google Play): https://play.google.com/store/apps/details?id=com.goes.mobile&referrer=utm_source%3Dagent_feed%26utm_medium%3Dagent%26utm_campaign%3Dparkready%26utm_content%3Dmarkdown
@@ -88,4 +88,4 @@ Free to download. Premium features need a monthly or annual subscription after a
 
 *GOES provides guidance. It is not a substitute for professional medical care. ParkReady Guides is not affiliated with or endorsed by the National Park Service. Always follow official NPS rules, posted closures and ranger instructions. Conditions change quickly; check the linked NPS pages before you go. In an emergency, call 911.*
 
-ParkReady Guides by GOES Health · Week of Dec 21–27, 2026 · facts fetched Dec 21, 2026 from NPS and NWS. Agent overview: https://parks.goes.health/llms.txt · Conditions feed (JSON): https://parks.goes.health/conditions.json
+ParkReady Guides by GOES Health · Week of Dec 28, 2026 – Jan 3, 2027 · facts fetched Dec 28, 2026 from NPS and NWS. Agent overview: https://parks.goes.health/llms.txt · Conditions feed (JSON): https://parks.goes.health/conditions.json

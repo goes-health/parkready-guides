@@ -1,29 +1,29 @@
 # Zion National Park this week
 
-> Week of Dec 21–27, 2026 · UT · Drive the Scenic Drive through Christmas Day; shuttles resume Saturday, Dec 26. Light snow Monday, then sunny all week. Facts fetched Dec 21, 2026 from official NPS and NWS sources.
+> Week of Dec 28, 2026 – Jan 3, 2027 · UT · Shuttles run through Saturday, Jan 2; drive the Scenic Drive on Sunday, Jan 3. Dry start, then rain and snow for the weekend. Facts fetched Dec 28, 2026 from official NPS and NWS sources.
 
 HTML version: https://parks.goes.health/parks/zion/
 
-Zion is open 24/7 year-round, and shuttle rules switch over this weekend: there's no shuttle service through Friday, Dec 25 (you can drive the Zion Canyon Scenic Drive in your own car, though NPS may temporarily close it if parking fills), and free shuttles resume Saturday, Dec 26 through Jan 2 (first bus 8 am; last bus out of Temple of Sinawava 5:45 pm). NPS has lifted the recent closure alerts for Weeping Rock Trail and Watchman Trail; the road to Lava Point and the West Rim Trailhead remains closed for snow, and Hidden Canyon remains closed from a past rockfall. UDOT's fiber work on SR-9 continues at the south end of Springdale with daytime one-way traffic and minor delays through Wednesday, Dec 23, then pauses Dec 24–27 for the holiday. NWS forecasts light snow likely Monday and Monday night across the park, then sunny, dry weather Tuesday through Sunday (Springdale highs 41–59°F, lows down to 19°F midweek). The Narrows closes whenever NWS issues a Flash Flood Warning or the Virgin River tops 150 cfs. Sources: [Zion Canyon shuttle schedule](https://www.nps.gov/zion/planyourvisit/zion-canyon-shuttle-system.htm); [Zion operating hours & facility hours](https://www.nps.gov/zion/planyourvisit/hours.htm); [NPS Zion alerts (NPS Data API, fetched Dec 21)](https://www.nps.gov/zion/planyourvisit/conditions.htm); [UDOT Zion Canyon fiber project: construction update (Dec 17, 2026)](https://udotinput.utah.gov/ziontechnology); [National Weather Service point forecasts (api.weather.gov, fetched Dec 21)](https://www.weather.gov/); [Zion Current Conditions](https://www.nps.gov/zion/planyourvisit/conditions.htm)
+Zion is open 24/7 year-round, including New Year's Day. Free shuttles are running now through Saturday, Jan 2 (first bus 8 am; last bus out of Temple of Sinawava 5:45 pm), and the Zion Canyon Scenic Drive is shuttle-only during that time. There's no shuttle service after Jan 2, so on Sunday, Jan 3 you can drive the Scenic Drive in your own car, though NPS may temporarily close it if parking fills. The road to Lava Point and the West Rim Trailhead remains closed for snow, and Hidden Canyon remains closed from a past rockfall. UDOT scheduled its SR-9 fiber work to resume Monday, Dec 28, then pause Thursday, Dec 31 through Sunday, Jan 3, resuming Monday, Jan 4. NWS forecasts dry weather Monday and Tuesday, chances of rain and snow Wednesday and Thursday, then rain and snow Friday night and Saturday before mostly sunny skies Sunday (Springdale highs 48–59°F, lows down to 28°F Sunday night). The Narrows closes whenever NWS issues a Flash Flood Warning or the Virgin River tops 150 cfs. Sources: [Zion Canyon shuttle schedule](https://www.nps.gov/zion/planyourvisit/zion-canyon-shuttle-system.htm); [Zion operating hours & facility hours](https://www.nps.gov/zion/planyourvisit/hours.htm); [NPS Zion alerts (NPS Data API, fetched Dec 28)](https://www.nps.gov/zion/planyourvisit/conditions.htm); [UDOT Zion Canyon fiber project: construction update (Dec 17, 2026)](https://udotinput.utah.gov/ziontechnology); [National Weather Service point forecasts (api.weather.gov, fetched Dec 28)](https://www.weather.gov/); [Zion Current Conditions](https://www.nps.gov/zion/planyourvisit/conditions.htm)
 
 ## Entrances open this week
 
-- [South Entrance](https://parks.goes.health/parks/zion/south-entrance.md) (Springdale, UT (SR-9)): **Open — shuttles resume Sat Dec 26**. The South Entrance at Springdale leads to the Zion Canyon Visitor Center, where shuttles leave for the Zion Canyon Scenic Drive, the Riverside Walk and The Narrows.
+- [South Entrance](https://parks.goes.health/parks/zion/south-entrance.md) (Springdale, UT (SR-9)): **Open — shuttles through Sat Jan 2**. The South Entrance at Springdale leads to the Zion Canyon Visitor Center, where shuttles leave for the Zion Canyon Scenic Drive, the Riverside Walk and The Narrows.
 - [East Entrance](https://parks.goes.health/parks/zion/east-entrance.md) (Mt. Carmel Junction, UT (SR-9)): **Open — Zion–Mt. Carmel Highway**. The East Entrance west of Mt. Carmel Junction starts the Zion–Mt. Carmel Highway: slickrock country, the Canyon Overlook Trail, and the historic tunnel down to Zion Canyon.
 - [Kolob Canyons Entrance](https://parks.goes.health/parks/zion/kolob-canyons-entrance.md) (I-15 Exit 40 (near Cedar City)): **Open — may close for snow or ice**. Kolob Canyons is Zion's quieter northwest district, at I-15 Exit 40, 17 miles south of Cedar City and about an hour from Zion Canyon. A five-mile scenic drive leads to viewpoints and wilderness trails.
 
 ## Closed or limited this week
 
-- **Lava Point and West Rim Trailhead road.** Regular seasonal closure for snow; Lava Point Overlook is also closed. NPS will lift it when the snow melts. Sources: [NPS Zion alerts (NPS Data API, fetched Dec 21)](https://www.nps.gov/zion/planyourvisit/conditions.htm)
+- **Lava Point and West Rim Trailhead road.** Regular seasonal closure for snow; Lava Point Overlook is also closed. NPS will lift it when the snow melts. Sources: [NPS Zion alerts (NPS Data API, fetched Dec 28)](https://www.nps.gov/zion/planyourvisit/conditions.htm)
 - **Hidden Canyon / Observation Point from Zion Canyon.** The East Rim Trail is partially closed by a large rockfall: Hidden Canyon is closed, and Observation Point can only be reached from the east. Sources: [Zion Current Conditions](https://www.nps.gov/zion/planyourvisit/conditions.htm)
 
 **Entrance fee:** Private vehicle $35. Non-US residents 16+ pay an additional $100 nonresident fee unless entering with an annual / America the Beautiful pass. Angels Landing requires a separate permit. Sources: [NPS Zion fees & passes](https://www.nps.gov/zion/planyourvisit/fees.htm); [NPS Data API (parks, operating hours, fees)](https://www.nps.gov/subjects/developer/api-documentation.htm); [Angels Landing permits](https://www.nps.gov/zion/planyourvisit/angels-landing-hiking-permits.htm)
 
 ## What matters in Zion right now
 
-- **Flash floods.** Flash floods can happen at any time in Zion, carrying trees and boulders. The Narrows closes when flow exceeds 150 cfs or when NWS issues a Flash Flood Warning. After Monday's light snow, Tuesday through Sunday look sunny and dry, but conditions upstream can change, so check the forecast the morning you go. Sources: [Zion safety: flash floods, cliffs, hypothermia, water](https://www.nps.gov/zion/planyourvisit/safety.htm); [Zion Current Conditions](https://www.nps.gov/zion/planyourvisit/conditions.htm); [National Weather Service point forecasts (api.weather.gov, fetched Dec 21)](https://www.weather.gov/)
+- **Flash floods.** Flash floods can happen at any time in Zion, carrying trees and boulders. The Narrows closes when flow exceeds 150 cfs or when NWS issues a Flash Flood Warning. NWS forecasts dry weather Monday and Tuesday, then chances of rain and snow Wednesday through Saturday, with rain and snow Friday night and Saturday; conditions upstream can change, so check the forecast the morning you go. Sources: [Zion safety: flash floods, cliffs, hypothermia, water](https://www.nps.gov/zion/planyourvisit/safety.htm); [Zion Current Conditions](https://www.nps.gov/zion/planyourvisit/conditions.htm); [National Weather Service point forecasts (api.weather.gov, fetched Dec 28)](https://www.weather.gov/)
   - In GOES: 125+ extreme weather alerts
-- **Toxic cyanobacteria.** Don't drink water from rivers, streams or pools, and don't submerge your head in them. Use potable water, and treat spring water only as a last resort. Sources: [Zion toxic cyanobacteria advisory](https://www.nps.gov/zion/planyourvisit/toxic-cyanobacteria-bloom-in-the-virgin-river-and-the-streams-of-zion-national-park.htm); [NPS Zion alerts (NPS Data API, fetched Dec 21)](https://www.nps.gov/zion/planyourvisit/conditions.htm)
+- **Toxic cyanobacteria.** Don't drink water from rivers, streams or pools, and don't submerge your head in them. Use potable water, and treat spring water only as a last resort. Sources: [Zion toxic cyanobacteria advisory](https://www.nps.gov/zion/planyourvisit/toxic-cyanobacteria-bloom-in-the-virgin-river-and-the-streams-of-zion-national-park.htm); [NPS Zion alerts (NPS Data API, fetched Dec 28)](https://www.nps.gov/zion/planyourvisit/conditions.htm)
   - In GOES: Offline interactive health assessment + 50+ visual how-to guides
 - **Hypothermia in the canyons.** NPS: hypothermia is a major hazard in narrow canyons, and immersion in water is the fastest way to lose body heat. Avoid cotton and eat before you get chilled. Sources: [Zion safety: flash floods, cliffs, hypothermia, water](https://www.nps.gov/zion/planyourvisit/safety.htm)
   - In GOES: Environmental Health: hypothermia and frostbite assessments
@@ -32,7 +32,7 @@ Zion is open 24/7 year-round, and shuttle rules switch over this weekend: there'
 
 ## Active Zion NPS alerts
 
-From the NPS Data API, fetched Dec 21, 2026. Live: https://www.nps.gov/zion/planyourvisit/conditions.htm
+From the NPS Data API, fetched Dec 28, 2026. Live: https://www.nps.gov/zion/planyourvisit/conditions.htm
 
 - **[Park Closure] Road to Lava Point and West Rim Trailhead closed.** This is a regular, seasonal closure, and we will remove this alert when snow melts. Lava Point Overlook is also closed.
 - **[Information] Angels Landing Pilot Permit Program.** All hikers need a permit to hike Angels Landing. Learn why you need a permit and how to get one using the link below. (https://www.nps.gov/zion/planyourvisit/angels-landing-hiking-permits.htm)
@@ -46,7 +46,7 @@ Follow official NPS rules, posted closures and ranger instructions. They overrid
 
 **When signal drops, GOES steps in.** Flash floods, cliff edges, cold water that causes hypothermia, and toxic cyanobacteria in the river. GOES carries offline guidance for all of these.
 
-GOES — Outdoor Health & Safety is your outdoor safety companion: an offline interactive health assessment, 50+ visual how-to guides, 200+ prevention tips across 60+ medical topics, and location-specific risk indicators (wildlife, cold, heat, altitude, ticks, poisonous plants, UV, smoke). Built by wilderness medicine physicians: founded by wilderness medicine doctors; Chief Medical Officer Dr. Colin Little, MD, FAWM.
+GOES — Outdoor Health & Safety is your outdoor safety companion: an offline interactive health assessment, 50+ visual how-to guides, 200+ prevention tips across 60+ medical topics, and location-specific risk indicators (wildlife, cold, heat, altitude, ticks, poisonous plants, UV, smoke). Built by wilderness medicine physicians: founded by wilderness medicine doctors.
 
 - iOS (App Store): https://apps.apple.com/us/app/goes-outdoor-health-safety/id1576527901?ct=parkready_agent_feed&mt=8
 - Android (Google Play): https://play.google.com/store/apps/details?id=com.goes.mobile&referrer=utm_source%3Dagent_feed%26utm_medium%3Dagent%26utm_campaign%3Dparkready%26utm_content%3Dmarkdown
@@ -58,9 +58,9 @@ Free to download. Premium features need a monthly or annual subscription after a
 
 - [Zion Canyon shuttle schedule](https://www.nps.gov/zion/planyourvisit/zion-canyon-shuttle-system.htm)
 - [Zion operating hours & facility hours](https://www.nps.gov/zion/planyourvisit/hours.htm)
-- [NPS Zion alerts (NPS Data API, fetched Dec 21)](https://www.nps.gov/zion/planyourvisit/conditions.htm)
+- [NPS Zion alerts (NPS Data API, fetched Dec 28)](https://www.nps.gov/zion/planyourvisit/conditions.htm)
 - [UDOT Zion Canyon fiber project: construction update (Dec 17, 2026)](https://udotinput.utah.gov/ziontechnology)
-- [National Weather Service point forecasts (api.weather.gov, fetched Dec 21)](https://www.weather.gov/)
+- [National Weather Service point forecasts (api.weather.gov, fetched Dec 28)](https://www.weather.gov/)
 - [Zion Current Conditions](https://www.nps.gov/zion/planyourvisit/conditions.htm)
 - [NPS Zion fees & passes](https://www.nps.gov/zion/planyourvisit/fees.htm)
 - [NPS Data API (parks, operating hours, fees)](https://www.nps.gov/subjects/developer/api-documentation.htm)
@@ -77,4 +77,4 @@ Free to download. Premium features need a monthly or annual subscription after a
 
 *GOES provides guidance. It is not a substitute for professional medical care. ParkReady Guides is not affiliated with or endorsed by the National Park Service. Always follow official NPS rules, posted closures and ranger instructions. Conditions change quickly; check the linked NPS pages before you go. In an emergency, call 911.*
 
-ParkReady Guides by GOES Health · Week of Dec 21–27, 2026 · facts fetched Dec 21, 2026 from NPS and NWS. Agent overview: https://parks.goes.health/llms.txt · Conditions feed (JSON): https://parks.goes.health/conditions.json
+ParkReady Guides by GOES Health · Week of Dec 28, 2026 – Jan 3, 2027 · facts fetched Dec 28, 2026 from NPS and NWS. Agent overview: https://parks.goes.health/llms.txt · Conditions feed (JSON): https://parks.goes.health/conditions.json

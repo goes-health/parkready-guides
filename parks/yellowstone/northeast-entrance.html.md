@@ -1,6 +1,6 @@
 # Yellowstone Northeast Entrance: this week
 
-> Week of Dec 21–27, 2026 · Yellowstone National Park · Cooke City & Silver Gate, MT · Status: **Open to cars, reached via Gardiner**. Facts fetched Dec 21, 2026 from official NPS and NWS sources.
+> Week of Dec 28, 2026 – Jan 3, 2027 · Yellowstone National Park · Cooke City & Silver Gate, MT · Status: **Open to cars, reached via Gardiner**. Facts fetched Dec 28, 2026 from official NPS and NWS sources.
 
 HTML version: https://parks.goes.health/parks/yellowstone/northeast-entrance.html
 
@@ -19,16 +19,16 @@ The Northeast Entrance near Silver Gate and Cooke City, Montana sits at the far 
 
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 30°F | Chance Light Snow And Patchy Blowing Snow | 16 to 21 mph |
-| Tonight | 4°F | Chance Light Snow | 7 to 16 mph |
-| Tuesday | 15°F | Chance Light Snow | 7 mph |
-| Tuesday Night | -8°F | Mostly Cloudy | 1 to 6 mph |
-| Wednesday | 11°F | Mostly Sunny | 1 to 6 mph |
-| Wednesday Night | -6°F | Partly Cloudy | 1 to 5 mph |
-| Thursday | 19°F | Partly Sunny then Chance Snow Showers | 1 to 8 mph |
-| Thursday Night | 10°F | Snow Showers Likely | 8 mph |
+| Today | 29°F | Mostly Sunny | 7 mph |
+| Tonight | 16°F | Partly Cloudy | 7 mph |
+| Tuesday | 39°F | Partly Sunny | 2 to 6 mph |
+| Tuesday Night | 14°F | Partly Cloudy | 3 mph |
+| Wednesday | 34°F | Partly Sunny then Snow Showers Likely | 1 to 8 mph |
+| Wednesday Night | 24°F | Snow Showers Likely | 6 mph |
+| Thursday | 38°F | Chance Snow Showers | 3 to 7 mph |
+| Thursday Night | 24°F | Chance Snow Showers | 5 mph |
 
-Snapshot from the National Weather Service, fetched Dec 21, 2026. Live forecast: https://forecast.weather.gov/MapClick.php?lat=45.004&lon=-110.005
+Snapshot from the National Weather Service, fetched Dec 28, 2026. Live forecast: https://forecast.weather.gov/MapClick.php?lat=45.004&lon=-110.005
 
 ## What actually matters here this season
 
@@ -38,7 +38,7 @@ The goal is a good trip, not a scary one. These are the hazards NPS highlights f
   - In GOES: Wildlife Encounters: location-specific risk indicators for dangerous animals
 - **Bear country right up to town.** Hike in a group of 3+, make noise, carry bear spray, and if you find a carcass, leave by the way you came and report it. Sources: [Yellowstone safety: thermal areas, wildlife, bears](https://www.nps.gov/yell/planyourvisit/safety.htm)
   - In GOES: Wildlife Encounters: location-specific risk indicators for bears and other dangerous animals
-- **Remote, cold and far from help.** This week's NWS forecast near Silver Gate: light snow and patchy blowing snow possible Monday into Tuesday, bitterly cold midweek (lows down to -8°F Tuesday night and -6°F Wednesday night), mostly sunny Wednesday, then snow showers likely Thursday night, Christmas Day and Sunday, with highs around 11–31°F. Services in the northeast corner are closed for the winter; the nearest year-round park facilities are back at Mammoth. Sources: [National Weather Service point forecasts (api.weather.gov, fetched Dec 21)](https://www.weather.gov/); [Yellowstone operating dates (updated Dec 15, 2026)](https://www.nps.gov/yell/planyourvisit/hours.htm)
+- **Remote, cold and far from help.** This week's NWS forecast near Silver Gate: mostly sunny Monday and partly sunny Tuesday (lows 14–16°F), snow showers likely Wednesday, then chances of snow showers Thursday through Saturday and partly sunny Sunday, with highs around 29–42°F and lows 14–24°F. Services in the northeast corner are closed for the winter; the nearest year-round park facilities are back at Mammoth. Sources: [National Weather Service point forecasts (api.weather.gov, fetched Dec 28)](https://www.weather.gov/); [Yellowstone operating dates (updated Dec 15, 2026)](https://www.nps.gov/yell/planyourvisit/hours.htm)
   - In GOES: Environmental Health: hypothermia and frostbite assessments
 
 ## Checklist for the Northeast Entrance
@@ -52,7 +52,7 @@ Follow official NPS rules, posted closures and ranger instructions. They overrid
 
 ## Yellowstone park-wide
 
-- **Thermal areas (scald burns).** Burns from thermal features are a common cause of serious injury and death in Yellowstone. Ground that looks solid can be a thin crust over superheated water. Stay on boardwalks, keep kids close, and never touch runoff. More than 20 people have died after entering or falling into hot springs. Biscuit Basin (near Old Faithful) remains closed after the July 2024 hydrothermal explosion. Sources: [Yellowstone safety: thermal areas, wildlife, bears](https://www.nps.gov/yell/planyourvisit/safety.htm); [NPS Yellowstone alerts (NPS Data API, fetched Dec 21)](https://www.nps.gov/yell/planyourvisit/conditions.htm)
+- **Thermal areas (scald burns).** Burns from thermal features are a common cause of serious injury and death in Yellowstone. Ground that looks solid can be a thin crust over superheated water. Stay on boardwalks, keep kids close, and never touch runoff. More than 20 people have died after entering or falling into hot springs. Biscuit Basin (near Old Faithful) remains closed after the July 2024 hydrothermal explosion. Sources: [Yellowstone safety: thermal areas, wildlife, bears](https://www.nps.gov/yell/planyourvisit/safety.htm); [NPS Yellowstone alerts (NPS Data API, fetched Dec 28)](https://www.nps.gov/yell/planyourvisit/conditions.htm)
   - In GOES: Offline interactive health assessment + 50+ visual how-to guides
 - **Bears.** All of Yellowstone is grizzly and black bear country. Stay at least 100 yards from bears and wolves, carry bear spray where you can reach it, hike in groups of 3+, make noise, and avoid carcasses. Since 1970, 91% of people injured by bears in Yellowstone were hiking alone or with one partner. Sources: [Yellowstone safety: thermal areas, wildlife, bears](https://www.nps.gov/yell/planyourvisit/safety.htm)
   - In GOES: Wildlife Encounters: location-specific risk indicators for bears and other dangerous animals
@@ -63,16 +63,16 @@ Follow official NPS rules, posted closures and ranger instructions. They overrid
 
 ## All active Yellowstone NPS alerts
 
-From the NPS Data API, fetched Dec 21, 2026. Live: https://www.nps.gov/yell/planyourvisit/conditions.htm
+From the NPS Data API, fetched Dec 28, 2026. Live: https://www.nps.gov/yell/planyourvisit/conditions.htm
 
 - **[Park Closure] Most Park Roads Open to Guided Oversnow Tours Only.** In winter, most roads are only open to commercially-guided snowcoach and snowmobile tours. The road between the North and Northeast entrances is the only road open year-round to regular vehicles. (https://www.nps.gov/yell/planyourvisit/parkroads.htm)
 - **[Park Closure] Biscuit Basin Closed Due to Hydrothermal Explosion.** The parking lot, boardwalk, and Firehole River at Biscuit Basin, located north of Old Faithful, is closed to all travel until further notice due to the possibility of another event at the site of a hydrothermal explosion that occurred July 23, 2024. (https://www.nps.gov/yell/images/Biscuit_Basin_Closure_Map_20250529_1.png)
 
 ## Get the GOES app before the gate
 
-**When signal drops, GOES steps in.** Wolves, bison and grizzlies in Lamar Valley, subzero nights and closed services. Get GOES before you lose signal so its offline assessment and prevention tips are there if something goes wrong.
+**When signal drops, GOES steps in.** Wolves, bison and grizzlies in Lamar Valley, freezing nights and closed services. Get GOES before you lose signal so its offline assessment and prevention tips are there if something goes wrong.
 
-GOES — Outdoor Health & Safety is your outdoor safety companion: an offline interactive health assessment, 50+ visual how-to guides, 200+ prevention tips across 60+ medical topics, and location-specific risk indicators (wildlife, cold, heat, altitude, ticks, poisonous plants, UV, smoke). Built by wilderness medicine physicians: founded by wilderness medicine doctors; Chief Medical Officer Dr. Colin Little, MD, FAWM.
+GOES — Outdoor Health & Safety is your outdoor safety companion: an offline interactive health assessment, 50+ visual how-to guides, 200+ prevention tips across 60+ medical topics, and location-specific risk indicators (wildlife, cold, heat, altitude, ticks, poisonous plants, UV, smoke). Built by wilderness medicine physicians: founded by wilderness medicine doctors.
 
 - iOS (App Store): https://apps.apple.com/us/app/goes-outdoor-health-safety/id1576527901?ct=parkready_agent_feed&mt=8
 - Android (Google Play): https://play.google.com/store/apps/details?id=com.goes.mobile&referrer=utm_source%3Dagent_feed%26utm_medium%3Dagent%26utm_campaign%3Dparkready%26utm_content%3Dmarkdown
@@ -87,15 +87,15 @@ Free to download. Premium features need a monthly or annual subscription after a
 
 ## Sources
 
-Fetched Mon Dec 21, 2026, about 9 am Pacific. We don't publish wait times, wildlife sightings or conditions we can't source.
+Fetched Mon Dec 28, 2026, about 9 am Pacific. We don't publish wait times, wildlife sightings or conditions we can't source.
 
 - [Yellowstone Park Roads (updated Dec 15, 2026)](https://www.nps.gov/yell/planyourvisit/parkroads.htm)
 - [NPS Data API (parks, operating hours, fees)](https://www.nps.gov/subjects/developer/api-documentation.htm)
 - [Yellowstone operating dates (updated Dec 15, 2026)](https://www.nps.gov/yell/planyourvisit/hours.htm)
 - [Yellowstone safety: thermal areas, wildlife, bears](https://www.nps.gov/yell/planyourvisit/safety.htm)
-- [National Weather Service point forecasts (api.weather.gov, fetched Dec 21)](https://www.weather.gov/)
+- [National Weather Service point forecasts (api.weather.gov, fetched Dec 28)](https://www.weather.gov/)
 - [News release: Yellowstone winter season begins Dec. 15 (Dec 9, 2026)](https://www.nps.gov/yell/learn/news/26028.htm)
-- [NPS Yellowstone alerts (NPS Data API, fetched Dec 21)](https://www.nps.gov/yell/planyourvisit/conditions.htm)
+- [NPS Yellowstone alerts (NPS Data API, fetched Dec 28)](https://www.nps.gov/yell/planyourvisit/conditions.htm)
 - [NPS Yellowstone fees & passes](https://www.nps.gov/yell/planyourvisit/fees.htm)
 - [News release: Most Yellowstone roads and entrances close Nov. 1, 2026 (Oct 21)](https://www.nps.gov/yell/learn/news/26026.htm)
 - [NPS Yellowstone National Park](https://www.nps.gov/yell/index.htm)
@@ -104,4 +104,4 @@ Fetched Mon Dec 21, 2026, about 9 am Pacific. We don't publish wait times, wildl
 
 *GOES provides guidance. It is not a substitute for professional medical care. ParkReady Guides is not affiliated with or endorsed by the National Park Service. Always follow official NPS rules, posted closures and ranger instructions. Conditions change quickly; check the linked NPS pages before you go. In an emergency, call 911.*
 
-ParkReady Guides by GOES Health · Week of Dec 21–27, 2026 · facts fetched Dec 21, 2026 from NPS and NWS. Agent overview: https://parks.goes.health/llms.txt · Conditions feed (JSON): https://parks.goes.health/conditions.json
+ParkReady Guides by GOES Health · Week of Dec 28, 2026 – Jan 3, 2027 · facts fetched Dec 28, 2026 from NPS and NWS. Agent overview: https://parks.goes.health/llms.txt · Conditions feed (JSON): https://parks.goes.health/conditions.json

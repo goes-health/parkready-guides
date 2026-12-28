@@ -1,6 +1,6 @@
 # Glacier West Entrance: this week
 
-> Week of Dec 21–27, 2026 · Glacier National Park · West Glacier, MT (US-2) · Status: **Open — road to Lake McDonald Lodge**. Facts fetched Dec 21, 2026 from official NPS and NWS sources.
+> Week of Dec 28, 2026 – Jan 3, 2027 · Glacier National Park · West Glacier, MT (US-2) · Status: **Open — road to Lake McDonald Lodge**. Facts fetched Dec 28, 2026 from official NPS and NWS sources.
 
 HTML version: https://parks.goes.health/parks/glacier/west-entrance.html
 
@@ -8,8 +8,8 @@ The West Entrance at West Glacier is the park's year-round front door to Apgar V
 
 ## This week at the West Entrance (official conditions)
 
-- **Open:** Going-to-the-Sun Road is open from West Glacier and now closed for the season at Lake McDonald Lodge (moved back from Avalanche Creek). NPS's winter page says the road from West Glacier to Lake McDonald Lodge is plowed year-round, weather permitting. Sources: [NPS Glacier alerts (NPS Data API, fetched Dec 21)](https://www.nps.gov/glac/planyourvisit/conditions.htm); [Glacier: visiting in winter](https://www.nps.gov/glac/planyourvisit/winter.htm)
-- **Heads-up:** NWS has a Winter Weather Advisory until 8 am Tuesday, Dec 22 (Mountain time) and an Avalanche Watch for the West Glacier area. Sources: [National Weather Service point forecasts (api.weather.gov, fetched Dec 21)](https://www.weather.gov/)
+- **Open:** Going-to-the-Sun Road is open from West Glacier and closed for the season at Lake McDonald Lodge. NPS's winter page says the road from West Glacier to Lake McDonald Lodge is plowed year-round, weather permitting. Sources: [NPS Glacier alerts (NPS Data API, fetched Dec 28)](https://www.nps.gov/glac/planyourvisit/conditions.htm); [Glacier: visiting in winter](https://www.nps.gov/glac/planyourvisit/winter.htm)
+- **Heads-up:** NWS forecasts areas of freezing fog Monday and widespread frost Monday through Wednesday in the West Glacier area, then chances of rain and light snow Wednesday through Saturday. Sources: [National Weather Service point forecasts (api.weather.gov, fetched Dec 28)](https://www.weather.gov/)
 - **Info:** Beyond the closure gate, the unplowed road is open to hikers, skiers and snowshoers. Sources: [Glacier operating hours & seasons](https://www.nps.gov/glac/planyourvisit/hours.htm); [Glacier: visiting in winter](https://www.nps.gov/glac/planyourvisit/winter.htm)
 - **Info:** Apgar Visitor Center restrooms are open year-round, with a water bottle filling station (about 2 miles north of the entrance). NPS's winter page says the visitor center opens on weekends in winter. Sources: [Glacier operating hours & seasons](https://www.nps.gov/glac/planyourvisit/hours.htm); [Glacier: visiting in winter](https://www.nps.gov/glac/planyourvisit/winter.htm)
 - **Info:** Apgar Campground offers primitive camping (vault toilet, no running water, first-come, first-served). There's no lodging in the park this time of year. Sources: [Glacier operating hours & seasons](https://www.nps.gov/glac/planyourvisit/hours.htm)
@@ -19,27 +19,24 @@ The West Entrance at West Glacier is the park's year-round front door to Apgar V
 
 ## Forecast near the West Entrance
 
-- **NWS Winter Weather Advisory:** Winter Weather Advisory issued December 21 at 8:44AM MST until December 22 at 8:00AM MST by NWS Missoula MT
-- **NWS Avalanche Watch:** Avalanche Watch issued December 20 at 12:14PM MST by NWS Missoula MT
-
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 32°F | Snow | 2 to 8 mph |
-| Tonight | 14°F | Chance Light Snow | 2 mph |
-| Tuesday | 23°F | Partly Sunny | 0 mph |
-| Tuesday Night | 11°F | Mostly Cloudy | 0 mph |
-| Wednesday | 20°F | Patchy Fog then Mostly Cloudy | 2 mph |
-| Wednesday Night | 13°F | Mostly Cloudy | 0 mph |
-| Thursday | 31°F | Light Snow Likely | 2 mph |
-| Thursday Night | 25°F | Light Snow Likely | 5 mph |
+| Today | 35°F | Areas Of Freezing Fog then Widespread Frost | 2 mph |
+| Tonight | 19°F | Widespread Frost | 1 mph |
+| Tuesday | 32°F | Widespread Frost | 0 mph |
+| Tuesday Night | 22°F | Widespread Frost | 0 mph |
+| Wednesday | 37°F | Widespread Frost then Chance Rain And Snow | 0 mph |
+| Wednesday Night | 26°F | Chance Rain And Snow | 0 mph |
+| Thursday | 37°F | Chance Light Snow | 1 mph |
+| Thursday Night | 27°F | Chance Light Snow | 1 mph |
 
-Snapshot from the National Weather Service, fetched Dec 21, 2026. Live forecast: https://forecast.weather.gov/MapClick.php?lat=48.502&lon=-113.987
+Snapshot from the National Weather Service, fetched Dec 28, 2026. Live forecast: https://forecast.weather.gov/MapClick.php?lat=48.502&lon=-113.987
 
 ## What actually matters here this season
 
 The goal is a good trip, not a scary one. These are the hazards NPS highlights for this area and season, and what to do about each.
 
-- **Snow, fog and avalanche conditions.** NWS forecast for West Glacier this week: Winter Weather Advisory until 8 am Tuesday and an Avalanche Watch, with snow Monday, a drier break Tuesday and patchy fog Wednesday (highs 20–23°F, lows 11–13°F), then light snow likely Thursday through Christmas Day and again Saturday night through Sunday (highs 31–36°F). Sources: [National Weather Service point forecasts (api.weather.gov, fetched Dec 21)](https://www.weather.gov/)
+- **Freezing fog, frost and light snow.** NWS forecast for West Glacier this week: areas of freezing fog Monday and widespread frost Monday through Wednesday (lows 19–22°F Monday and Tuesday nights), then chances of rain and snow Wednesday and light snow Thursday and Saturday, turning partly sunny Sunday (highs 32–38°F). Sources: [National Weather Service point forecasts (api.weather.gov, fetched Dec 28)](https://www.weather.gov/)
   - In GOES: Environmental Health: hypothermia and frostbite assessments
 - **Lake McDonald's cold water.** Water is the park's top cause of death. Slick shoreline rocks and near-freezing water make a fall dangerous within minutes. Sources: [Glacier current conditions & safety](https://www.nps.gov/glac/planyourvisit/conditions.htm)
   - In GOES: Environmental Health: hypothermia and frostbite assessments
@@ -68,7 +65,7 @@ Follow official NPS rules, posted closures and ranger instructions. They overrid
 
 ## All active Glacier NPS alerts
 
-From the NPS Data API, fetched Dec 21, 2026. Live: https://www.nps.gov/glac/planyourvisit/conditions.htm
+From the NPS Data API, fetched Dec 28, 2026. Live: https://www.nps.gov/glac/planyourvisit/conditions.htm
 
 - **[Park Closure] Going-to-the-Sun Road Seasonal Closure.** Going-to-the-Sun Road is closed for the season at Lake McDonald Lodge on the west side of the park. On the east side, the closure is located at Rising Sun. Travel on open sections of the road may change at any time due to winter weather conditions. Visitors should check road conditions before their arrival and be prepared for winter weather. (https://www.nps.gov/glac/planyourvisit/directions.htm)
 
@@ -76,7 +73,7 @@ From the NPS Data API, fetched Dec 21, 2026. Live: https://www.nps.gov/glac/plan
 
 **When signal drops, GOES steps in.** Snow, ice-cold lake water and almost no services. Download GOES in West Glacier so its offline bear, cold-water and injury guidance comes with you.
 
-GOES — Outdoor Health & Safety is your outdoor safety companion: an offline interactive health assessment, 50+ visual how-to guides, 200+ prevention tips across 60+ medical topics, and location-specific risk indicators (wildlife, cold, heat, altitude, ticks, poisonous plants, UV, smoke). Built by wilderness medicine physicians: founded by wilderness medicine doctors; Chief Medical Officer Dr. Colin Little, MD, FAWM.
+GOES — Outdoor Health & Safety is your outdoor safety companion: an offline interactive health assessment, 50+ visual how-to guides, 200+ prevention tips across 60+ medical topics, and location-specific risk indicators (wildlife, cold, heat, altitude, ticks, poisonous plants, UV, smoke). Built by wilderness medicine physicians: founded by wilderness medicine doctors.
 
 - iOS (App Store): https://apps.apple.com/us/app/goes-outdoor-health-safety/id1576527901?ct=parkready_agent_feed&mt=8
 - Android (Google Play): https://play.google.com/store/apps/details?id=com.goes.mobile&referrer=utm_source%3Dagent_feed%26utm_medium%3Dagent%26utm_campaign%3Dparkready%26utm_content%3Dmarkdown
@@ -91,11 +88,11 @@ Free to download. Premium features need a monthly or annual subscription after a
 
 ## Sources
 
-Fetched Mon Dec 21, 2026, about 9 am Pacific. We don't publish wait times, wildlife sightings or conditions we can't source.
+Fetched Mon Dec 28, 2026, about 9 am Pacific. We don't publish wait times, wildlife sightings or conditions we can't source.
 
-- [NPS Glacier alerts (NPS Data API, fetched Dec 21)](https://www.nps.gov/glac/planyourvisit/conditions.htm)
+- [NPS Glacier alerts (NPS Data API, fetched Dec 28)](https://www.nps.gov/glac/planyourvisit/conditions.htm)
 - [Glacier: visiting in winter](https://www.nps.gov/glac/planyourvisit/winter.htm)
-- [National Weather Service point forecasts (api.weather.gov, fetched Dec 21)](https://www.weather.gov/)
+- [National Weather Service point forecasts (api.weather.gov, fetched Dec 28)](https://www.weather.gov/)
 - [Glacier operating hours & seasons](https://www.nps.gov/glac/planyourvisit/hours.htm)
 - [Glacier directions, transportation & road status](https://www.nps.gov/glac/planyourvisit/directions.htm)
 - [Glacier current conditions & safety](https://www.nps.gov/glac/planyourvisit/conditions.htm)
@@ -110,4 +107,4 @@ Fetched Mon Dec 21, 2026, about 9 am Pacific. We don't publish wait times, wildl
 
 *GOES provides guidance. It is not a substitute for professional medical care. ParkReady Guides is not affiliated with or endorsed by the National Park Service. Always follow official NPS rules, posted closures and ranger instructions. Conditions change quickly; check the linked NPS pages before you go. In an emergency, call 911.*
 
-ParkReady Guides by GOES Health · Week of Dec 21–27, 2026 · facts fetched Dec 21, 2026 from NPS and NWS. Agent overview: https://parks.goes.health/llms.txt · Conditions feed (JSON): https://parks.goes.health/conditions.json
+ParkReady Guides by GOES Health · Week of Dec 28, 2026 – Jan 3, 2027 · facts fetched Dec 28, 2026 from NPS and NWS. Agent overview: https://parks.goes.health/llms.txt · Conditions feed (JSON): https://parks.goes.health/conditions.json

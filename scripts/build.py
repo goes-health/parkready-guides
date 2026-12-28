@@ -171,7 +171,7 @@ def cta_band(reason, rel, where="", park=None):
               <li><strong>Works with no cell service:</strong> interactive health assessment and 50+ visual how-to guides, available offline.</li>
               <li><strong>Location-specific risks:</strong> wildlife (bears, venomous snakes), hypothermia, frostbite, heat illness, altitude, ticks, poisonous plants, UV and smoke/air quality.</li>
               <li><strong>200+ prevention tips across 60+ medical topics,</strong> also available offline.</li>
-              <li><strong>Built by wilderness medicine physicians:</strong> founded by wilderness medicine doctors; Chief Medical Officer Dr. Colin Little, MD, FAWM.</li>
+              <li><strong>Built by wilderness medicine physicians:</strong> founded by wilderness medicine doctors.</li>
             </ul>
             {stores(where=where)}
             <p class="cta-terms">{e(TERMS)}</p>
@@ -562,7 +562,7 @@ body = f'''
         <div class="grid grid-3 why-grid">
           <div class="card"><h3>Offline by design</h3><p>Interactive health assessment, 50+ visual how-to guides and 200+ prevention tips across 60+ medical topics, all on your phone with no cell service.</p></div>
           <div class="card"><h3>Risks for where you are</h3><p>Location-specific indicators for bears, venomous snakes and other wildlife, plus hypothermia, frostbite, heat illness, altitude illness, ticks, poisonous plants, UV and smoke.</p></div>
-          <div class="card"><h3>Written by wilderness doctors</h3><p>Founded by wilderness medicine doctors. Chief Medical Officer: Dr. Colin Little, MD, FAWM.</p></div>
+          <div class="card"><h3>Written by wilderness doctors</h3><p>Founded by wilderness medicine doctors.</p></div>
         </div>
       </div>
     </section>

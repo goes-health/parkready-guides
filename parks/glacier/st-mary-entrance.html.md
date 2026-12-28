@@ -1,6 +1,6 @@
 # Glacier St. Mary Entrance: this week
 
-> Week of Dec 21–27, 2026 · Glacier National Park · St. Mary, MT (US-89) · Status: **Open — road to Rising Sun**. Facts fetched Dec 21, 2026 from official NPS and NWS sources.
+> Week of Dec 28, 2026 – Jan 3, 2027 · Glacier National Park · St. Mary, MT (US-89) · Status: **Open — road to Rising Sun**. Facts fetched Dec 28, 2026 from official NPS and NWS sources.
 
 HTML version: https://parks.goes.health/parks/glacier/st-mary-entrance.html
 
@@ -8,9 +8,9 @@ St. Mary is the east-side entrance to Going-to-the-Sun Road, along St. Mary Lake
 
 ## This week at the St. Mary Entrance (official conditions)
 
-- **Heads-up:** Going-to-the-Sun Road is closed for the season at Rising Sun on the east side. Open sections can change at any time due to winter weather. Sources: [NPS Glacier alerts (NPS Data API, fetched Dec 21)](https://www.nps.gov/glac/planyourvisit/conditions.htm)
+- **Heads-up:** Going-to-the-Sun Road is closed for the season at Rising Sun on the east side. Open sections can change at any time due to winter weather. Sources: [NPS Glacier alerts (NPS Data API, fetched Dec 28)](https://www.nps.gov/glac/planyourvisit/conditions.htm)
 - **Closed:** St. Mary Visitor Center is closed for the winter. Primitive camping is available year-round at St. Mary Campground. Sources: [Glacier: visiting in winter](https://www.nps.gov/glac/planyourvisit/winter.htm); [Glacier operating hours & seasons](https://www.nps.gov/glac/planyourvisit/hours.htm)
-- **Heads-up:** NWS has a Winter Storm Warning for the St. Mary area until 11 am Monday, Dec 21 (Mountain time), with snow Monday and light snow likely Monday night. Sources: [National Weather Service point forecasts (api.weather.gov, fetched Dec 21)](https://www.weather.gov/)
+- **Heads-up:** NWS forecast for the St. Mary area: mostly cloudy Monday and Tuesday, then chances of light snow Wednesday night through Thursday and Friday night through Saturday, turning mostly sunny Sunday. Sources: [National Weather Service point forecasts (api.weather.gov, fetched Dec 28)](https://www.weather.gov/)
 - **Heads-up:** Tularemia was confirmed in a dead snowshoe hare in the St. Mary Lake area (Sept 17 release). Sources: [News release: Tularemia detected in St. Mary Lake area (Sep 17, 2026)](https://www.nps.gov/glac/learn/news/tularemia-detected-in-st-mary-lake-area-of-glacier-national-park.htm)
 - **Info:** No fuel inside the park; full-service groceries and fuel are in Browning. Sources: [Glacier directions, transportation & road status](https://www.nps.gov/glac/planyourvisit/directions.htm); [Glacier operating hours & seasons](https://www.nps.gov/glac/planyourvisit/hours.htm)
 
@@ -18,26 +18,24 @@ St. Mary is the east-side entrance to Going-to-the-Sun Road, along St. Mary Lake
 
 ## Forecast near the St. Mary Entrance
 
-- **NWS Winter Storm Warning:** Winter Storm Warning issued December 21 at 2:01AM MST until December 21 at 11:00AM MST by NWS Great Falls MT
-
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 25°F | Snow | 3 to 7 mph |
-| Tonight | 10°F | Light Snow Likely | 5 mph |
-| Tuesday | 18°F | Partly Sunny | 3 mph |
-| Tuesday Night | 9°F | Partly Cloudy | 3 to 9 mph |
-| Wednesday | 19°F | Mostly Sunny | 9 to 14 mph |
-| Wednesday Night | 14°F | Mostly Cloudy | 14 to 18 mph |
-| Thursday | 31°F | Chance Light Snow | 16 to 20 mph |
-| Thursday Night | 27°F | Chance Light Snow | 13 to 16 mph |
+| Today | 41°F | Mostly Cloudy | 10 to 14 mph |
+| Tonight | 29°F | Mostly Cloudy | 12 mph |
+| Tuesday | 40°F | Mostly Cloudy | 9 mph |
+| Tuesday Night | 26°F | Mostly Cloudy | 9 mph |
+| Wednesday | 39°F | Partly Sunny | 8 mph |
+| Wednesday Night | 28°F | Slight Chance Light Snow | 6 to 12 mph |
+| Thursday | 37°F | Slight Chance Light Snow | 6 mph |
+| Thursday Night | 26°F | Slight Chance Light Snow | 5 mph |
 
-Snapshot from the National Weather Service, fetched Dec 21, 2026. Live forecast: https://forecast.weather.gov/MapClick.php?lat=48.746&lon=-113.437
+Snapshot from the National Weather Service, fetched Dec 28, 2026. Live forecast: https://forecast.weather.gov/MapClick.php?lat=48.746&lon=-113.437
 
 ## What actually matters here this season
 
 The goal is a good trip, not a scary one. These are the hazards NPS highlights for this area and season, and what to do about each.
 
-- **East-side snow, wind and cold.** Glacier sits where Pacific air from the west meets arctic air from the northeast. NWS forecast for St. Mary this week: Winter Storm Warning Monday morning with snow into Monday night, cold and partly to mostly sunny Tuesday–Wednesday (highs 18–19°F, lows 9–10°F), then breezy with chances of light snow Thursday, Christmas Day and Saturday night through Sunday (highs 31–34°F). Expect harsher conditions higher up. Sources: [National Weather Service point forecasts (api.weather.gov, fetched Dec 21)](https://www.weather.gov/); [Glacier current conditions & safety](https://www.nps.gov/glac/planyourvisit/conditions.htm); [NPS Data API (parks, operating hours, fees)](https://www.nps.gov/subjects/developer/api-documentation.htm)
+- **East-side snow, wind and cold.** Glacier sits where Pacific air from the west meets arctic air from the northeast. NWS forecast for St. Mary this week: mostly cloudy Monday and Tuesday (highs 40–41°F), chances of light snow Wednesday night through Thursday and Friday night through Saturday, partly sunny Friday, Jan 1, and mostly sunny Sunday (highs 34–41°F, lows 24–29°F). Expect harsher conditions higher up. Sources: [National Weather Service point forecasts (api.weather.gov, fetched Dec 28)](https://www.weather.gov/); [Glacier current conditions & safety](https://www.nps.gov/glac/planyourvisit/conditions.htm); [NPS Data API (parks, operating hours, fees)](https://www.nps.gov/subjects/developer/api-documentation.htm)
   - In GOES: Environmental Health: hypothermia and frostbite assessments
 - **Bears.** Grizzlies and black bears live on both sides of the Divide. Make noise, hike in a group, and carry bear spray where you can reach it. Sources: [Glacier bear safety](https://www.nps.gov/glac/planyourvisit/bears.htm)
   - In GOES: Wildlife Encounters: location-specific risk indicators for bears and other dangerous animals
@@ -66,7 +64,7 @@ Follow official NPS rules, posted closures and ranger instructions. They overrid
 
 ## All active Glacier NPS alerts
 
-From the NPS Data API, fetched Dec 21, 2026. Live: https://www.nps.gov/glac/planyourvisit/conditions.htm
+From the NPS Data API, fetched Dec 28, 2026. Live: https://www.nps.gov/glac/planyourvisit/conditions.htm
 
 - **[Park Closure] Going-to-the-Sun Road Seasonal Closure.** Going-to-the-Sun Road is closed for the season at Lake McDonald Lodge on the west side of the park. On the east side, the closure is located at Rising Sun. Travel on open sections of the road may change at any time due to winter weather conditions. Visitors should check road conditions before their arrival and be prepared for winter weather. (https://www.nps.gov/glac/planyourvisit/directions.htm)
 
@@ -74,7 +72,7 @@ From the NPS Data API, fetched Dec 21, 2026. Live: https://www.nps.gov/glac/plan
 
 **When signal drops, GOES steps in.** Grizzlies, a tularemia advisory and bitter east-side cold. Download GOES before St. Mary so its offline tick, wildlife and cold guidance is ready.
 
-GOES — Outdoor Health & Safety is your outdoor safety companion: an offline interactive health assessment, 50+ visual how-to guides, 200+ prevention tips across 60+ medical topics, and location-specific risk indicators (wildlife, cold, heat, altitude, ticks, poisonous plants, UV, smoke). Built by wilderness medicine physicians: founded by wilderness medicine doctors; Chief Medical Officer Dr. Colin Little, MD, FAWM.
+GOES — Outdoor Health & Safety is your outdoor safety companion: an offline interactive health assessment, 50+ visual how-to guides, 200+ prevention tips across 60+ medical topics, and location-specific risk indicators (wildlife, cold, heat, altitude, ticks, poisonous plants, UV, smoke). Built by wilderness medicine physicians: founded by wilderness medicine doctors.
 
 - iOS (App Store): https://apps.apple.com/us/app/goes-outdoor-health-safety/id1576527901?ct=parkready_agent_feed&mt=8
 - Android (Google Play): https://play.google.com/store/apps/details?id=com.goes.mobile&referrer=utm_source%3Dagent_feed%26utm_medium%3Dagent%26utm_campaign%3Dparkready%26utm_content%3Dmarkdown
@@ -89,12 +87,12 @@ Free to download. Premium features need a monthly or annual subscription after a
 
 ## Sources
 
-Fetched Mon Dec 21, 2026, about 9 am Pacific. We don't publish wait times, wildlife sightings or conditions we can't source.
+Fetched Mon Dec 28, 2026, about 9 am Pacific. We don't publish wait times, wildlife sightings or conditions we can't source.
 
-- [NPS Glacier alerts (NPS Data API, fetched Dec 21)](https://www.nps.gov/glac/planyourvisit/conditions.htm)
+- [NPS Glacier alerts (NPS Data API, fetched Dec 28)](https://www.nps.gov/glac/planyourvisit/conditions.htm)
 - [Glacier: visiting in winter](https://www.nps.gov/glac/planyourvisit/winter.htm)
 - [Glacier operating hours & seasons](https://www.nps.gov/glac/planyourvisit/hours.htm)
-- [National Weather Service point forecasts (api.weather.gov, fetched Dec 21)](https://www.weather.gov/)
+- [National Weather Service point forecasts (api.weather.gov, fetched Dec 28)](https://www.weather.gov/)
 - [News release: Tularemia detected in St. Mary Lake area (Sep 17, 2026)](https://www.nps.gov/glac/learn/news/tularemia-detected-in-st-mary-lake-area-of-glacier-national-park.htm)
 - [Glacier directions, transportation & road status](https://www.nps.gov/glac/planyourvisit/directions.htm)
 - [Glacier current conditions & safety](https://www.nps.gov/glac/planyourvisit/conditions.htm)
@@ -108,4 +106,4 @@ Fetched Mon Dec 21, 2026, about 9 am Pacific. We don't publish wait times, wildl
 
 *GOES provides guidance. It is not a substitute for professional medical care. ParkReady Guides is not affiliated with or endorsed by the National Park Service. Always follow official NPS rules, posted closures and ranger instructions. Conditions change quickly; check the linked NPS pages before you go. In an emergency, call 911.*
 
-ParkReady Guides by GOES Health · Week of Dec 21–27, 2026 · facts fetched Dec 21, 2026 from NPS and NWS. Agent overview: https://parks.goes.health/llms.txt · Conditions feed (JSON): https://parks.goes.health/conditions.json
+ParkReady Guides by GOES Health · Week of Dec 28, 2026 – Jan 3, 2027 · facts fetched Dec 28, 2026 from NPS and NWS. Agent overview: https://parks.goes.health/llms.txt · Conditions feed (JSON): https://parks.goes.health/conditions.json
