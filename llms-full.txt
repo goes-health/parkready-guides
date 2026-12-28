@@ -10,7 +10,7 @@
 
 HTML version: https://parks.goes.health/
 
-Mid-November is shoulder season: many entrances and high roads are closed, services are thin, and weather turns fast. We only publish pages for entrances that are open; closures are listed on each park page.
+In winter, many entrances and high roads are closed, services are thin, and weather turns fast. We only publish pages for entrances that are open; closures are listed on each park page.
 
 ## National parks this week
 
@@ -80,7 +80,7 @@ Each week we pull official alerts and operating hours from the NPS Data API, rea
 
 ## Get the GOES app before the gate
 
-**When signal drops, GOES steps in.** Many park entrances are the last reliable signal you'll have. Download GOES at the gate so its medical assessment, how-to guides and prevention tips work with zero bars.
+**When signal drops, GOES steps in.** Many park entrances are the last reliable signal you'll have. Download GOES before you reach the gate, so its medical assessment, how-to guides and prevention tips work offline.
 
 GOES — Outdoor Health & Safety is your outdoor safety companion: an offline interactive health assessment, 50+ visual how-to guides, 200+ prevention tips across 60+ medical topics, and location-specific risk indicators (wildlife, cold, heat, altitude, ticks, poisonous plants, UV, smoke). Built by wilderness medicine physicians: founded by wilderness medicine doctors.
 
@@ -105,7 +105,7 @@ ParkReady Guides by GOES Health · Week of Dec 28, 2026 – Jan 3, 2027 · facts
 
 HTML version: https://parks.goes.health/parks/yellowstone/
 
-Yellowstone's winter season is open through mid-March. Most park roads are open only to commercially guided snowcoach and snowmobile tours (or the non-commercially guided snowmobile access program) from the West, South, East and North entrances. For regular vehicles, the only road open year-round runs between the North Entrance (Gardiner, MT) and the Northeast Entrance (Cooke City/Silver Gate, MT), through Mammoth Hot Springs, Tower Junction and Lamar Valley. NPS notes its live road map is currently down, so call (307) 344-2117 for current road status. Old Faithful Snow Lodge and Mammoth Hot Springs Hotel are open for winter, and On New Year's Day (Friday, Jan 1), the Mammoth General Store and Mammoth Medical Clinic are closed. NPS cautions you likely won't be able to call or text, even in the few places with cell reception. Sources: [News release: Yellowstone winter season begins Dec. 15 (Dec 9, 2026)](https://www.nps.gov/yell/learn/news/26028.htm); [Yellowstone Park Roads (updated Dec 15, 2026)](https://www.nps.gov/yell/planyourvisit/parkroads.htm); [Yellowstone operating dates (updated Dec 15, 2026)](https://www.nps.gov/yell/planyourvisit/hours.htm); [NPS Yellowstone alerts (NPS Data API, fetched Dec 28)](https://www.nps.gov/yell/planyourvisit/conditions.htm)
+Yellowstone's winter season is open through mid-March. Most park roads are open only to commercially guided snowcoach and snowmobile tours (or the non-commercially guided snowmobile access program) from the West, South, East and North entrances. For regular vehicles, the only road open year-round runs between the North Entrance (Gardiner, MT) and the Northeast Entrance (Cooke City/Silver Gate, MT), through Mammoth Hot Springs, Tower Junction and Lamar Valley. NPS notes its live road map is currently down, so call (307) 344-2117 for current road status. Old Faithful Snow Lodge and Mammoth Hot Springs Hotel are open for winter, and on New Year's Day (Friday, Jan 1), the Mammoth General Store and Mammoth Medical Clinic are closed. NPS cautions you likely won't be able to call or text, even in the few places with cell reception. Sources: [News release: Yellowstone winter season begins Dec. 15 (Dec 9, 2026)](https://www.nps.gov/yell/learn/news/26028.htm); [Yellowstone Park Roads (updated Dec 15, 2026)](https://www.nps.gov/yell/planyourvisit/parkroads.htm); [Yellowstone operating dates (updated Dec 15, 2026)](https://www.nps.gov/yell/planyourvisit/hours.htm); [NPS Yellowstone alerts (NPS Data API, fetched Dec 28)](https://www.nps.gov/yell/planyourvisit/conditions.htm)
 
 ## Entrances open this week
 

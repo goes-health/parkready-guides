@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Render ParkReady Guides static site from data/parks.json + data/conditions.json."""
-import json, os, html, subprocess, sys
+import re, json, os, html, subprocess, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # Public base URL. Override with PARKREADY_BASE if needed.
 BASE = os.environ.get("PARKREADY_BASE", "https://parks.goes.health/")
@@ -181,6 +181,10 @@ def cta_band(reason, rel, where="", park=None):
         </div>
       </section>'''
 
+def nowrap_codes(t):
+    # keep road codes like US-441 on one line (input is already HTML-escaped)
+    return re.sub(r'([A-Z]{2,})-(\d+)', r'<span class="nowrap">\1-\2</span>', t)
+
 def offline_callout(text, where="", park=None):
     kit = f'<span class="kit-line">{e(kit_line(park))}</span>' if park else ""
     return (f'''<div class="offline-callout"><div class="oc-copy">{kit}<strong>When signal drops, GOES steps in.</strong><p>{e(text)}</p></div>'''
@@ -309,7 +313,7 @@ for p in PARKS:
         <img class="hero-pattern" src="{rel}assets/brand/pattern/Pattern_TopRight.svg" alt="" aria-hidden="true">
         <div class="wrap-narrow hero-stack">
           <p class="kicker"><a href="{rel}index.html">Parks</a> / <a href="index.html">{e(p["short"])}</a> / {e(en["name"])}</p>
-          <p class="eyebrow">{e(p["short"])} · {e(en["gateway"])}</p>
+          <p class="eyebrow">{e(p["short"])} · {nowrap_codes(e(en["gateway"]))}</p>
           <h1>{e(p["short"])} {e(en["name"])}: road status &amp; weather this week</h1>
           <p class="hero-status"><span class="pill {en["status"]}">{e(en["status_label"])}</span> <span class="badge">{e(WEEK["label"])}</span></p>
           <p class="lead">{e(en["intro"])}</p>
@@ -344,7 +348,7 @@ for p in PARKS:
         <div class="risk-wrap">
           <div>
             <p class="eyebrow">Know the risks</p>
-            <h2>What actually matters here in mid-November</h2>
+            <h2>What actually matters here this week</h2>
             <p class="section-intro">The goal is a good trip, not a scary one. These are the hazards NPS highlights for this area and season, and what to do about each.</p>
           </div>
           {risk_cards(en["risks"], rel)}
@@ -542,7 +546,7 @@ body = f'''
           <a class="btn btn-secondary" href="#parks">Find your park</a>
           <a class="btn btn-primary" href="#get-goes">Get GOES before you lose signal</a>
         </div>
-        {offline_callout("Many park entrances are the last reliable signal you'll have. Download GOES at the gate so its medical assessment, how-to guides and prevention tips work with zero bars.", "-top")}
+        {offline_callout("Many park entrances are the last reliable signal you'll have. Download GOES before you reach the gate, so its medical assessment, how-to guides and prevention tips work offline.", "-top")}
       </div>
     </section>
 
@@ -550,7 +554,7 @@ body = f'''
       <div class="wrap">
         <p class="eyebrow">First batch · 6 parks · 17 entrances</p>
         <h2>National parks this week</h2>
-        <p class="section-intro">Mid-November is shoulder season: many entrances and high roads are closed, services are thin, and weather turns fast. We only publish pages for entrances that are open; closures are listed on each park page.</p>
+        <p class="section-intro">In winter, many entrances and high roads are closed, services are thin, and weather turns fast. We only publish pages for entrances that are open; closures are listed on each park page.</p>
         <div class="grid grid-2">{"".join(cards)}</div>
       </div>
     </section>

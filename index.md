@@ -4,7 +4,7 @@
 
 HTML version: https://parks.goes.health/
 
-Mid-November is shoulder season: many entrances and high roads are closed, services are thin, and weather turns fast. We only publish pages for entrances that are open; closures are listed on each park page.
+In winter, many entrances and high roads are closed, services are thin, and weather turns fast. We only publish pages for entrances that are open; closures are listed on each park page.
 
 ## National parks this week
 
@@ -74,7 +74,7 @@ Each week we pull official alerts and operating hours from the NPS Data API, rea
 
 ## Get the GOES app before the gate
 
-**When signal drops, GOES steps in.** Many park entrances are the last reliable signal you'll have. Download GOES at the gate so its medical assessment, how-to guides and prevention tips work with zero bars.
+**When signal drops, GOES steps in.** Many park entrances are the last reliable signal you'll have. Download GOES before you reach the gate, so its medical assessment, how-to guides and prevention tips work offline.
 
 GOES — Outdoor Health & Safety is your outdoor safety companion: an offline interactive health assessment, 50+ visual how-to guides, 200+ prevention tips across 60+ medical topics, and location-specific risk indicators (wildlife, cold, heat, altitude, ticks, poisonous plants, UV, smoke). Built by wilderness medicine physicians: founded by wilderness medicine doctors.
 

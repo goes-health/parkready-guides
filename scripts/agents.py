@@ -289,7 +289,7 @@ def emit(ROOT, BASE, D, COND, URLS, write):
         "",
         f"HTML version: {BASE}",
         "",
-        "Mid-November is shoulder season: many entrances and high roads are closed, services are thin, and weather turns fast. "
+        "In winter, many entrances and high roads are closed, services are thin, and weather turns fast. "
         "We only publish pages for entrances that are open; closures are listed on each park page.",
         "",
         "## National parks this week",
@@ -318,8 +318,8 @@ def emit(ROOT, BASE, D, COND, URLS, write):
         "- Grok: add GOES as a custom connector at https://grok.com/connectors (New Connector → Custom) with the MCP URL https://goes-mcp.goes-health.workers.dev/mcp",
         "- Perplexity (Pro/Max): add the same MCP URL as a custom remote connector",
         "",
-        app_block("Many park entrances are the last reliable signal you'll have. Download GOES at the gate so its medical assessment, "
-                  "how-to guides and prevention tips work with zero bars."),
+        app_block("Many park entrances are the last reliable signal you'll have. Download GOES before you reach the gate, so its medical assessment, "
+                  "how-to guides and prevention tips work offline."),
         footer(),
     ]
     put_md("", "\n".join(home))
